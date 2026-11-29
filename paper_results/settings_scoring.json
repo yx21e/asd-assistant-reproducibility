@@ -1,0 +1,838 @@
+{
+  "configurations": [
+    {
+      "id": "c01",
+      "configuration": "baseline",
+      "n_paper": 28,
+      "n_lexical": 28,
+      "scorer_file": "code_inspection/development_scoring/task3_c03.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 104,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 91,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      },
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "ddf3f5275f139a1a768bd6f56401bc8fda4fc073781416893a1a742cf59675e8",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "paper_prediction_sha256": "76b9b16ac7550852a07131fe320d6a91a0cb0c814e95fd3308dae8c0d76b6505",
+      "lexical_prediction_sha256": "b4518bfc4b296e932566aee7a981cf7937bf8ea634bf1b34bad7e2556d3d8457",
+      "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default"
+    },
+    {
+      "id": "c02",
+      "configuration": "selfroute1",
+      "n_paper": 28,
+      "n_lexical": 28,
+      "scorer_file": "code_inspection/settings_scoring/c02.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 140,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 127,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      },
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "22c90bcd2aa06edb5cdc9b8797f27eaa8a347cadc6ca5970278861e033cc0e36",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "paper_prediction_sha256": "6f86c43585835b03054960e04c57a630878899a56f892473ac91877b1781ceae",
+      "lexical_prediction_sha256": "5d236705b896a884454b478c7dae8ccd3e1b9a3fb3ef110b6a14c7ec7406240e",
+      "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default"
+    },
+    {
+      "id": "c03",
+      "configuration": "generalroute1",
+      "n_paper": 28,
+      "n_lexical": 28,
+      "scorer_file": "code_inspection/settings_scoring/c03.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 140,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 127,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      },
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "22c90bcd2aa06edb5cdc9b8797f27eaa8a347cadc6ca5970278861e033cc0e36",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "paper_prediction_sha256": "4923895d68c2fe7adfb3b60abdfdbebc801aabd30680066ba9d1b6eeacdbea01",
+      "lexical_prediction_sha256": "bb0032bf2419cd1f4239c4c786434b9ed21447c3de96e0fdec457024d7b78dbb",
+      "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default"
+    },
+    {
+      "id": "c04",
+      "configuration": "generalroute1_graphrag1",
+      "n_paper": 28,
+      "n_lexical": 28,
+      "scorer_file": "code_inspection/settings_scoring/c04.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 140,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 127,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      },
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "22c90bcd2aa06edb5cdc9b8797f27eaa8a347cadc6ca5970278861e033cc0e36",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "paper_prediction_sha256": "ae10421b1f0f40185a8e8c0944d5a5181f7f6f1c2d82ab09e9e899acffadb454",
+      "lexical_prediction_sha256": "abfc736cba9efa667cfad925270013b96ccedeb10863f4f53f75127a3b2dfe4c",
+      "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default"
+    },
+    {
+      "id": "c05",
+      "configuration": "generalroute1_iter1",
+      "n_paper": 28,
+      "n_lexical": 28,
+      "scorer_file": "code_inspection/settings_scoring/c05.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 140,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 127,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      },
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "22c90bcd2aa06edb5cdc9b8797f27eaa8a347cadc6ca5970278861e033cc0e36",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "paper_prediction_sha256": "206f66204e3f663888f97bac482c068861d55dc52f817e5e53a27a29d657e737",
+      "lexical_prediction_sha256": "b40e7552f53e392a07f198fec19bfc904502a5ba71c41d3df2d3645ee3486ba9",
+      "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default"
+    },
+    {
+      "id": "c06",
+      "configuration": "fullstack1",
+      "n_paper": 28,
+      "n_lexical": 28,
+      "scorer_file": "code_inspection/settings_scoring/c06.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 140,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 127,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      },
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "22c90bcd2aa06edb5cdc9b8797f27eaa8a347cadc6ca5970278861e033cc0e36",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "paper_prediction_sha256": "345a6c7e8abb331c040b330a307ce3b01b645b4569c026022c80898119b6ad69",
+      "lexical_prediction_sha256": "a094053715b24ae9fcdb85bc83da44886bf230246dc072ccd7623125581a89a6",
+      "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default"
+    },
+    {
+      "id": "c07",
+      "configuration": "generalroute1_dynamic1",
+      "n_paper": 28,
+      "n_lexical": 28,
+      "scorer_file": "code_inspection/settings_scoring/c07.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 140,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 127,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      },
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "25905fac1c201059491a9fe9e324b86c619cae9b56af7862cd6f0ad463ad9a71",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "paper_prediction_sha256": "bc28fd9f5c3e58b26b70e54858b82da811b8d8181ed529176464b2f91decdc6f",
+      "lexical_prediction_sha256": "5f98fbb2a4aa122422679f3f852ff55ab282eb468cb5192eb8acc39db103d5ff",
+      "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default"
+    },
+    {
+      "id": "c08",
+      "configuration": "fullstack1_dynamic1",
+      "n_paper": 28,
+      "n_lexical": 28,
+      "scorer_file": "code_inspection/settings_scoring/c08.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 140,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 127,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      },
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "25905fac1c201059491a9fe9e324b86c619cae9b56af7862cd6f0ad463ad9a71",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "paper_prediction_sha256": "e7af37f28224342901f84b29d0d66b9b501989400be16d942b80fb03e703b17c",
+      "lexical_prediction_sha256": "fd964988e40546dcf9f34c1cd9bd1daa8607a80105e280dcb34d7d81b2d68796",
+      "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default"
+    }
+  ],
+  "paper_records": 224,
+  "lexical_records": 224,
+  "model": {
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "files_sha256": {
+      "config.json": "bc00af31a4a31b74040d73370aa83b62da34c90b75eb77bfa7db039d90abd591",
+      "config_sentence_transformers.json": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56",
+      "model.safetensors": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "README.md": "fd29e6117a8c2bc83f8eafb73f261d35341702dcd95c9cc0b34f5be75afa8231",
+      "sentence_bert_config.json": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "1_Pooling/config.json": "c9bef85e8bbf4b2eab4941b3fb62bd33f88686748b478f2e264d256472d9643b"
+    },
+    "original_index_records_family_only": true,
+    "snapshot_checked_against_release_pin": true
+  },
+  "lexical_scorer_file": "code_inspection/settings_scoring/lexical.py",
+  "lexical_scorer_sha256": "4728904fe7c1bbde95f5cc682a93fdbc7f0da810cb3f601e77c5f2b0b8d5fa08",
+  "lexical_function_provenance": [
+    {
+      "file": "evaluate_task3_realistic.py",
+      "names": [
+        "STOPWORDS"
+      ],
+      "segment_sha256": "15b47e82ea59d7f8e5ead40ce96e820b87af8803fcb8387494a1ec6a68fe9a83"
+    },
+    {
+      "file": "evaluate_task3_realistic.py",
+      "names": [
+        "normalize_text"
+      ],
+      "segment_sha256": "95fa929e627c7ebeb822c79c18c2d39bbcbb5e24760fb82ab788be920ae476a6"
+    },
+    {
+      "file": "evaluate_task3_realistic.py",
+      "names": [
+        "content_tokens"
+      ],
+      "segment_sha256": "a954533636538f9b59f775bc6de3369ea2c181541bf6767cab7aa5c15fca01dd"
+    },
+    {
+      "file": "evaluate_task3_realistic.py",
+      "names": [
+        "grounded_token_ratio"
+      ],
+      "segment_sha256": "421b0fc42717a4527cd4c7dcd0b8e62352967f361d9e1a20d0ea462545694e9c"
+    },
+    {
+      "file": "task3_topic_rules.py",
+      "names": [
+        "normalize_task3_text"
+      ],
+      "segment_sha256": "89514e5d72b7d02e307ccf8ffc04d105621f92499e8bab16b6d2abe31a7c3a40"
+    },
+    {
+      "file": "task3_topic_rules.py",
+      "names": [
+        "topic_anchor_terms"
+      ],
+      "segment_sha256": "19958704894584b463049f98b85e6044772d8b7f92da0c3a6d7b75c3c5d12b7a"
+    },
+    {
+      "file": "task3_topic_rules.py",
+      "names": [
+        "count_anchor_hits"
+      ],
+      "segment_sha256": "0878eb63c234ecaff36082f3d99fa5ed10fb8233fec48caf6081b7c682c4019d"
+    },
+    {
+      "file": "autism_gpt_mvp.py",
+      "names": [
+        "_repair_mojibake"
+      ],
+      "segment_sha256": "7d3b1ed132679e94a9b82d297e4cd7359c796d19d59801323f7b52719d11d3e6"
+    },
+    {
+      "file": "autism_gpt_mvp.py",
+      "names": [
+        "_norm_space"
+      ],
+      "segment_sha256": "bac358170afcc001580310d2e2e7812e616dd877801f4c4bd3c7a6b08c5b6c20"
+    }
+  ],
+  "source_state_restoration_roundtrip_verified": true,
+  "separate_streams_preserved": true,
+  "full_paper_complete": false
+}

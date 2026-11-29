@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "evidence_settings_text_replay_complete": true,
+  "records": 448,
+  "distinct_questions": 28,
+  "paper_records": 224,
+  "lexical_records": 224,
+  "paper_metric_comparisons": 448,
+  "lexical_count_comparisons": 896,
+  "lexical_ratio_comparisons": 448,
+  "max_abs_difference": {
+    "faithfulness": 0.0,
+    "ar": 0.0
+  },
+  "mismatches": [],
+  "printed_metric_cells_verified": 32,
+  "plot_values_verified": 32,
+  "full_paper_complete": false,
+  "new_answers": 0,
+  "paid_api_calls": 0,
+  "context_provenance": {
+    "paper_scores": "Deterministic run-bound reconstruction; original prediction files lack selected-context hashes.",
+    "lexical_counts": "Exact selected contexts stored in retained lexical-evaluation logs."
+  },
+  "input_sha256": {
+    "answers.json.gz": "8ef92ddfc0dbe737d1bf42665fa4b31f7b2b8bf83694597d2ffbeeef1d2517cd",
+    "contexts.json.gz": "5ba116ef95330d65778b95a4a1ec3d7522e660d0c5a3a307fc54e6e7c64f1a6d",
+    "context_recipes.json.gz": "1bcbdb327b40dc5c49c9a2b4efd1f86621f9938bf4c94139652d514154a4e7b3",
+    "queries.json.gz": "f10f2e6c881fe1c29290fd0fe616aef4273118295591b6f5f9a2ab77d927d978",
+    "query_recipes.json.gz": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368"
+  },
+  "scoring_configuration_sha256": "f01867e2db9c9e65a00166b1dee540e323f5c66e41094395b462435c4d73041b"
+}

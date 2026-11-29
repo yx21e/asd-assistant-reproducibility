@@ -1,0 +1,130 @@
+[
+  {
+    "configuration": "baseline",
+    "stream": "paper_scores",
+    "original_file_sha256": "76b9b16ac7550852a07131fe320d6a91a0cb0c814e95fd3308dae8c0d76b6505",
+    "normalized_file_sha256": "674dbdd0babedb851e3e9fa25134779665541d206d9be5a3258222761e06091b",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "baseline",
+    "stream": "lexical_counts",
+    "original_file_sha256": "b4518bfc4b296e932566aee7a981cf7937bf8ea634bf1b34bad7e2556d3d8457",
+    "normalized_file_sha256": "99d14234a87ba0829f926482dba94fbf838ed0b51cb4986125ce682b088f2a1f",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "selfroute1",
+    "stream": "paper_scores",
+    "original_file_sha256": "6f86c43585835b03054960e04c57a630878899a56f892473ac91877b1781ceae",
+    "normalized_file_sha256": "01abb5b4b39b335407259b4c727d5030eda270ca3fbca8acc1c4f1e377dbbd6f",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "selfroute1",
+    "stream": "lexical_counts",
+    "original_file_sha256": "5d236705b896a884454b478c7dae8ccd3e1b9a3fb3ef110b6a14c7ec7406240e",
+    "normalized_file_sha256": "625c155b8accbf9cc0f249764734768809b6b2549de42537abee1c41f53a8e40",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "generalroute1",
+    "stream": "paper_scores",
+    "original_file_sha256": "4923895d68c2fe7adfb3b60abdfdbebc801aabd30680066ba9d1b6eeacdbea01",
+    "normalized_file_sha256": "4c8b8584de44c4523c5f2d097003c399039ac4f4ddef8365115efc717c50850f",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "generalroute1",
+    "stream": "lexical_counts",
+    "original_file_sha256": "bb0032bf2419cd1f4239c4c786434b9ed21447c3de96e0fdec457024d7b78dbb",
+    "normalized_file_sha256": "218c7f75e425c0fec0c65319388cced16c99fad873e1c214b122586bc3fdeb1d",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "generalroute1_graphrag1",
+    "stream": "paper_scores",
+    "original_file_sha256": "ae10421b1f0f40185a8e8c0944d5a5181f7f6f1c2d82ab09e9e899acffadb454",
+    "normalized_file_sha256": "8d56b7f40d1431343633e90cdc4cff32d288e93c1a8e2d9dd38132c7594b530b",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "generalroute1_graphrag1",
+    "stream": "lexical_counts",
+    "original_file_sha256": "abfc736cba9efa667cfad925270013b96ccedeb10863f4f53f75127a3b2dfe4c",
+    "normalized_file_sha256": "5e58b3daca3a87c3e52690a0520b69bad6d0260b7d3278eddececadd8f6354c3",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "generalroute1_iter1",
+    "stream": "paper_scores",
+    "original_file_sha256": "206f66204e3f663888f97bac482c068861d55dc52f817e5e53a27a29d657e737",
+    "normalized_file_sha256": "63453cca2a567545205318129e97b2d74139f227688a174ad3624c3c072d67e7",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "generalroute1_iter1",
+    "stream": "lexical_counts",
+    "original_file_sha256": "b40e7552f53e392a07f198fec19bfc904502a5ba71c41d3df2d3645ee3486ba9",
+    "normalized_file_sha256": "2b69f5c127e136ec8640bac6cc8c127d32723e40b8c3b60baeefe3fb7bc7ab2f",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "fullstack1",
+    "stream": "paper_scores",
+    "original_file_sha256": "345a6c7e8abb331c040b330a307ce3b01b645b4569c026022c80898119b6ad69",
+    "normalized_file_sha256": "f0daaa289dfa5501f36aa0afbe3bce200e5053be10e52aa90e57ad5912d1deec",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "fullstack1",
+    "stream": "lexical_counts",
+    "original_file_sha256": "a094053715b24ae9fcdb85bc83da44886bf230246dc072ccd7623125581a89a6",
+    "normalized_file_sha256": "5515c08dfa17a80f176aa1b7c3afba10d3e191d62e20f04c606c07c4fd540d7c",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "generalroute1_dynamic1",
+    "stream": "paper_scores",
+    "original_file_sha256": "bc28fd9f5c3e58b26b70e54858b82da811b8d8181ed529176464b2f91decdc6f",
+    "normalized_file_sha256": "cdf03c86dcc1fc19cf71d11eae4e80791477333e894dc45c05859e08f873ad12",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "generalroute1_dynamic1",
+    "stream": "lexical_counts",
+    "original_file_sha256": "5f98fbb2a4aa122422679f3f852ff55ab282eb468cb5192eb8acc39db103d5ff",
+    "normalized_file_sha256": "f7ffacdc7d263841d3cfe727095cc9c18b2e8ddb40b81d9feebe74e75d67a38c",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "fullstack1_dynamic1",
+    "stream": "paper_scores",
+    "original_file_sha256": "e7af37f28224342901f84b29d0d66b9b501989400be16d942b80fb03e703b17c",
+    "normalized_file_sha256": "3a5752f1333f6414178e302f1dd376928dfe8abf5e71da676ea5cb1b26b73b68",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  },
+  {
+    "configuration": "fullstack1_dynamic1",
+    "stream": "lexical_counts",
+    "original_file_sha256": "fd964988e40546dcf9f34c1cd9bd1daa8607a80105e280dcb34d7d81b2d68796",
+    "normalized_file_sha256": "dbd35f55612fe6cb5a8b5424a13303028458b126a7a1be9317f5b14cbe3df3ab",
+    "text_unchanged": true,
+    "normalization": "Field-name and record-identity projection only."
+  }
+]

@@ -42,7 +42,7 @@ def expected_rows():
     return rows
 
 
-def load_inputs(folder,expected):
+def load_inputs(folder,expected,context_statuses=('run_bound_reconstruction','missing_original_judge_inputs')):
     rows = load(folder/'answers.json.gz')
     queries = load(folder/'queries.json.gz')
     contexts = {}
@@ -77,7 +77,7 @@ def load_inputs(folder,expected):
             require('answer' not in row or row['answer']==value,'Conflicting answer text')
             row['answer'] = value
         require(isinstance(row.get('answer'),str) and sha(row['answer'])==row['answer_sha256'],'Missing or changed answer source')
-        require(row['context_status'] in ('run_bound_reconstruction','missing_original_judge_inputs'),'Unknown context status')
+        require(row['context_status'] in context_statuses,'Unknown context status')
         if row['context_status']=='missing_original_judge_inputs':
             require(row['context_ids']==[],'Deferred inputs cannot be silently substituted')
         else:

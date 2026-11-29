@@ -122,3 +122,10 @@ documentation/DEVELOPMENT_TEXT_RESCORING.md. Exact acquired inputs support
 Faithfulness inputs still lack original retrieval-judge records; the scorer
 reports them explicitly rather than inserting saved scores. All 13 AR means
 and 11 complete Faithfulness means are checked against the printed table.
+
+For the eight evidence settings in Supplement Table 12, see
+documentation/SETTINGS_TEXT_RESCORING.md. The text-scoring command preserves
+the separate paper and lexical evaluation streams: 224 responses each over
+the same 28 questions. It recomputes Faithfulness/AR, grounding and topic-anchor
+recall, then verifies all 32 table cells and the corresponding plot values.
+These diagnostics are not a new independent test set.
