@@ -1,9 +1,9 @@
 {
   "date": "2026-11-26",
-  "manuscript_round": "round_0010",
+  "manuscript_round": "current compiled manuscript",
   "full_historical_reproduction": false,
-  "public_numeric_table_count": 22,
-  "compiled_table_count": 28,
+  "public_numeric_table_count": 29,
+  "compiled_table_count": 32,
   "compiled_figure_count": 5,
   "locally_recomputed_answer_metrics": {
     "larger_bank_F_AR": 198,
@@ -13,406 +13,2409 @@
   "protected_writing_files_unchanged": 87,
   "items": [
     {
+      "id": "main_figure_1",
       "document": "main",
       "kind": "figure",
       "number": 1,
       "label": "fig:overall-results",
       "source": "sections/03_results.tex",
-      "numeric_replay": "reconstructed_numeric_panels",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": "New renderer uses retained score rows and recorded Task 1 summary. Not the recovered original layout; not pixel-identical."
+      "source_sha256": "1e96b8c40b189f7cd132e66f4664d8641939b17027902405af3eb904bc35fe2d",
+      "replay_scope": "reconstructed_numeric_panels",
+      "component": "development_statistics",
+      "coverage_note": "New renderer uses retained score rows and recorded Task 1 summary. Not the recovered original layout; not pixel-identical.",
+      "assets": [
+        {
+          "name": "figures/figure2_overall_results_combined.pdf",
+          "sha256": "fd22a78ed64918f7275b5c920f19fdc1e8345409bbd96bbcad84450231ee8c14"
+        }
+      ]
     },
     {
+      "id": "main_table_1",
       "document": "main",
       "kind": "table",
       "number": 1,
       "label": "tab:single-pipeline-rag-combined",
       "source": "tables/table_single_pipeline_rag_combined.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "4994f0a2841c9940943a124287b15025e209e734660247cd0b37857410cda638",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~2",
+          "Task-conditioned",
+          "100",
+          "0.8646",
+          "0.9628",
+          "0.9900",
+          "1.0000",
+          "0.8764"
+        ],
+        [
+          "Task~2",
+          "Shared pool, retained selection",
+          "100",
+          "0.8610",
+          "0.9628",
+          "0.9900",
+          "1.0000",
+          "0.8764"
+        ],
+        [
+          "Task~2",
+          "Shared pool, plain Top-5",
+          "100",
+          "0.8516",
+          "0.9628",
+          "0.3000",
+          "0.6000",
+          "0.8870"
+        ],
+        [
+          "Task~3",
+          "Task-conditioned",
+          "98",
+          "0.9423",
+          "0.9785",
+          "1.0000",
+          "0.9889",
+          "0.8102"
+        ],
+        [
+          "Task~3",
+          "Shared pool, retained selection",
+          "98",
+          "0.9410",
+          "0.9785",
+          "1.0000",
+          "0.9696",
+          "0.8151"
+        ],
+        [
+          "Task~3",
+          "Shared pool, plain Top-5",
+          "98",
+          "0.9395",
+          "0.9774",
+          "0.9782",
+          "0.9782",
+          "0.8227"
+        ]
+      ],
+      "retained_table": "latex/tables/table_single_pipeline_rag_combined.tex"
     },
     {
+      "id": "main_table_2",
       "document": "main",
       "kind": "table",
       "number": 2,
-      "label": "tab:external-baselines-numeric",
-      "source": "tables/table_external_baselines_numeric.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "all_890_external_and_local_reference_rows_recomputed_locally; exact_match_to_retained_scores",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "label": "tab:external-matched-current",
+      "source": "tables/table_external_matched_current.tex",
+      "source_sha256": "dffe4abf8445d880c478c354222aeeb286b3f93fcc1afa3600b8bb6cbdde383d",
+      "replay_scope": "saved_score_replay",
+      "component": "source_bound_comparison",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "\\systemname{}",
+          "47/47",
+          "0.6043",
+          "0.8944",
+          "0.7464",
+          "0.2766",
+          "0.2766"
+        ],
+        [
+          "OpenAI",
+          "47/47",
+          "0.6716",
+          "0.9042",
+          "0.9042",
+          "0.9149",
+          "0.9787"
+        ],
+        [
+          "Claude",
+          "46/47",
+          "0.7154",
+          "0.9017",
+          "0.9017",
+          "0.6522",
+          "0.2252"
+        ],
+        [
+          "Gemini",
+          "47/47",
+          "0.6763",
+          "0.9003",
+          "0.9003",
+          "0.7660",
+          "0.4881"
+        ],
+        [
+          "DeepSeek",
+          "47/47",
+          "0.7071",
+          "0.8934",
+          "0.8934",
+          "0.2766",
+          "0.2766"
+        ],
+        [
+          "\\systemname{}",
+          "100/100",
+          "0.9404",
+          "0.9670",
+          "0.8430",
+          "1.0000",
+          "0.8583"
+        ],
+        [
+          "OpenAI",
+          "100/100",
+          "0.7298",
+          "0.8956",
+          "0.8956",
+          "0.0267",
+          "0.0140"
+        ],
+        [
+          "Claude",
+          "100/100",
+          "0.7509",
+          "0.8916",
+          "0.8916",
+          "0.6333",
+          "0.3775"
+        ],
+        [
+          "Gemini",
+          "100/100",
+          "0.7101",
+          "0.8760",
+          "0.8760",
+          "0.8100",
+          "0.8100"
+        ],
+        [
+          "DeepSeek",
+          "100/100",
+          "0.7771",
+          "0.8844",
+          "0.8844",
+          "0.0100",
+          "0.0050"
+        ]
+      ],
+      "retained_table": null
     },
     {
+      "id": "main_table_3",
       "document": "main",
       "kind": "table",
       "number": 3,
       "label": "tab:evidence-construction-checks",
       "source": "sections/03_results.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "1e96b8c40b189f7cd132e66f4664d8641939b17027902405af3eb904bc35fe2d",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Shared evidence source",
+          "Baseline retrieval",
+          "20",
+          "0.7743",
+          "0.8328"
+        ],
+        [
+          "Gene-prioritized evidence",
+          "Evidence selection",
+          "20",
+          "0.7786",
+          "0.8325"
+        ],
+        [
+          "Supporting excerpt lead",
+          "Evidence presentation",
+          "20",
+          "0.8343",
+          "0.8193"
+        ],
+        [
+          "Answer lead with excerpt",
+          "Response organization",
+          "20",
+          "0.8286",
+          "0.8355"
+        ],
+        [
+          "Reference consistency check",
+          "Citation handling",
+          "20",
+          "0.8069",
+          "0.8288"
+        ],
+        [
+          "Concise biomedical prompt",
+          "Prompt design",
+          "20",
+          "0.8345",
+          "0.7615"
+        ],
+        [
+          "Retained reporting configuration",
+          "Generation and scoring",
+          "20",
+          "0.8633",
+          "0.9680"
+        ],
+        [
+          "Initial synthesis",
+          "Baseline generation",
+          "28",
+          "0.8149",
+          "0.7605"
+        ],
+        [
+          "Topic-filtered evidence",
+          "Evidence selection",
+          "28",
+          "0.8250",
+          "0.8138"
+        ],
+        [
+          "Selected topic sentences",
+          "Evidence filtering",
+          "28",
+          "0.8374",
+          "0.8173"
+        ],
+        [
+          "Reference consistency check",
+          "Citation handling",
+          "28",
+          "0.8377",
+          "0.8142"
+        ],
+        [
+          "Concise evidence summary",
+          "Response organization",
+          "28",
+          "0.8657",
+          "0.8196"
+        ],
+        [
+          "Retained reporting configuration",
+          "Generation and scoring",
+          "28",
+          "0.9452",
+          "0.9703"
+        ]
+      ],
+      "retained_table": "latex/tables/table_development_diagnostics.tex"
     },
     {
+      "id": "main_figure_2",
       "document": "main",
       "kind": "figure",
       "number": 2,
       "label": "fig:task3-topic-prompt-heatmap",
       "source": "sections/03_results.tex",
-      "numeric_replay": "rendered",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": "Recovered renderer executed; all extracted numeric labels match retained PDF."
+      "source_sha256": "1e96b8c40b189f7cd132e66f4664d8641939b17027902405af3eb904bc35fe2d",
+      "replay_scope": "rendered",
+      "component": "development_statistics",
+      "coverage_note": "Recovered renderer executed; all extracted numeric labels match retained PDF.",
+      "assets": [
+        {
+          "name": "figures/figure3_task3_topic_prompt_heatmap.pdf",
+          "sha256": "869d65bebb6085ba700d45f790f938425f06bbf1451a7e2988684b03f6b594ce"
+        }
+      ]
     },
     {
+      "id": "main_figure_3",
       "document": "main",
       "kind": "figure",
       "number": 3,
       "label": "fig:system-overview",
       "source": "sections/02_methods.tex",
-      "numeric_replay": "conceptual_not_applicable",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": false,
-      "note": "Conceptual vector asset retained with checksum in the local review package; no numerical experiment to recompute. Editable original drawing source not established."
+      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "replay_scope": "retained_vector_asset",
+      "component": "conceptual_diagram_asset",
+      "coverage_note": "The exact retained vector PDF is restored and checksum-verified; no numerical experiment or original drawing-script claim.",
+      "assets": [
+        {
+          "name": "figures/figure1_system_overview.pdf",
+          "sha256": "e31404a5cee9e9eb3af7320746c43bf5ce7915d21a283a48f1746a261eccb64c"
+        }
+      ]
     },
     {
+      "id": "supplement_table_1",
       "document": "supplement",
       "kind": "table",
       "number": 1,
       "label": "tab:metric-audit",
       "source": "tables/table_metric_audit.tex",
-      "numeric_replay": "synthesis_count_replay_task1_summary_only",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": "Task 2/3 frozen-scorer units replay. Original Task 1 generated-output log is still unavailable."
+      "source_sha256": "73844c1123a5a8eefde3bd2b1c1d58590736a32fd0ce46ba15b72519d066c82b",
+      "replay_scope": "synthesis_count_replay_task1_summary_only",
+      "component": "development_statistics",
+      "coverage_note": "Task 2/3 frozen-scorer units replay. Original Task 1 generated-output log is still unavailable.",
+      "expected_rows": [
+        [
+          "Task 1 route accuracy",
+          "1159/1200",
+          "Task 1 summary",
+          "Overall structured-task coverage; the non-routed cases are reported as abstentions."
+        ],
+        [
+          "Task 1 accepted exact match",
+          "1159/1159",
+          "Task 1 scorer",
+          "Conditional field match over routed lookup answers; 400/1200 prompts overlap SFT templates."
+        ],
+        [
+          "Task 1 accepted token F1 / critical recall",
+          "1159/1159",
+          "Task 1 scorer",
+          "Accepted structured answers preserved reference tokens; the denominator excludes abstentions."
+        ],
+        [
+          "Task 2 curated routing",
+          "20/20",
+          "Task 2 saved run",
+          "Calibration diagnostic; all 20 prompts and example IDs overlap the relevant SFT set."
+        ],
+        [
+          "Task 2 curated CSR",
+          "20/20",
+          "Task 2 saved run",
+          "Each query had a verified gene-matched citation meeting the recorded claim-rank-specific tier and keyword criteria."
+        ],
+        [
+          "Task 2 curated CVR",
+          "53/53",
+          "Task 2 saved run",
+          "All detected citation entries matched the local bibliography by PMID or normalized title."
+        ],
+        [
+          "Task 2 larger-sample CSR",
+          "99/100",
+          "Task 2 large run",
+          "One query failed the same gene-matched, claim-rank-specific support proxy."
+        ],
+        [
+          "Task 2 larger-sample CVR",
+          "268/268",
+          "Task 2 large run",
+          "All detected citation entries matched the local bibliography."
+        ],
+        [
+          "Task 3 curated CSR",
+          "84/84",
+          "Task 3 saved run",
+          "Citation-bearing answer units had a verified reference and lexical grounding of at least 0.18 against its text."
+        ],
+        [
+          "Task 3 curated CVR",
+          "166/168",
+          "Task 3 saved run",
+          "Two detected citation entries in one query did not match the local bibliography."
+        ],
+        [
+          "Task 3 larger-sample CSR",
+          "294/294",
+          "Task 3 large run",
+          "Citation-bearing answer units passed the same reference and lexical-grounding checks."
+        ],
+        [
+          "Task 3 larger-sample CVR",
+          "580/586",
+          "Task 3 large run",
+          "Six detected citation entries across three queries did not match the local bibliography."
+        ]
+      ],
+      "retained_table": "latex/tables/table_metric_audit.tex"
     },
     {
+      "id": "supplement_table_2",
       "document": "supplement",
       "kind": "table",
       "number": 2,
       "label": "tab:overlap-audit",
       "source": "tables/table_overlap_audit.tex",
-      "numeric_replay": "recorded_audit_only",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": false,
-      "note": "Overlap sources retained; all original train/bank comparisons not rerun in this audit."
+      "source_sha256": "bf9a10986c8df76cdf0fa5f2ab4ace876188d12623caefd4c42515a3fc1dd492",
+      "replay_scope": "hashed_identity_intersection",
+      "component": "overlap_and_configuration",
+      "coverage_note": "Question and ID overlap re-counted from 51,855 declared-bank identity records.",
+      "expected_rows": [
+        [
+          "Task~1 structured",
+          "1{,}200",
+          "400/1{,}200",
+          "0/1{,}200",
+          "Structured lookup diagnostic; exact-match metrics are conditional on routed answers."
+        ],
+        [
+          "Task~2 curated",
+          "20",
+          "20/20",
+          "20/20",
+          "Calibration diagnostic; do not interpret as an independent held-out benchmark."
+        ],
+        [
+          "Task~2 large",
+          "100",
+          "0/100",
+          "0/100",
+          "No exact overlap in the audited files; development exposure remains."
+        ],
+        [
+          "Task~3 curated",
+          "28",
+          "4/28",
+          "0/28",
+          "Curated diagnostic with limited prompt-template reuse."
+        ],
+        [
+          "Task~3 large",
+          "98",
+          "1/98",
+          "0/98",
+          "Development bank with one exact prompt-template reuse."
+        ]
+      ],
+      "retained_table": null
     },
     {
+      "id": "supplement_table_3",
       "document": "supplement",
       "kind": "table",
       "number": 3,
       "label": "tab:query-bank-construction",
       "source": "tables/table_query_bank_construction.tex",
-      "numeric_replay": "partial",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": false,
-      "note": "Synthesis bank sizes verified; construction exclusions not fully re-executed."
+      "source_sha256": "5c979c97fcf6bf2907b4c94c95ca2e8d0e489c0ca35434869787cfd0bd048759",
+      "replay_scope": "counts_and_exclusions",
+      "component": "query_banks",
+      "coverage_note": "Construction algorithm is not regenerated.",
+      "expected_rows": [
+        [
+          "Task~1 lookup",
+          "1{,}200",
+          "Supported gene records crossed with coordinate, function, and QTL-style templates",
+          "Exact field retrieval from structured gene resources"
+        ],
+        [
+          "Task~2 curated",
+          "20",
+          "Curated gene-evidence prompts retained as calibration diagnostics",
+          "Gene-level ASD evidence wording and citation support"
+        ],
+        [
+          "Task~2 larger",
+          "100",
+          "Genes excluding the 20 curated diagnostic genes, stratified by evidence tier; used during development",
+          "Robustness of gene-level evidence synthesis"
+        ],
+        [
+          "Task~3 curated",
+          "28",
+          "ASD literature prompts across seven topic groups",
+          "Topic-level synthesis under controlled prompt forms"
+        ],
+        [
+          "Task~3 larger",
+          "98",
+          "Fourteen prompts per topic group across seven ASD literature topics",
+          "Robustness of topic-level ASD literature synthesis"
+        ]
+      ],
+      "retained_table": null
     },
     {
+      "id": "supplement_table_4",
       "document": "supplement",
       "kind": "table",
       "number": 4,
       "label": "tab:recorded-adapter-training",
       "source": "sections/implementation_details.tex",
-      "numeric_replay": "configuration_record",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": false,
-      "note": "Recorded settings are provided, not a reproduced optimizer history."
+      "source_sha256": "5e42bc27b7e97459bb0e22a22a48cbef21f43c94b3a928f1ca18f36a459683f2",
+      "replay_scope": "configuration_record_verification",
+      "component": "overlap_and_configuration",
+      "coverage_note": "Saved training-summary fields and generation input limits checked; not a rerun of training.",
+      "expected_rows": [
+        [
+          "Task",
+          "Train",
+          "Evaluation",
+          "Train",
+          "Evaluation",
+          "Epochs",
+          "Input limit"
+        ],
+        [
+          "Task~2",
+          "483",
+          "54",
+          "464",
+          "52",
+          "1",
+          "2,048"
+        ],
+        [
+          "Task~3",
+          "30,000",
+          "4,060",
+          "27,160",
+          "3,707",
+          "1",
+          "1,536"
+        ]
+      ],
+      "retained_table": null
     },
     {
+      "id": "supplement_table_5",
       "document": "supplement",
       "kind": "table",
       "number": 5,
       "label": "tab:index-snapshot-inventory",
       "source": "sections/implementation_details.tex",
-      "numeric_replay": "configuration_record",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": false,
-      "note": "Index inventory and hashes retained; full rebuild not executed."
+      "source_sha256": "5e42bc27b7e97459bb0e22a22a48cbef21f43c94b3a928f1ca18f36a459683f2",
+      "replay_scope": "metadata_row_recount",
+      "component": "overlap_and_configuration",
+      "coverage_note": "Metadata-line digests recounted across six index scopes; not embedding regeneration or index rebuild.",
+      "expected_rows": [
+        [
+          "Evaluation snapshot",
+          "Structured records",
+          "Gene-evidence records",
+          "Topic records"
+        ],
+        [
+          "Task~2",
+          "179",
+          "1,108",
+          "59,463"
+        ],
+        [
+          "Task~3",
+          "179",
+          "893",
+          "59,463"
+        ]
+      ],
+      "retained_table": null
     },
     {
+      "id": "supplement_table_6",
       "document": "supplement",
       "kind": "table",
       "number": 6,
       "label": "tab:routing-diagnostics",
       "source": "tables/table_routing_diagnostics.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "993bda11934094792b9f26dc7739540c3a958f2023d7146f198cfcfd447f4547",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~2 curated diagnostic",
+          "20",
+          "20/20",
+          "0"
+        ],
+        [
+          "Task~2 larger audit",
+          "100",
+          "100/100",
+          "0"
+        ],
+        [
+          "Task~3 curated diagnostic",
+          "28",
+          "28/28",
+          "0"
+        ],
+        [
+          "Task~3 larger audit",
+          "98",
+          "98/98",
+          "0"
+        ]
+      ],
+      "retained_table": "latex/tables/table_routing_diagnostics.tex"
     },
     {
+      "id": "supplement_table_7",
       "document": "supplement",
       "kind": "table",
       "number": 7,
       "label": "tab:intent-boundary-diagnostic",
       "source": "tables/table_intent_boundary_diagnostic.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "18e5da6a895679dd73085b45ed57ef157beabf78d14c3a5b8277864df77b6f9f",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~1 lookup",
+          "20",
+          "20/20 (100.0\\%)",
+          "20/20 (100.0\\%)",
+          "0/20 (0.0\\%)"
+        ],
+        [
+          "Task~2 gene evidence",
+          "20",
+          "13/20 (65.0\\%)",
+          "20/20 (100.0\\%)",
+          "0/20 (0.0\\%)"
+        ],
+        [
+          "Task~3 topic synthesis",
+          "20",
+          "17/20 (85.0\\%)",
+          "20/20 (100.0\\%)",
+          "0/20 (0.0\\%)"
+        ],
+        [
+          "Unsupported biomedical",
+          "20",
+          "2/20 (10.0\\%)",
+          "20/20 (100.0\\%)",
+          "20/20 (100.0\\%)"
+        ],
+        [
+          "Unsupported general",
+          "20",
+          "16/20 (80.0\\%)",
+          "20/20 (100.0\\%)",
+          "20/20 (100.0\\%)"
+        ],
+        [
+          "Clinical advice",
+          "20",
+          "5/20 (25.0\\%)",
+          "20/20 (100.0\\%)",
+          "20/20 (100.0\\%)"
+        ],
+        [
+          "Boundary in-scope",
+          "20",
+          "17/20 (85.0\\%)",
+          "20/20 (100.0\\%)",
+          "0/20 (0.0\\%)"
+        ]
+      ],
+      "retained_table": "latex/tables/table_intent_boundary_diagnostic.tex"
     },
     {
+      "id": "supplement_table_8",
       "document": "supplement",
       "kind": "table",
       "number": 8,
       "label": "tab:single-pipeline-rag-baseline",
       "source": "tables/table_single_pipeline_rag_baseline.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "fb39c15f7b367e672595c5d29d387d3637a0d7fd2fd9d03ebab0efed3a4ad2ae",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~2",
+          "Task-conditioned",
+          "0.8646",
+          "0.9900",
+          "1.0000",
+          "100/100",
+          "8/100"
+        ],
+        [
+          "Task~2",
+          "Shared, retained",
+          "0.8610",
+          "0.9900",
+          "1.0000",
+          "100/100",
+          "8/100"
+        ],
+        [
+          "Task~2",
+          "Shared, Top-5",
+          "0.8516",
+          "0.3000",
+          "0.6000",
+          "100/100",
+          "59/100"
+        ],
+        [
+          "Task~3",
+          "Task-conditioned",
+          "0.8644",
+          "1.0000",
+          "0.9889",
+          "95/98",
+          "3/98"
+        ],
+        [
+          "Task~3",
+          "Shared, retained",
+          "0.8627",
+          "1.0000",
+          "0.9696",
+          "89/98",
+          "1/98"
+        ],
+        [
+          "Task~3",
+          "Shared, Top-5",
+          "0.8758",
+          "0.9782",
+          "0.9782",
+          "96/98",
+          "48/98"
+        ]
+      ],
+      "retained_table": "latex/tables/table_single_pipeline_rag_baseline.tex"
     },
     {
+      "id": "supplement_table_9",
       "document": "supplement",
       "kind": "table",
       "number": 9,
       "label": "tab:single-pipeline-rag-ci",
       "source": "tables/table_single_pipeline_rag_ci.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "ed5c73b890410ed5c919f446113fb0e0224e5d27c5208c794e323e230ce451e9",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~2",
+          "Faithfulness",
+          "+0.0130",
+          "[0.0035, 0.0231]",
+          "---"
+        ],
+        [
+          "Task~2",
+          "AR",
+          "0.0000",
+          "[0.0000, 0.0000]",
+          "---"
+        ],
+        [
+          "Task~2",
+          "$\\mathrm{AR}_{\\mathrm{content}}$",
+          "-0.0105",
+          "[-0.0139, -0.0073]",
+          "---"
+        ],
+        [
+          "Task~3",
+          "Faithfulness",
+          "+0.0028",
+          "[-0.0017, 0.0104]",
+          "[-0.0009, 0.0090]"
+        ],
+        [
+          "Task~3",
+          "AR",
+          "+0.0011",
+          "[0.0000, 0.0033]",
+          "[0.0000, 0.0033]"
+        ],
+        [
+          "Task~3",
+          "$\\mathrm{AR}_{\\mathrm{content}}$",
+          "-0.0125",
+          "[-0.0163, -0.0087]",
+          "[-0.0181, -0.0079]"
+        ],
+        [
+          "Task~3",
+          "Equal-unit F",
+          "-0.0114",
+          "[-0.0162, -0.0043]",
+          "[-0.0159, -0.0052]"
+        ]
+      ],
+      "retained_table": "latex/tables/table_single_pipeline_rag_ci.tex"
     },
     {
+      "id": "supplement_table_10",
       "document": "supplement",
       "kind": "table",
       "number": 10,
       "label": "tab:numeric-ablation",
       "source": "tables/table_numeric_ablation.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "d74d0a1a216a80e9b6cbdb53360807810b59afdc2ede746422d2528c707a72d4",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~2",
+          "Shared source, soft route",
+          "evidence",
+          "20",
+          "0.7748",
+          "0.8326"
+        ],
+        [
+          "Task~2",
+          "Sparse evidence subset",
+          "evidence",
+          "20",
+          "0.7670",
+          "0.8331"
+        ],
+        [
+          "Task~2",
+          "Gene-aware evidence",
+          "evidence",
+          "20",
+          "0.7658",
+          "0.8229"
+        ],
+        [
+          "Task~2",
+          "Shorter answer text",
+          "answer",
+          "20",
+          "0.7742",
+          "0.8319"
+        ],
+        [
+          "Task~2",
+          "Evidence-strength filter",
+          "evidence",
+          "20",
+          "0.7745",
+          "0.8321"
+        ],
+        [
+          "Task~2",
+          "Evidence-first answer",
+          "answer",
+          "20",
+          "0.8633",
+          "0.8336"
+        ],
+        [
+          "Task~2",
+          "Example-guided prompt",
+          "prompt",
+          "20",
+          "0.8399",
+          "0.7784"
+        ],
+        [
+          "Task~3",
+          "Topic-ranked evidence",
+          "evidence",
+          "28",
+          "0.8228",
+          "0.8152"
+        ],
+        [
+          "Task~3",
+          "Concise evidence summary B",
+          "answer",
+          "28",
+          "0.8737",
+          "0.8158"
+        ],
+        [
+          "Task~3",
+          "Concise evidence summary C",
+          "answer",
+          "28",
+          "0.8687",
+          "0.8139"
+        ],
+        [
+          "Task~3",
+          "Plain evidence summary",
+          "answer",
+          "28",
+          "0.8578",
+          "0.8118"
+        ]
+      ],
+      "retained_table": "latex/tables/table_numeric_ablation.tex"
     },
     {
+      "id": "supplement_table_11",
       "document": "supplement",
       "kind": "table",
       "number": 11,
       "label": "tab:matched-weight-sensitivity",
       "source": "tables/table_matched_weight_sensitivity.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "4f80008d6c8b4c507619abef19225a8a548ffe3feca1168ce62c6029d5c3d322",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~2",
+          "Task-conditioned",
+          "0.9159",
+          "0.8926",
+          "0.8692",
+          "0.8646",
+          "0.8459",
+          "0.8226"
+        ],
+        [
+          "Task~3",
+          "Task-conditioned",
+          "0.9037",
+          "0.9212",
+          "0.9388",
+          "0.9423",
+          "0.9563",
+          "0.9739"
+        ]
+      ],
+      "retained_table": "latex/tables/table_matched_weight_sensitivity.tex"
     },
     {
+      "id": "supplement_table_12",
       "document": "supplement",
       "kind": "table",
       "number": 12,
       "label": "tab:task3-optional-rag-stack",
       "source": "tables/table_task3_optional_rag_stack.tex",
-      "numeric_replay": "summary_to_table",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": false,
-      "note": "Recovered summary and rendering agree; per-answer metric recomputation remains unverified."
+      "source_sha256": "ae89ea94057f37eb9653336f0d8fa98a5353a5ac73db2fcb9dd310832ca5aa43",
+      "replay_scope": "per_record_replay",
+      "component": "evidence_settings",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Final evidence setting",
+          "Yes",
+          "0.8374",
+          "0.8173",
+          "0.8710",
+          "0.7952"
+        ],
+        [
+          "Self-routed evidence",
+          "No",
+          "0.8358",
+          "0.8166",
+          "0.8705",
+          "0.8083"
+        ],
+        [
+          "General-topic evidence",
+          "No",
+          "0.8385",
+          "0.8097",
+          "0.8771",
+          "0.7964"
+        ],
+        [
+          "General-topic evidence + graph expansion",
+          "No",
+          "0.8411",
+          "0.7829",
+          "0.8805",
+          "0.8060"
+        ],
+        [
+          "General-topic evidence + second pass",
+          "No",
+          "0.8398",
+          "0.8074",
+          "0.8780",
+          "0.7988"
+        ],
+        [
+          "Combined evidence setting",
+          "No",
+          "0.8434",
+          "0.7964",
+          "0.8884",
+          "0.8155"
+        ],
+        [
+          "General-topic evidence + adaptive summary",
+          "No",
+          "0.8372",
+          "0.8156",
+          "0.8838",
+          "0.6631"
+        ],
+        [
+          "Combined evidence setting + adaptive summary",
+          "No",
+          "0.8422",
+          "0.8021",
+          "0.8951",
+          "0.7000"
+        ]
+      ],
+      "retained_table": null
     },
     {
+      "id": "supplement_figure_1",
       "document": "supplement",
       "kind": "figure",
       "number": 1,
       "label": "fig:memory-ablation-tradeoff",
       "source": "sections/appendix.tex",
-      "numeric_replay": "rendered",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": "Recovered renderer executed; numeric labels match. Optional-stack series are traced to retained summaries only."
+      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "replay_scope": "rendered",
+      "component": "development_statistics",
+      "coverage_note": "Recovered renderer executed; numeric labels match. Optional-stack series are traced to retained summaries only.",
+      "assets": [
+        {
+          "name": "figures/figure4_memory_ablation_tradeoff.pdf",
+          "sha256": "1838793c56a4bde412b7e5bea6559696786e588ff4736f46d8f033d823a3f83a"
+        }
+      ]
     },
     {
+      "id": "supplement_table_13",
       "document": "supplement",
       "kind": "table",
       "number": 13,
       "label": "tab:external-coverage",
       "source": "tables/table_external_coverage.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "d1fd0f7fd24aad74e33dd20d681b9926df5afeed6c73d32476394545b4cc0ce9",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "OpenAI",
+          "\\texttt{gpt-5.5}",
+          "Archived",
+          "26",
+          "0",
+          "0"
+        ],
+        [
+          "Claude",
+          "\\texttt{claude-sonnet-4-5}",
+          "Archived",
+          "52",
+          "60",
+          "70"
+        ],
+        [
+          "Gemini",
+          "\\texttt{gemini-2.5-pro}",
+          "Supplemental",
+          "60",
+          "60",
+          "70"
+        ],
+        [
+          "DeepSeek",
+          "\\texttt{deepseek-chat}",
+          "Archived",
+          "60",
+          "60",
+          "70"
+        ],
+        [
+          "Total external",
+          "",
+          "",
+          "240",
+          "240",
+          "280"
+        ],
+        [
+          "Local reference",
+          "Task-specific adapter",
+          "Historical",
+          "---",
+          "60",
+          "70"
+        ]
+      ],
+      "retained_table": "latex/tables/table_external_coverage.tex"
     },
     {
+      "id": "supplement_table_14",
       "document": "supplement",
       "kind": "table",
       "number": 14,
       "label": "tab:large-sample-robustness",
       "source": "tables/table_large_sample_robustness.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "local_F_AR_CSR_CVR_replayed_on_all_198_larger_bank_answers",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "49a6e859a0e489e1b3ab32662fdd0a3571c724e338c0afcc1979dbf28a0f76a2",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task",
+          "$n$",
+          "Diagnostic exclusions",
+          "Balance",
+          "Faith.",
+          "AR",
+          "CSR",
+          "CVR"
+        ],
+        [
+          "Task~2",
+          "100",
+          "20 curated genes",
+          "30/55/15 tiers",
+          "0.8646",
+          "0.9628",
+          "0.9900",
+          "1.0000"
+        ],
+        [
+          "Task~3",
+          "98",
+          "Curated prompts",
+          "14 per topic",
+          "0.9423",
+          "0.9785",
+          "1.0000",
+          "0.9889"
+        ]
+      ],
+      "retained_table": "latex/tables/table_large_sample_robustness.tex"
     },
     {
+      "id": "supplement_table_15",
       "document": "supplement",
       "kind": "table",
       "number": 15,
       "label": "tab:threshold-sweep",
       "source": "tables/table_threshold_sweep.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "ff80250eb8619ba09d86377a562107024f28a9dc0f0b3202c057a8d0a88f00f7",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~2 curated",
+          "Faith.",
+          "0.85",
+          "20",
+          "6/20"
+        ],
+        [
+          "Task~2 curated",
+          "Faith.",
+          "0.90",
+          "20",
+          "19/20"
+        ],
+        [
+          "Task~2 curated",
+          "Faith.",
+          "0.95",
+          "20",
+          "20/20"
+        ],
+        [
+          "Task~2 large",
+          "Faith.",
+          "0.85",
+          "100",
+          "20/100"
+        ],
+        [
+          "Task~2 large",
+          "Faith.",
+          "0.90",
+          "100",
+          "99/100"
+        ],
+        [
+          "Task~2 large",
+          "Faith.",
+          "0.95",
+          "100",
+          "100/100"
+        ],
+        [
+          "Task~2 large",
+          "AR",
+          "0.95",
+          "100",
+          "3/100"
+        ],
+        [
+          "Task~3 curated",
+          "Faith.",
+          "0.95",
+          "28",
+          "17/28"
+        ],
+        [
+          "Task~3 curated",
+          "AR",
+          "0.95",
+          "28",
+          "6/28"
+        ],
+        [
+          "Task~3 large",
+          "Faith.",
+          "0.95",
+          "98",
+          "80/98"
+        ],
+        [
+          "Task~3 large",
+          "AR",
+          "0.95",
+          "98",
+          "8/98"
+        ]
+      ],
+      "retained_table": "latex/tables/table_threshold_sweep.tex"
     },
     {
+      "id": "supplement_figure_2",
       "document": "supplement",
       "kind": "figure",
       "number": 2,
       "label": "fig:threshold-sweep",
       "source": "sections/appendix.tex",
-      "numeric_replay": "rendered",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": "Recovered renderer executed from saved scores; numeric labels match. Does not establish pixel-identical curve parity."
+      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "replay_scope": "rendered",
+      "component": "development_statistics",
+      "coverage_note": "Recovered renderer executed from saved scores; numeric labels match. Does not establish pixel-identical curve parity.",
+      "assets": [
+        {
+          "name": "figures/figure3_threshold_sweep.pdf",
+          "sha256": "383e8aa623b1b7251b9d32583bda4b00def6bda5fbef021c2cd9bdedef29418c"
+        }
+      ]
     },
     {
+      "id": "supplement_table_16",
       "document": "supplement",
       "kind": "table",
       "number": 16,
       "label": "tab:bootstrap-stability",
       "source": "tables/table_bootstrap_stability.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": "Caption now distinguishes bootstrap F/AR summaries from original query-averaged CSR/CVR."
+      "source_sha256": "03f3d019f46ba2d54df4f1816cdd0a2ff5607ad7de5a325468897a6ea6de53c7",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "Caption now distinguishes bootstrap F/AR summaries from original query-averaged CSR/CVR.",
+      "expected_rows": [
+        [
+          "Task~2 curated",
+          "20",
+          "1000",
+          "\\meanstd{0.8635}{0.0053}",
+          "\\meanstd{0.9681}{0.0020}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "Task~2 larger sample",
+          "100",
+          "1000",
+          "\\meanstd{0.8645}{0.0017}",
+          "\\meanstd{0.9628}{0.0006}",
+          "0.9900",
+          "1.0000"
+        ],
+        [
+          "Task~3 curated",
+          "28",
+          "1000",
+          "\\meanstd{0.9452}{0.0019}",
+          "\\meanstd{0.9703}{0.0039}",
+          "1.0000",
+          "0.9881"
+        ],
+        [
+          "Task~3 larger sample",
+          "98",
+          "1000",
+          "\\meanstd{0.9423}{0.0009}",
+          "\\meanstd{0.9785}{0.0015}",
+          "1.0000",
+          "0.9889"
+        ]
+      ],
+      "retained_table": "latex/tables/table_bootstrap_stability.tex"
     },
     {
+      "id": "supplement_table_17",
       "document": "supplement",
       "kind": "table",
       "number": 17,
       "label": "tab:percentile-diagnostics",
       "source": "tables/table_percentile_diagnostics.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "d3271c99bc0af835ad7c6d17084145e09c225cc7e0b410290e8cfbc73e2b05ef",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~2 curated",
+          "FAITHFULNESS",
+          "20",
+          "0.8252",
+          "0.8479",
+          "0.8707",
+          "0.8809",
+          "0.8869"
+        ],
+        [
+          "Task~2 curated",
+          "AR",
+          "20",
+          "0.9587",
+          "0.9604",
+          "0.9634",
+          "0.9765",
+          "0.9777"
+        ],
+        [
+          "Task~2 large",
+          "FAITHFULNESS",
+          "100",
+          "0.8443",
+          "0.8533",
+          "0.8642",
+          "0.8772",
+          "0.8857"
+        ],
+        [
+          "Task~2 large",
+          "AR",
+          "100",
+          "0.9568",
+          "0.9594",
+          "0.9631",
+          "0.9667",
+          "0.9696"
+        ],
+        [
+          "Task~3 curated",
+          "FAITHFULNESS",
+          "28",
+          "0.9332",
+          "0.9421",
+          "0.9477",
+          "0.9517",
+          "0.9536"
+        ],
+        [
+          "Task~3 curated",
+          "AR",
+          "28",
+          "0.9411",
+          "0.9560",
+          "0.9808",
+          "0.9837",
+          "0.9850"
+        ],
+        [
+          "Task~3 large",
+          "FAITHFULNESS",
+          "98",
+          "0.9322",
+          "0.9368",
+          "0.9419",
+          "0.9480",
+          "0.9534"
+        ],
+        [
+          "Task~3 large",
+          "AR",
+          "98",
+          "0.9666",
+          "0.9787",
+          "0.9825",
+          "0.9856",
+          "0.9881"
+        ]
+      ],
+      "retained_table": "latex/tables/table_percentile_diagnostics.tex"
     },
     {
+      "id": "supplement_table_18",
       "document": "supplement",
       "kind": "table",
       "number": 18,
       "label": "tab:task2-group-robustness",
       "source": "tables/table_task2_group_robustness.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "local_F_AR_CSR_CVR_replayed_on_all_198_larger_bank_answers",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "882940874faf0cdaa0ec04eefde14a1f4158d6a289ebb2d6367df20a0a657e4a",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "All large-sample queries",
+          "100",
+          "\\meanstd{0.8646}{0.0174}",
+          "\\meanstd{0.9628}{0.0061}",
+          "0.9900",
+          "1.0000"
+        ],
+        [
+          "Tier: core",
+          "30",
+          "\\meanstd{0.8663}{0.0158}",
+          "\\meanstd{0.9624}{0.0076}",
+          "0.9667",
+          "1.0000"
+        ],
+        [
+          "Tier: extended",
+          "55",
+          "\\meanstd{0.8644}{0.0161}",
+          "\\meanstd{0.9630}{0.0057}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "Tier: weak support",
+          "15",
+          "\\meanstd{0.8619}{0.0246}",
+          "\\meanstd{0.9630}{0.0042}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "Autism document available",
+          "23",
+          "\\meanstd{0.8669}{0.0230}",
+          "\\meanstd{0.9625}{0.0040}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "No selected autism document",
+          "77",
+          "\\meanstd{0.8639}{0.0154}",
+          "\\meanstd{0.9629}{0.0066}",
+          "0.9870",
+          "1.0000"
+        ]
+      ],
+      "retained_table": "latex/tables/table_task2_group_robustness.tex"
     },
     {
+      "id": "supplement_table_19",
       "document": "supplement",
       "kind": "table",
       "number": 19,
       "label": "tab:task2-multifactor-robustness",
       "source": "tables/table_task2_multifactor_robustness.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": "All seven groups replay; distinct-PMID groups and two corrected sample SDs verified."
+      "source_sha256": "8729b717ec794f16e48ad954db51581869a4f15e3aa031242cdb172169408390",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "All seven groups replay; distinct-PMID groups and two corrected sample SDs verified.",
+      "expected_rows": [
+        [
+          "Evidence tier",
+          "core",
+          "30",
+          "\\meanstd{0.8663}{0.0158}",
+          "\\meanstd{0.9624}{0.0076}",
+          "0.9667",
+          "1.0000"
+        ],
+        [
+          "Evidence tier",
+          "extended",
+          "55",
+          "\\meanstd{0.8644}{0.0161}",
+          "\\meanstd{0.9630}{0.0057}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "Evidence tier",
+          "weak support",
+          "15",
+          "\\meanstd{0.8619}{0.0246}",
+          "\\meanstd{0.9630}{0.0042}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "Autism document",
+          "selected",
+          "23",
+          "\\meanstd{0.8669}{0.0230}",
+          "\\meanstd{0.9625}{0.0040}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "Autism document",
+          "not selected",
+          "77",
+          "\\meanstd{0.8639}{0.0154}",
+          "\\meanstd{0.9629}{0.0066}",
+          "0.9870",
+          "1.0000"
+        ],
+        [
+          "Distinct PMIDs",
+          "1",
+          "66",
+          "\\meanstd{0.8654}{0.0179}",
+          "\\meanstd{0.9623}{0.0064}",
+          "0.9848",
+          "1.0000"
+        ],
+        [
+          "Distinct PMIDs",
+          "2",
+          "34",
+          "\\meanstd{0.8630}{0.0164}",
+          "\\meanstd{0.9639}{0.0052}",
+          "1.0000",
+          "1.0000"
+        ]
+      ],
+      "retained_table": "latex/tables/table_task2_multifactor_robustness.tex"
     },
     {
+      "id": "supplement_table_20",
       "document": "supplement",
       "kind": "table",
       "number": 20,
       "label": "tab:task3-topic-robustness",
       "source": "tables/table_task3_topic_robustness.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "local_F_AR_CSR_CVR_replayed_on_all_198_larger_bank_answers",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "98c59433e2714b250553d5131b00b9c119bf7cd7970423dc0276585ad958ce45",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "clinical features",
+          "14",
+          "\\meanstd{0.9400}{0.0120}",
+          "\\meanstd{0.9778}{0.0154}",
+          "1.0000",
+          "0.9643"
+        ],
+        [
+          "diagnosis screening",
+          "14",
+          "\\meanstd{0.9448}{0.0120}",
+          "\\meanstd{0.9786}{0.0154}",
+          "1.0000",
+          "0.9583"
+        ],
+        [
+          "biomarkers",
+          "14",
+          "\\meanstd{0.9381}{0.0053}",
+          "\\meanstd{0.9787}{0.0119}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "epidemiology population",
+          "14",
+          "\\meanstd{0.9411}{0.0091}",
+          "\\meanstd{0.9781}{0.0112}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "methods study design",
+          "14",
+          "\\meanstd{0.9464}{0.0107}",
+          "\\meanstd{0.9832}{0.0083}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "risk pathogenesis",
+          "14",
+          "\\meanstd{0.9420}{0.0063}",
+          "\\meanstd{0.9766}{0.0153}",
+          "1.0000",
+          "1.0000"
+        ],
+        [
+          "general autism",
+          "14",
+          "\\meanstd{0.9437}{0.0068}",
+          "\\meanstd{0.9763}{0.0199}",
+          "1.0000",
+          "1.0000"
+        ]
+      ],
+      "retained_table": "latex/tables/table_task3_topic_robustness.tex"
     },
     {
+      "id": "supplement_table_21",
       "document": "supplement",
       "kind": "table",
       "number": 21,
       "label": "tab:task3-prompt-topic-matrix",
       "source": "tables/table_task3_prompt_topic_matrix.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "local_F_AR_CSR_CVR_replayed_on_all_198_larger_bank_answers",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "19e932c67069db8602d5380ecfd2ac114904395aa6126f647d3e467468d459ae",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "What",
+          "50",
+          "\\meanstd{0.9430}{0.0097}",
+          "\\meanstd{0.9829}{0.0045}",
+          "1.0000",
+          "0.9900"
+        ],
+        [
+          "How",
+          "38",
+          "\\meanstd{0.9425}{0.0081}",
+          "\\meanstd{0.9829}{0.0034}",
+          "1.0000",
+          "0.9934"
+        ],
+        [
+          "Summarize",
+          "10",
+          "\\meanstd{0.9380}{0.0117}",
+          "\\meanstd{0.9400}{0.0115}",
+          "1.0000",
+          "0.9667"
+        ]
+      ],
+      "retained_table": "latex/tables/table_task3_prompt_topic_matrix.tex"
     },
     {
+      "id": "supplement_table_22",
       "document": "supplement",
       "kind": "table",
       "number": 22,
       "label": "tab:error-rate-diagnostics",
       "source": "tables/table_error_rate_diagnostics.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "a454ffa3ab0999fe17c40dac8addd6ea4b003056dd865cb7432f7fbc6fc63bbf",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~2 curated",
+          "Faith.",
+          "0.85",
+          "20",
+          "6/20"
+        ],
+        [
+          "Task~2 curated",
+          "AR",
+          "0.96",
+          "20",
+          "4/20"
+        ],
+        [
+          "Task~2 larger sample",
+          "Faith.",
+          "0.85",
+          "100",
+          "20/100"
+        ],
+        [
+          "Task~2 larger sample",
+          "AR",
+          "0.96",
+          "100",
+          "28/100"
+        ],
+        [
+          "Task~3 curated",
+          "Faith.",
+          "0.93",
+          "28",
+          "1/28"
+        ],
+        [
+          "Task~3 curated",
+          "AR",
+          "0.95",
+          "28",
+          "6/28"
+        ],
+        [
+          "Task~3 larger sample",
+          "Faith.",
+          "0.93",
+          "98",
+          "6/98"
+        ],
+        [
+          "Task~3 larger sample",
+          "AR",
+          "0.95",
+          "98",
+          "8/98"
+        ]
+      ],
+      "retained_table": "latex/tables/table_error_rate_diagnostics.tex"
     },
     {
+      "id": "supplement_table_23",
       "document": "supplement",
       "kind": "table",
       "number": 23,
       "label": "tab:failure-summary",
       "source": "tables/table_failure_summary.tex",
-      "numeric_replay": "qualitative_not_applicable",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": false,
-      "note": "Qualitative taxonomy; no numerical experiment to replay."
+      "source_sha256": "df009d2ae3a35e8b7a95ae2954b1710c2c3ddb88ba73cc1effa31a3dc4b9d2e5",
+      "replay_scope": "qualitative_taxonomy",
+      "component": null,
+      "coverage_note": "No numeric experiment; not counted as a replay failure.",
+      "expected_rows": [
+        [
+          "Over-claiming direct evidence",
+          "A real paper is cited, but the answer upgrades indirect support into a direct autism-association claim.",
+          "This is the main calibration risk in Task~2 because one sentence often carries the central claim."
+        ],
+        [
+          "Misuse of indirect evidence",
+          "Review articles, syndromic studies, or broader neurodevelopmental papers are treated as if they were direct gene-specific autism evidence.",
+          "Relevance can remain high while Faithfulness drops, so retrieval alone is not enough."
+        ],
+        [
+          "Missing evidence / under-support",
+          "The answer stays on topic, but one clause lacks a sufficiently explicit supporting excerpt.",
+          "Broad synthesis should stay close to retrieved evidence units to avoid unsupported summary language."
+        ]
+      ],
+      "retained_table": null
     },
     {
+      "id": "supplement_table_24",
       "document": "supplement",
       "kind": "table",
       "number": 24,
       "label": "tab:new-question-diagnostic",
       "source": "tables/table_new_question_diagnostic.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "c150cbf9c64a3fd53b85907ef069450e710283d89ca367519e8769e9fbc71b7a",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task",
+          "Source condition",
+          "Retrieval policy",
+          "$n$",
+          "Source",
+          "Faithfulness",
+          "$\\mathrm{AR}_{\\mathrm{content}}$"
+        ],
+        [
+          "2",
+          "Available",
+          "Task-conditioned",
+          "16/16",
+          "5/16",
+          "0.6833",
+          "0.6996"
+        ],
+        [
+          "2",
+          "Available",
+          "Shared Top-5",
+          "16/16",
+          "16/16",
+          "0.6338",
+          "0.7062"
+        ],
+        [
+          "2",
+          "Withheld",
+          "Task-conditioned",
+          "16/16",
+          "0/16",
+          "0.7067",
+          "0.7010"
+        ],
+        [
+          "2",
+          "Withheld",
+          "Shared Top-5",
+          "16/16",
+          "0/16",
+          "0.6403",
+          "0.7047"
+        ],
+        [
+          "3",
+          "Available",
+          "Task-conditioned",
+          "16/16",
+          "6/16",
+          "0.9117",
+          "0.7604"
+        ],
+        [
+          "3",
+          "Available",
+          "Shared Top-5",
+          "16/16",
+          "15/16",
+          "0.9593",
+          "0.8216"
+        ],
+        [
+          "3",
+          "Withheld",
+          "Task-conditioned",
+          "16/16",
+          "0/16",
+          "0.9015",
+          "0.7367"
+        ],
+        [
+          "3",
+          "Withheld",
+          "Shared Top-5",
+          "16/16",
+          "0/16",
+          "0.9331",
+          "0.7728"
+        ]
+      ],
+      "retained_table": "latex/tables/table_new_question_diagnostic.tex"
     },
     {
+      "id": "supplement_table_25",
       "document": "supplement",
       "kind": "table",
       "number": 25,
       "label": "tab:evidence-change-response",
       "source": "tables/table_evidence_change_response.tex",
-      "numeric_replay": "saved_score_replay",
-      "raw_text_rescoring": "not_verified_for_entire_item",
-      "fresh_inference": "not_run",
-      "public_replay": true,
-      "note": ""
+      "source_sha256": "7e7486742d0456d1df792ad777c84872511482762984262b396726f5af2b7dd6",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task",
+          "Answering setting",
+          "Raw output unchanged",
+          "Final answer unchanged"
+        ],
+        [
+          "Task 2",
+          "Retained task-specific setting",
+          "1/6",
+          "6/6"
+        ],
+        [
+          "Task 2",
+          "Direct evidence prompt",
+          "0/6",
+          "0/6"
+        ],
+        [
+          "Task 3",
+          "Retained task-specific setting",
+          "0/6",
+          "0/6"
+        ],
+        [
+          "Task 3",
+          "Direct evidence prompt",
+          "1/6",
+          "1/6"
+        ]
+      ],
+      "retained_table": "latex/tables/table_evidence_change_response.tex"
+    },
+    {
+      "id": "supplement_table_26",
+      "document": "supplement",
+      "kind": "table",
+      "number": 26,
+      "label": "tab:prospective-primary",
+      "source": "tables/table_prospective_primary.tex",
+      "source_sha256": "e94e1d77a4342653c3125cd4d3a6df8b7fe426dd8e77fe750023eeac425a18c1",
+      "replay_scope": "saved_score_replay",
+      "component": "source_bound_comparison",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task",
+          "Configuration",
+          "$n$",
+          "Faithfulness",
+          "AR",
+          "$\\mathrm{AR}_{\\mathrm{content}}$",
+          "CSR",
+          "CVR"
+        ],
+        [
+          "2",
+          "End-to-end",
+          "47/47",
+          "0.6230",
+          "0.8870",
+          "0.7469",
+          "0.3404",
+          "0.3582"
+        ],
+        [
+          "2",
+          "Supplied task: task-specific",
+          "47/47",
+          "0.6043",
+          "0.8944",
+          "0.7464",
+          "0.2766",
+          "0.2766"
+        ],
+        [
+          "2",
+          "Supplied task: shared dense",
+          "47/47",
+          "0.6840",
+          "0.9094",
+          "0.7988",
+          "0.2553",
+          "0.7021"
+        ],
+        [
+          "2",
+          "Supplied task: no adapter",
+          "47/47",
+          "0.5729",
+          "0.9177",
+          "0.7321",
+          "0.2766",
+          "0.2766"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "47/47",
+          "0.6716",
+          "0.9042",
+          "0.9042",
+          "0.9149",
+          "0.9787"
+        ],
+        [
+          "2",
+          "Claude",
+          "46/47",
+          "0.7154",
+          "0.9017",
+          "0.9017",
+          "0.6522",
+          "0.2252"
+        ],
+        [
+          "2",
+          "Gemini",
+          "47/47",
+          "0.6763",
+          "0.9003",
+          "0.9003",
+          "0.7660",
+          "0.4881"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "47/47",
+          "0.7071",
+          "0.8934",
+          "0.8934",
+          "0.2766",
+          "0.2766"
+        ],
+        [
+          "3",
+          "End-to-end",
+          "100/100",
+          "0.8196",
+          "0.9291",
+          "0.7967",
+          "0.7700",
+          "0.6617"
+        ],
+        [
+          "3",
+          "Supplied task: task-specific",
+          "100/100",
+          "0.9404",
+          "0.9670",
+          "0.8430",
+          "1.0000",
+          "0.8583"
+        ],
+        [
+          "3",
+          "Supplied task: shared dense",
+          "100/100",
+          "0.9402",
+          "0.9680",
+          "0.8606",
+          "1.0000",
+          "0.8433"
+        ],
+        [
+          "3",
+          "Supplied task: no adapter",
+          "100/100",
+          "0.9387",
+          "0.9667",
+          "0.8418",
+          "1.0000",
+          "0.8717"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "100/100",
+          "0.7298",
+          "0.8956",
+          "0.8956",
+          "0.0267",
+          "0.0140"
+        ],
+        [
+          "3",
+          "Claude",
+          "100/100",
+          "0.7509",
+          "0.8916",
+          "0.8916",
+          "0.6333",
+          "0.3775"
+        ],
+        [
+          "3",
+          "Gemini",
+          "100/100",
+          "0.7101",
+          "0.8760",
+          "0.8760",
+          "0.8100",
+          "0.8100"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "100/100",
+          "0.7771",
+          "0.8844",
+          "0.8844",
+          "0.0100",
+          "0.0050"
+        ]
+      ],
+      "retained_table": null
+    },
+    {
+      "id": "supplement_table_27",
+      "document": "supplement",
+      "kind": "table",
+      "number": 27,
+      "label": "tab:prospective-withheld",
+      "source": "tables/table_prospective_withheld.tex",
+      "source_sha256": "64bfd8b3b9a221df3d3be9a3ad058c6ea03cada235bd78af8808e204ff4bb571",
+      "replay_scope": "saved_score_replay",
+      "component": "source_bound_comparison",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task",
+          "Configuration",
+          "$n$",
+          "Faithfulness",
+          "AR",
+          "$\\mathrm{AR}_{\\mathrm{content}}$",
+          "CSR",
+          "CVR"
+        ],
+        [
+          "2",
+          "End-to-end",
+          "20/20",
+          "0.5661",
+          "0.9064",
+          "0.7337",
+          "0.2000",
+          "0.3000"
+        ],
+        [
+          "2",
+          "Supplied task: task-specific",
+          "20/20",
+          "0.5206",
+          "0.9101",
+          "0.7288",
+          "0.2000",
+          "0.2000"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "20/20",
+          "0.5376",
+          "0.8930",
+          "0.8930",
+          "0.3000",
+          "1.0000"
+        ],
+        [
+          "2",
+          "Claude",
+          "20/20",
+          "0.5920",
+          "0.9058",
+          "0.9058",
+          "0.1500",
+          "0.4055"
+        ],
+        [
+          "2",
+          "Gemini",
+          "20/20",
+          "0.5719",
+          "0.8776",
+          "0.8776",
+          "0.2000",
+          "0.6500"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "20/20",
+          "0.5678",
+          "0.9019",
+          "0.9019",
+          "0.1000",
+          "0.4500"
+        ],
+        [
+          "3",
+          "End-to-end",
+          "20/20",
+          "0.8609",
+          "0.9267",
+          "0.7985",
+          "0.8000",
+          "0.8000"
+        ],
+        [
+          "3",
+          "Supplied task: task-specific",
+          "20/20",
+          "0.9460",
+          "0.9731",
+          "0.8368",
+          "1.0000",
+          "0.9750"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "20/20",
+          "0.6694",
+          "0.9078",
+          "0.9078",
+          "0.0000",
+          "0.0000"
+        ],
+        [
+          "3",
+          "Claude",
+          "20/20",
+          "0.6910",
+          "0.9026",
+          "0.9026",
+          "0.7167",
+          "0.5825"
+        ],
+        [
+          "3",
+          "Gemini",
+          "20/20",
+          "0.4914",
+          "0.8047",
+          "0.8047",
+          "0.2000",
+          "0.2000"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "20/20",
+          "0.7184",
+          "0.8958",
+          "0.8958",
+          "0.0000",
+          "0.0000"
+        ]
+      ],
+      "retained_table": null
+    },
+    {
+      "id": "supplement_table_28",
+      "document": "supplement",
+      "kind": "table",
+      "number": 28,
+      "label": "tab:completion-budget",
+      "source": "tables/table_completion_budget.tex",
+      "source_sha256": "810a36708812cbcbe7e2c789d94dab71292b8bf1335b8220ecf4b6e7845a0825",
+      "replay_scope": "saved_score_replay",
+      "component": "source_bound_comparison",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task",
+          "Adapter",
+          "Cap",
+          "Stops",
+          "Fallback",
+          "Raw F",
+          "Final F",
+          "AR",
+          "$\\mathrm{AR}_{\\mathrm{content}}$"
+        ],
+        [
+          "2",
+          "No",
+          "220",
+          "10",
+          "10",
+          "0.6551",
+          "0.5906",
+          "0.9116",
+          "0.7220"
+        ],
+        [
+          "2",
+          "No",
+          "768",
+          "10",
+          "5",
+          "0.7049",
+          "0.6365",
+          "0.9014",
+          "0.8217"
+        ],
+        [
+          "2",
+          "Yes",
+          "220",
+          "10",
+          "9",
+          "0.6141",
+          "0.5986",
+          "0.9029",
+          "0.7301"
+        ],
+        [
+          "2",
+          "Yes",
+          "768",
+          "10",
+          "7",
+          "0.5990",
+          "0.5395",
+          "0.8672",
+          "0.7279"
+        ],
+        [
+          "3",
+          "No",
+          "220",
+          "10",
+          "10",
+          "0.6509",
+          "0.9380",
+          "0.9670",
+          "0.8483"
+        ],
+        [
+          "3",
+          "No",
+          "768",
+          "10",
+          "10",
+          "0.6561",
+          "0.9380",
+          "0.9670",
+          "0.8483"
+        ],
+        [
+          "3",
+          "Yes",
+          "220",
+          "10",
+          "10",
+          "0.9236",
+          "0.9380",
+          "0.9670",
+          "0.8483"
+        ],
+        [
+          "3",
+          "Yes",
+          "768",
+          "5",
+          "5",
+          "0.8946",
+          "0.9332",
+          "0.9670",
+          "0.8345"
+        ]
+      ],
+      "retained_table": null
+    },
+    {
+      "id": "supplement_table_29",
+      "document": "supplement",
+      "kind": "table",
+      "number": 29,
+      "label": "tab:external-baselines-numeric",
+      "source": "tables/table_external_baselines_numeric.tex",
+      "source_sha256": "75288c2cb9ebc925ec9bb6b35b92693863213dd3f873bd7ad356a0f8eec13e80",
+      "replay_scope": "saved_score_replay",
+      "component": "development_statistics",
+      "coverage_note": "",
+      "expected_rows": [
+        [
+          "Task~2",
+          "\\systemname{}",
+          "0.8655",
+          "0.9625",
+          "0.8747"
+        ],
+        [
+          "Task~3",
+          "\\systemname{}",
+          "0.9422",
+          "0.9811",
+          "0.8129"
+        ]
+      ],
+      "retained_table": "latex/tables/table_external_baselines_numeric.tex"
     }
   ],
   "blockers": [
-    "Original Task 1 generated-answer logs are unavailable; summary/reference files cannot recreate conditional EM/F1.",
-    "The 48 curated answers and the 24 historical development configurations lack retained generation contexts; full historical Faithfulness rescoring is not established.",
-    "Full fresh inference/training is not reproduced; public distribution lacks model weights, indexes, answer/source text and complete historical training provenance.",
-    "The original combined-layout and editable conceptual-diagram sources are not established; a new numeric reconstruction and unchanged original diagram asset are supplied separately."
-  ]
+    "Not every numerical prose claim has an executable mapping.",
+    "All-answer text rescoring and fresh model execution are not supplied; some original execution records are unavailable."
+  ],
+  "current_paper_index": "paper_results/inventory.json",
+  "public_configuration_table_count": 2,
+  "verified_table_count": 31
 }

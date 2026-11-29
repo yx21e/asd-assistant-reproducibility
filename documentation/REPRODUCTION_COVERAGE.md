@@ -1,47 +1,67 @@
-# Reproduction coverage: current revision
+# Paper reproduction coverage
 
-Manuscript table state: round_0010. No per-query scores were changed.
-Replaying saved values is distinct from reproducing inference or scientific judgments.
+This index follows the current compiled paper, not an earlier table numbering.
+Expected cells are validation targets only. Replay inputs are the recorded
+query-level values/counts; a successful subset is not a full-paper pass.
 
-| Item | Verification scope | Public replay |
+| Paper item | Computational route | Scope |
 | --- | --- | --- |
-| main figure 1 | reconstructed_numeric_panels: New renderer uses retained score rows and recorded Task 1 summary. Not the recovered original layout; not pixel-identical. | True |
-| main table 1 | saved_score_replay:  | True |
-| main table 2 | saved_score_replay:  | True |
-| main table 3 | saved_score_replay:  | True |
-| main figure 2 | rendered: Recovered renderer executed; all extracted numeric labels match retained PDF. | True |
-| main figure 3 | conceptual_not_applicable: Conceptual vector asset retained with checksum in the local review package; no numerical experiment to recompute. Editable original drawing source not established. | False |
-| supplement table 1 | synthesis_count_replay_task1_summary_only: Task 2/3 frozen-scorer units replay. Original Task 1 generated-output log is still unavailable. | True |
-| supplement table 2 | recorded_audit_only: Overlap sources retained; all original train/bank comparisons not rerun in this audit. | False |
-| supplement table 3 | partial: Synthesis bank sizes verified; construction exclusions not fully re-executed. | False |
-| supplement table 4 | configuration_record: Recorded settings are provided, not a reproduced optimizer history. | False |
-| supplement table 5 | configuration_record: Index inventory and hashes retained; full rebuild not executed. | False |
-| supplement table 6 | saved_score_replay:  | True |
-| supplement table 7 | saved_score_replay:  | True |
-| supplement table 8 | saved_score_replay:  | True |
-| supplement table 9 | saved_score_replay:  | True |
-| supplement table 10 | saved_score_replay:  | True |
-| supplement table 11 | saved_score_replay:  | True |
-| supplement table 12 | summary_to_table: Recovered summary and rendering agree; per-answer metric recomputation remains unverified. | False |
-| supplement figure 1 | rendered: Recovered renderer executed; numeric labels match. Optional-stack series are traced to retained summaries only. | True |
-| supplement table 13 | saved_score_replay:  | True |
-| supplement table 14 | saved_score_replay:  | True |
-| supplement table 15 | saved_score_replay:  | True |
-| supplement figure 2 | rendered: Recovered renderer executed from saved scores; numeric labels match. Does not establish pixel-identical curve parity. | True |
-| supplement table 16 | saved_score_replay: Caption now distinguishes bootstrap F/AR summaries from original query-averaged CSR/CVR. | True |
-| supplement table 17 | saved_score_replay:  | True |
-| supplement table 18 | saved_score_replay:  | True |
-| supplement table 19 | saved_score_replay: All seven groups replay; distinct-PMID groups and two corrected sample SDs verified. | True |
-| supplement table 20 | saved_score_replay:  | True |
-| supplement table 21 | saved_score_replay:  | True |
-| supplement table 22 | saved_score_replay:  | True |
-| supplement table 23 | qualitative_not_applicable: Qualitative taxonomy; no numerical experiment to replay. | False |
-| supplement table 24 | saved_score_replay:  | True |
-| supplement table 25 | saved_score_replay:  | True |
+| main figure 1 | development_statistics | reconstructed numeric panels |
+| main table 1 | development_statistics | saved score replay |
+| main table 2 | source_bound_comparison | saved score replay |
+| main table 3 | development_statistics | saved score replay |
+| main figure 2 | development_statistics | rendered |
+| main figure 3 | conceptual_diagram_asset | retained vector asset |
+| supplement table 1 | development_statistics | synthesis count replay task1 summary only |
+| supplement table 2 | overlap_and_configuration | hashed identity intersection |
+| supplement table 3 | query_banks | counts and exclusions |
+| supplement table 4 | overlap_and_configuration | configuration record verification |
+| supplement table 5 | overlap_and_configuration | metadata row recount |
+| supplement table 6 | development_statistics | saved score replay |
+| supplement table 7 | development_statistics | saved score replay |
+| supplement table 8 | development_statistics | saved score replay |
+| supplement table 9 | development_statistics | saved score replay |
+| supplement table 10 | development_statistics | saved score replay |
+| supplement table 11 | development_statistics | saved score replay |
+| supplement table 12 | evidence_settings | per record replay |
+| supplement figure 1 | development_statistics | rendered |
+| supplement table 13 | development_statistics | saved score replay |
+| supplement table 14 | development_statistics | saved score replay |
+| supplement table 15 | development_statistics | saved score replay |
+| supplement figure 2 | development_statistics | rendered |
+| supplement table 16 | development_statistics | saved score replay |
+| supplement table 17 | development_statistics | saved score replay |
+| supplement table 18 | development_statistics | saved score replay |
+| supplement table 19 | development_statistics | saved score replay |
+| supplement table 20 | development_statistics | saved score replay |
+| supplement table 21 | development_statistics | saved score replay |
+| supplement table 22 | development_statistics | saved score replay |
+| supplement table 23 | Unresolved / nonexperimental | qualitative taxonomy |
+| supplement table 24 | development_statistics | saved score replay |
+| supplement table 25 | development_statistics | saved score replay |
+| supplement table 26 | source_bound_comparison | saved score replay |
+| supplement table 27 | source_bound_comparison | saved score replay |
+| supplement table 28 | source_bound_comparison | saved score replay |
+| supplement table 29 | development_statistics | saved score replay |
 
-## Remaining historical limits
+## Remaining completion gates
 
-- Original Task 1 generated-answer logs are unavailable; summary/reference files cannot recreate conditional EM/F1.
-- The 48 curated answers and the 24 historical development configurations lack retained generation contexts; full historical Faithfulness rescoring is not established.
-- Full fresh inference/training is not reproduced; public distribution lacks model weights, indexes, answer/source text and complete historical training provenance.
-- The original combined-layout and editable conceptual-diagram sources are not established; a new numeric reconstruction and unchanged original diagram asset are supplied separately.
+- Numerical prose: explicit assertions cover primary source-bound results and key diagnostics, but the complete statement-to-input mapping is unfinished.
+- Text-based metric recomputation and fresh training/inference require additional answer/context, model/index and execution assets.
+
+## Verified record checks
+
+- Supplement Table 2: exact-question and ID overlap is recomputed by hash-set intersection across 51,855 declared-bank records.
+- Supplement Table 4: saved trainer-summary fields and input limits are checked, not a training rerun.
+- Supplement Table 5: six metadata inventories are recounted from line digests; this is not a vector-index rebuild.
+- Main Figure 3: the exact conceptual vector PDF is restored and checksum-verified; it is not a numerical plot.
+
+The 1,200-row structured-lookup trace and eight evidence-setting record sets
+are included under paper_results/data. Query-bank sizes and curated-gene
+exclusion are independently checked. Figure values are derived from the
+numeric artifacts; exact pixel/font identity is not claimed.
+
+Use scripts/reproduce_paper.py as the entry point. It always records the
+remaining gates in REPORT.json and fails by default when any remain.
+The explicit --available-only option is for inspecting the supported subset.
+No missing observation is imputed and no evaluator or paper result is changed.

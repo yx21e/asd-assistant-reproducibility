@@ -1,0 +1,3346 @@
+{
+  "source_sha256": "fb5f5cf31668fa1a8991e8d7460630e3a5a97a2e4e5f63bba5dfe77f01102cbf",
+  "identity_rule": "SHA-256 of exact UTF-8 raw_answer/final_answer strings without normalization.",
+  "rows": [
+    {
+      "packet_id": "task2_41665692__available__end_to_end",
+      "raw_sha256": "f9d7b3f319665c94c2d0fae33db069379a6d09bdbbd9d2397a70f6dca434eafa",
+      "final_sha256": "d12a484bdad7e04766fb8cbcd5dab6365e934c4ba37beb6d4f1cbe0dd52b5be0"
+    },
+    {
+      "packet_id": "task2_41665692__available__oracle_task",
+      "raw_sha256": "f9d7b3f319665c94c2d0fae33db069379a6d09bdbbd9d2397a70f6dca434eafa",
+      "final_sha256": "d12a484bdad7e04766fb8cbcd5dab6365e934c4ba37beb6d4f1cbe0dd52b5be0"
+    },
+    {
+      "packet_id": "task2_41665692__available__oracle_shared",
+      "raw_sha256": "ec1de1c1ae1cc41120217d00677c9865baea109341fcb7a0dc5598abcfa87b94",
+      "final_sha256": "8ec7df69de7f945fcc45a940b403fe52626f911754d748a0b2b10a77ad3480d0"
+    },
+    {
+      "packet_id": "task2_41665692__available__oracle_no_adapter",
+      "raw_sha256": "04c01508f25361b94289905e53846b077852cee20729fcadfec7fcd2ca40fc4f",
+      "final_sha256": "d12a484bdad7e04766fb8cbcd5dab6365e934c4ba37beb6d4f1cbe0dd52b5be0"
+    },
+    {
+      "packet_id": "task2_42420199__available__end_to_end",
+      "raw_sha256": "b7e516f21a676327e34b194ba6401489e78e397b7bc42fb836559e033a54faa2",
+      "final_sha256": "13f7177be836470a9abf88e08462a0ba9b47ebc788173f2421fb9aed874f0837"
+    },
+    {
+      "packet_id": "task2_42420199__available__oracle_task",
+      "raw_sha256": "b7e516f21a676327e34b194ba6401489e78e397b7bc42fb836559e033a54faa2",
+      "final_sha256": "13f7177be836470a9abf88e08462a0ba9b47ebc788173f2421fb9aed874f0837"
+    },
+    {
+      "packet_id": "task2_42420199__available__oracle_shared",
+      "raw_sha256": "5ebc40853d75ba7317d06b2d126a80460e0d9fdabae6b10a2075c0f4fc82ceac",
+      "final_sha256": "19ea3798cf73310c53e7a7645b9849e396f69e56747635091318446fea12f74c"
+    },
+    {
+      "packet_id": "task2_42420199__available__oracle_no_adapter",
+      "raw_sha256": "f33d708af7741473f80b100f9ac79668a411f3eef841a9c88a1e304ffa93094a",
+      "final_sha256": "13f7177be836470a9abf88e08462a0ba9b47ebc788173f2421fb9aed874f0837"
+    },
+    {
+      "packet_id": "task2_42564028__available__end_to_end",
+      "raw_sha256": "44258c93b22f80ff0072c505ceb7938b9f712e64179cfbb539c422d3743fb120",
+      "final_sha256": "ce886c34282299feed2cc051a0b92a80e57fc36ca3a5ec1621a979b9b2cb2c58"
+    },
+    {
+      "packet_id": "task2_42564028__available__oracle_task",
+      "raw_sha256": "bd247744c08f8f690069f98945df1edfa32dbb7c80c1a47b0e60f85354296295",
+      "final_sha256": "cb510ed8480cde839c72ae80b08c5e93b97cbeb71c4f2d3f1a889618159d02a4"
+    },
+    {
+      "packet_id": "task2_42564028__available__oracle_shared",
+      "raw_sha256": "57d8b872df3cae839c7e882ed5b6752e6d45d9d657ad96c5b4d4f3a9187bb0d2",
+      "final_sha256": "c4c03a5e756d79c62f130dc612293198999a8110bbe4fa8118f50cea9cf6c813"
+    },
+    {
+      "packet_id": "task2_42564028__available__oracle_no_adapter",
+      "raw_sha256": "61d0ab99d70ed71687de95c5a9aaee06d9b0a887561ebf7c50595d086936c00f",
+      "final_sha256": "cb510ed8480cde839c72ae80b08c5e93b97cbeb71c4f2d3f1a889618159d02a4"
+    },
+    {
+      "packet_id": "task2_42653242__available__end_to_end",
+      "raw_sha256": "3ce6a8cb089e74908defe4ac3001b80acbe259f8b8890e5d88f121f63718ff21",
+      "final_sha256": "3ce6a8cb089e74908defe4ac3001b80acbe259f8b8890e5d88f121f63718ff21"
+    },
+    {
+      "packet_id": "task2_42653242__available__oracle_task",
+      "raw_sha256": "3ce6a8cb089e74908defe4ac3001b80acbe259f8b8890e5d88f121f63718ff21",
+      "final_sha256": "3ce6a8cb089e74908defe4ac3001b80acbe259f8b8890e5d88f121f63718ff21"
+    },
+    {
+      "packet_id": "task2_42653242__available__oracle_shared",
+      "raw_sha256": "bc2d4434d588803a396c2052bcb94b428114793ea52e0f037f524f0dddf1d07c",
+      "final_sha256": "8f87e3df75694bc2e563c9a77ff1a284cb6edadcf673b27795db8fd762521a64"
+    },
+    {
+      "packet_id": "task2_42653242__available__oracle_no_adapter",
+      "raw_sha256": "2fb55ea578d2c65c8ff5125ffb727035666c5c8a3b4b3c2e9450640b95d53548",
+      "final_sha256": "7332954c7ada423d40d4bd2af912fe6ef8ce4c7a40450ff955add338cf0b7a53"
+    },
+    {
+      "packet_id": "task2_41718909__available__end_to_end",
+      "raw_sha256": "ae34fdbfeef46bcc4d6ce727f98b9565c0e35fc84641c55c93e628ab11f2aaa5",
+      "final_sha256": "5ccefe415b6c8e551eae1dcaceb5c898e302ec9f0515dfda0a4cba691d878d54"
+    },
+    {
+      "packet_id": "task2_41718909__available__oracle_task",
+      "raw_sha256": "ae34fdbfeef46bcc4d6ce727f98b9565c0e35fc84641c55c93e628ab11f2aaa5",
+      "final_sha256": "5ccefe415b6c8e551eae1dcaceb5c898e302ec9f0515dfda0a4cba691d878d54"
+    },
+    {
+      "packet_id": "task2_41718909__available__oracle_shared",
+      "raw_sha256": "5580a1e55c7716a31bd996e1551061283ece730fc5aab6db31f1fb3f3138d638",
+      "final_sha256": "5ccefe415b6c8e551eae1dcaceb5c898e302ec9f0515dfda0a4cba691d878d54"
+    },
+    {
+      "packet_id": "task2_41718909__available__oracle_no_adapter",
+      "raw_sha256": "8a8dc9d831e99d8188220e520ca79758fa59faf38352a5d576350dbc0a8a6a11",
+      "final_sha256": "5ccefe415b6c8e551eae1dcaceb5c898e302ec9f0515dfda0a4cba691d878d54"
+    },
+    {
+      "packet_id": "task2_42702753__available__end_to_end",
+      "raw_sha256": "aad2d83f0f5ecbeeb6fbd27b7551f8d98c2002f380b1acad2c47123a5ed16c48",
+      "final_sha256": "8714854ee5283a346e29406a271c58f17755414d052fb96f962cec8612b10365"
+    },
+    {
+      "packet_id": "task2_42702753__available__oracle_task",
+      "raw_sha256": "f26970ee99fab81fe50b83a3e9e0353705cd70fbad584a93cb70b7054b28c9c7",
+      "final_sha256": "fab66d2e4a10a4dd560bfbaebfd4ee1258fd9ff2f12715dd1306447fe2e3df0d"
+    },
+    {
+      "packet_id": "task2_42702753__available__oracle_shared",
+      "raw_sha256": "01ca073b39e44228f0c0bbbd2a31c53207d00d180198acb9fa5bed848bccae18",
+      "final_sha256": "24b606bee5b886f4a8d72f25f297b73b7016609ee46c914013496474fa96436f"
+    },
+    {
+      "packet_id": "task2_42702753__available__oracle_no_adapter",
+      "raw_sha256": "ed57ff5f9eb0bc8f3de22003ccbb9678b288d1f68936bafa5774b6d9df3cfc99",
+      "final_sha256": "fab66d2e4a10a4dd560bfbaebfd4ee1258fd9ff2f12715dd1306447fe2e3df0d"
+    },
+    {
+      "packet_id": "task2_42362175__available__end_to_end",
+      "raw_sha256": "5ed6dcb92932493506b8d489cf41947ba450f6cfec2bdd30d980cde78578e0da",
+      "final_sha256": "417df635ae95e833670a3cfc1638120acd5e12ea0fc554063d5c1530570041f7"
+    },
+    {
+      "packet_id": "task2_42362175__available__oracle_task",
+      "raw_sha256": "5ed6dcb92932493506b8d489cf41947ba450f6cfec2bdd30d980cde78578e0da",
+      "final_sha256": "417df635ae95e833670a3cfc1638120acd5e12ea0fc554063d5c1530570041f7"
+    },
+    {
+      "packet_id": "task2_42362175__available__oracle_shared",
+      "raw_sha256": "5cc836b0f2ebf5106da3b8b601fd2a1a422ce3f4b3eed9689e008d06fad0719d",
+      "final_sha256": "13f36024f40640ec487736ac4afb12273115c482a5a85203a21dc113aad7be9c"
+    },
+    {
+      "packet_id": "task2_42362175__available__oracle_no_adapter",
+      "raw_sha256": "9f3772020801602bc9c371493c984cdf37882da94337a73c9516b335531c06ff",
+      "final_sha256": "417df635ae95e833670a3cfc1638120acd5e12ea0fc554063d5c1530570041f7"
+    },
+    {
+      "packet_id": "task2_42699641__available__end_to_end",
+      "raw_sha256": "2e690b8fa83c0b59ce13807d7107111adc41358b1b7b630a06f789f8ce3097b7",
+      "final_sha256": "feacec412e50a9ff063a7e2baaa433fc59d8ca8f3e4e5b956cfd6a2c05c266df"
+    },
+    {
+      "packet_id": "task2_42699641__available__oracle_task",
+      "raw_sha256": "2e690b8fa83c0b59ce13807d7107111adc41358b1b7b630a06f789f8ce3097b7",
+      "final_sha256": "feacec412e50a9ff063a7e2baaa433fc59d8ca8f3e4e5b956cfd6a2c05c266df"
+    },
+    {
+      "packet_id": "task2_42699641__available__oracle_shared",
+      "raw_sha256": "2286455e7cb4cce05593b392442990cfc9041ec78efe45e833e7e50b28f2fc81",
+      "final_sha256": "9df1c8ad8b0ea5ce7c531e177636f67277a9f84f337a83dbf2adf06763a17719"
+    },
+    {
+      "packet_id": "task2_42699641__available__oracle_no_adapter",
+      "raw_sha256": "0f70586523c9b7060c3cbe084c4633467045f85fa0617630c22c0f1feb733f36",
+      "final_sha256": "feacec412e50a9ff063a7e2baaa433fc59d8ca8f3e4e5b956cfd6a2c05c266df"
+    },
+    {
+      "packet_id": "task2_41993341__available__end_to_end",
+      "raw_sha256": "a785bb4d0d19b575ec3a75f1e68f770e42529309d951c4d9076a99ed99d92019",
+      "final_sha256": "40d5e13da0286dc2908e402157b151476f48522b84f48ee021804d0351d16c48"
+    },
+    {
+      "packet_id": "task2_41993341__available__oracle_task",
+      "raw_sha256": "a785bb4d0d19b575ec3a75f1e68f770e42529309d951c4d9076a99ed99d92019",
+      "final_sha256": "40d5e13da0286dc2908e402157b151476f48522b84f48ee021804d0351d16c48"
+    },
+    {
+      "packet_id": "task2_41993341__available__oracle_shared",
+      "raw_sha256": "7173a48481750b049228c5b9585b58b52ba685ecf53286680e4f37917dc7e8a3",
+      "final_sha256": "35ada57a8e6010154a05c19b77f353281c5887e4655cc4e6a4c5bc10aba6dcbe"
+    },
+    {
+      "packet_id": "task2_41993341__available__oracle_no_adapter",
+      "raw_sha256": "1a7add02cc6358a45900859c9e111af67275811cb799ca1758e3a299e84c74fb",
+      "final_sha256": "40d5e13da0286dc2908e402157b151476f48522b84f48ee021804d0351d16c48"
+    },
+    {
+      "packet_id": "task2_41993341__withheld__end_to_end",
+      "raw_sha256": "a785bb4d0d19b575ec3a75f1e68f770e42529309d951c4d9076a99ed99d92019",
+      "final_sha256": "40d5e13da0286dc2908e402157b151476f48522b84f48ee021804d0351d16c48"
+    },
+    {
+      "packet_id": "task2_41993341__withheld__oracle_task",
+      "raw_sha256": "a785bb4d0d19b575ec3a75f1e68f770e42529309d951c4d9076a99ed99d92019",
+      "final_sha256": "40d5e13da0286dc2908e402157b151476f48522b84f48ee021804d0351d16c48"
+    },
+    {
+      "packet_id": "task2_42742375__available__end_to_end",
+      "raw_sha256": "22a0e85f2ab3861c78d98b0bdc8bcf5efcadc2699fe7f0c02dfbdc08b4196466",
+      "final_sha256": "22a0e85f2ab3861c78d98b0bdc8bcf5efcadc2699fe7f0c02dfbdc08b4196466"
+    },
+    {
+      "packet_id": "task2_42742375__available__oracle_task",
+      "raw_sha256": "22a0e85f2ab3861c78d98b0bdc8bcf5efcadc2699fe7f0c02dfbdc08b4196466",
+      "final_sha256": "22a0e85f2ab3861c78d98b0bdc8bcf5efcadc2699fe7f0c02dfbdc08b4196466"
+    },
+    {
+      "packet_id": "task2_42742375__available__oracle_shared",
+      "raw_sha256": "e540d7c410e571139b661eec6fdeff1ac8bd415d7e58e0b9e44d4d3249a82185",
+      "final_sha256": "3920c50ec0286f3d94c4e3738e817d5ef0c7e56b61cd7d6fa15db87bbdb617e4"
+    },
+    {
+      "packet_id": "task2_42742375__available__oracle_no_adapter",
+      "raw_sha256": "d96d41c5ad19c40c3bf0ca9c6ee3df76c5fd8649228331d63cc4a0a0321f4f32",
+      "final_sha256": "859cee7ae99e36bd7f13de5304a6c0be47dd35b8378989dc169feaa1ea062324"
+    },
+    {
+      "packet_id": "task2_42742375__withheld__end_to_end",
+      "raw_sha256": "4007972bab7b5f0a990da4ea2be7d61ed9072f93fa9a9d10af2250c969c7de52",
+      "final_sha256": "859cee7ae99e36bd7f13de5304a6c0be47dd35b8378989dc169feaa1ea062324"
+    },
+    {
+      "packet_id": "task2_42742375__withheld__oracle_task",
+      "raw_sha256": "4007972bab7b5f0a990da4ea2be7d61ed9072f93fa9a9d10af2250c969c7de52",
+      "final_sha256": "859cee7ae99e36bd7f13de5304a6c0be47dd35b8378989dc169feaa1ea062324"
+    },
+    {
+      "packet_id": "task2_42728317__available__end_to_end",
+      "raw_sha256": "8d83162f4b7e2094cbb0d2342c1db11ce1db209c8b1ae24c829f0a22732a59b1",
+      "final_sha256": "cceb8530da1fad964c2a3d15f841231e5a77cf6a68bf3259a97e1ccbf9d8c5d8"
+    },
+    {
+      "packet_id": "task2_42728317__available__oracle_task",
+      "raw_sha256": "8d83162f4b7e2094cbb0d2342c1db11ce1db209c8b1ae24c829f0a22732a59b1",
+      "final_sha256": "cceb8530da1fad964c2a3d15f841231e5a77cf6a68bf3259a97e1ccbf9d8c5d8"
+    },
+    {
+      "packet_id": "task2_42728317__available__oracle_shared",
+      "raw_sha256": "0bba1bc99eecb3f40c0109f0c82387d90c53884569eb90921e09e410212df6eb",
+      "final_sha256": "f65ee05b170cb0a405660ebe6de666a27e0038ee0b3dcd8944f1e6401bf8ffd3"
+    },
+    {
+      "packet_id": "task2_42728317__available__oracle_no_adapter",
+      "raw_sha256": "929d69423603d1c61adb78cea6d4e0ffad535f9adc2ab8996dcf08558ce05820",
+      "final_sha256": "cceb8530da1fad964c2a3d15f841231e5a77cf6a68bf3259a97e1ccbf9d8c5d8"
+    },
+    {
+      "packet_id": "task2_42728317__withheld__end_to_end",
+      "raw_sha256": "dda206f7d312b36ab732f093ae51956ec520317c55065eee86ad80650cb231e9",
+      "final_sha256": "cceb8530da1fad964c2a3d15f841231e5a77cf6a68bf3259a97e1ccbf9d8c5d8"
+    },
+    {
+      "packet_id": "task2_42728317__withheld__oracle_task",
+      "raw_sha256": "dda206f7d312b36ab732f093ae51956ec520317c55065eee86ad80650cb231e9",
+      "final_sha256": "cceb8530da1fad964c2a3d15f841231e5a77cf6a68bf3259a97e1ccbf9d8c5d8"
+    },
+    {
+      "packet_id": "task2_42541981__available__end_to_end",
+      "raw_sha256": "3509ce5957fb7dcdb4d0125ef5377362eeb16f1059a38fce0169d5a194cc9e4c",
+      "final_sha256": "c17ae562a6dccccce476725a4d559bd11b424c9f629c04b40c1c7e25026ad34f"
+    },
+    {
+      "packet_id": "task2_42541981__available__oracle_task",
+      "raw_sha256": "270935d2a20a4f25ba7eccee6f6176edd750d7b323adac8a53e757e90f16c811",
+      "final_sha256": "c17ae562a6dccccce476725a4d559bd11b424c9f629c04b40c1c7e25026ad34f"
+    },
+    {
+      "packet_id": "task2_42541981__available__oracle_shared",
+      "raw_sha256": "c9743bb47daac1101eace95245fe6c8ff426a24caf67148ec943eb3df564a9bb",
+      "final_sha256": "c9743bb47daac1101eace95245fe6c8ff426a24caf67148ec943eb3df564a9bb"
+    },
+    {
+      "packet_id": "task2_42541981__available__oracle_no_adapter",
+      "raw_sha256": "00cdf56323866de19c0a8568bc8273773fc6bc1738410a05e2b6bc693bfaae8b",
+      "final_sha256": "c17ae562a6dccccce476725a4d559bd11b424c9f629c04b40c1c7e25026ad34f"
+    },
+    {
+      "packet_id": "task2_42541981__withheld__end_to_end",
+      "raw_sha256": "6be7a01f29382b2358e9c36a2da0b08f73c1bfe81dbf54c29705ebbc66957419",
+      "final_sha256": "c17ae562a6dccccce476725a4d559bd11b424c9f629c04b40c1c7e25026ad34f"
+    },
+    {
+      "packet_id": "task2_42541981__withheld__oracle_task",
+      "raw_sha256": "d32256b1d320861bde50e086d5a2c66e76dbab758bbab4c5096ce87c5f51292a",
+      "final_sha256": "c17ae562a6dccccce476725a4d559bd11b424c9f629c04b40c1c7e25026ad34f"
+    },
+    {
+      "packet_id": "task2_41370235__available__end_to_end",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_sha256": "72f4e8f18c42a84619d686fa087dc53d1d02076427c76dd236f477eed2df1d00"
+    },
+    {
+      "packet_id": "task2_41370235__available__oracle_task",
+      "raw_sha256": "37ca74c29c58b30c6c2282703cbb3eb5600a75a8c7331607090f421be26b8bdf",
+      "final_sha256": "7d775f645c131b684ac8ee9ce46e0344e242f353daf89ff3c63bd250d5883450"
+    },
+    {
+      "packet_id": "task2_41370235__available__oracle_shared",
+      "raw_sha256": "23aede0edfc9891fa0575074d8ddb89e0236b3bb4fd7eb458bc4bb51b60eda13",
+      "final_sha256": "43f44f627bb3131fdf75dcaaf082efd0a1dde2655d66fbc4a4944ac6ac73321c"
+    },
+    {
+      "packet_id": "task2_41370235__available__oracle_no_adapter",
+      "raw_sha256": "08d9c291d9b6c34696fdeb1e8a169e702f695c6900980941cbb48d44d78dc802",
+      "final_sha256": "7d775f645c131b684ac8ee9ce46e0344e242f353daf89ff3c63bd250d5883450"
+    },
+    {
+      "packet_id": "task2_42496474__available__end_to_end",
+      "raw_sha256": "ff98bd642839e5e2de004b9b3b71c6e205750c17a04615d4e121c257bcb3ce29",
+      "final_sha256": "7c0456df4164f35e68c206883d79eaab2e4f6277ec3b71b39d2220944ca576f4"
+    },
+    {
+      "packet_id": "task2_42496474__available__oracle_task",
+      "raw_sha256": "2c5e1c98001a3e11630e04111dbe8666dac299f879edc09d3120e83b7a4d3562",
+      "final_sha256": "7c0456df4164f35e68c206883d79eaab2e4f6277ec3b71b39d2220944ca576f4"
+    },
+    {
+      "packet_id": "task2_42496474__available__oracle_shared",
+      "raw_sha256": "d1651586cf9c8a62ff9f7572336418f09231adfed03b016df7683e23d0724db4",
+      "final_sha256": "be22618a186b0524952bd3c9ab4cf89825257766f4c049f3d1bf5067f8033361"
+    },
+    {
+      "packet_id": "task2_42496474__available__oracle_no_adapter",
+      "raw_sha256": "1abb01ed93f640f24531b3bf9556cc6b649abb358de56807b614cc608b7ea851",
+      "final_sha256": "7c0456df4164f35e68c206883d79eaab2e4f6277ec3b71b39d2220944ca576f4"
+    },
+    {
+      "packet_id": "task2_42293335__available__end_to_end",
+      "raw_sha256": "aa80775a7c8e438f33fe2846783dc13b4e6d9df9d6ea402f0748a4330cd4d85d",
+      "final_sha256": "8586246c4d0edf1da0f32aa85cd579911968ca4e050d1e76fd1c42123efb365e"
+    },
+    {
+      "packet_id": "task2_42293335__available__oracle_task",
+      "raw_sha256": "4f0b76900b80387d1482f6a3be038058c82d26c8f0854f6df61c0ddb96a67b4e",
+      "final_sha256": "d894802da6170bb3275ec74f47a5d5db9ff762d091f61444b27846cb9cc16b51"
+    },
+    {
+      "packet_id": "task2_42293335__available__oracle_shared",
+      "raw_sha256": "8bc7287f3e38c5ab9f22733b5fa4fc75213848240b633eca6842d269dfd15855",
+      "final_sha256": "728d616171e9d07acfad30d79c9647da1cad08861e436b039e1fff9bd1df815e"
+    },
+    {
+      "packet_id": "task2_42293335__available__oracle_no_adapter",
+      "raw_sha256": "517666bf50ea0d6ed97b46a3eb9a95c825492d5b69a0d2f445450e243db8b610",
+      "final_sha256": "d894802da6170bb3275ec74f47a5d5db9ff762d091f61444b27846cb9cc16b51"
+    },
+    {
+      "packet_id": "task2_42293335__withheld__end_to_end",
+      "raw_sha256": "aa80775a7c8e438f33fe2846783dc13b4e6d9df9d6ea402f0748a4330cd4d85d",
+      "final_sha256": "8586246c4d0edf1da0f32aa85cd579911968ca4e050d1e76fd1c42123efb365e"
+    },
+    {
+      "packet_id": "task2_42293335__withheld__oracle_task",
+      "raw_sha256": "4f0b76900b80387d1482f6a3be038058c82d26c8f0854f6df61c0ddb96a67b4e",
+      "final_sha256": "d894802da6170bb3275ec74f47a5d5db9ff762d091f61444b27846cb9cc16b51"
+    },
+    {
+      "packet_id": "task2_42038079__available__end_to_end",
+      "raw_sha256": "4f7950e9c23312c95adfd2d72cb4445d4f1439a356626e29048196ecd1f87671",
+      "final_sha256": "fb2a16d3f577af7f5a4ad11b37e2cb5800e8849465d1f3a2a4365637ba3a1cec"
+    },
+    {
+      "packet_id": "task2_42038079__available__oracle_task",
+      "raw_sha256": "4f7950e9c23312c95adfd2d72cb4445d4f1439a356626e29048196ecd1f87671",
+      "final_sha256": "fb2a16d3f577af7f5a4ad11b37e2cb5800e8849465d1f3a2a4365637ba3a1cec"
+    },
+    {
+      "packet_id": "task2_42038079__available__oracle_shared",
+      "raw_sha256": "1b9b806c4776267265c851c35710c41386f1047c980bb0770ad903d177a45544",
+      "final_sha256": "8630f79ecd157ba4bc29ce591e54ad5fbca6f57cd9a7cf1e30922af96e3da5f2"
+    },
+    {
+      "packet_id": "task2_42038079__available__oracle_no_adapter",
+      "raw_sha256": "1a81194131ff560f22271b3e806821c8a909515fa08977812812489074b5c000",
+      "final_sha256": "fb2a16d3f577af7f5a4ad11b37e2cb5800e8849465d1f3a2a4365637ba3a1cec"
+    },
+    {
+      "packet_id": "task2_42338965__available__end_to_end",
+      "raw_sha256": "ed3cf91d5a06563734be66faeda0dd1699d5693ee08a2bd074b285c8df8fe50d",
+      "final_sha256": "b5e2333a3b9144b3080d83c0b578391c02255218e00e789d038595f4498bf78b"
+    },
+    {
+      "packet_id": "task2_42338965__available__oracle_task",
+      "raw_sha256": "ed3cf91d5a06563734be66faeda0dd1699d5693ee08a2bd074b285c8df8fe50d",
+      "final_sha256": "b5e2333a3b9144b3080d83c0b578391c02255218e00e789d038595f4498bf78b"
+    },
+    {
+      "packet_id": "task2_42338965__available__oracle_shared",
+      "raw_sha256": "bb2c099bcdf863d459fcd1f228cfa90d7b16af33b375cd9650c50e6ae8e18e47",
+      "final_sha256": "b461ff7dd2d89e4798c4fa8316cd140a77b7753b7a9a34e7db0781d7fae79abe"
+    },
+    {
+      "packet_id": "task2_42338965__available__oracle_no_adapter",
+      "raw_sha256": "c2192f04f8ad797781ae299f23aea1a493fbcd149fdf3182f128002193a86cbd",
+      "final_sha256": "b5e2333a3b9144b3080d83c0b578391c02255218e00e789d038595f4498bf78b"
+    },
+    {
+      "packet_id": "task2_41988794__available__end_to_end",
+      "raw_sha256": "03d9fe0eb5dc577b8c46b13cc64ddc0262024f2096cc17788b75e5a619fce4f8",
+      "final_sha256": "cd31d62b888ec18717b80193fdcb49b0547604937f4b3342bd01b6aa24000ee3"
+    },
+    {
+      "packet_id": "task2_41988794__available__oracle_task",
+      "raw_sha256": "03d9fe0eb5dc577b8c46b13cc64ddc0262024f2096cc17788b75e5a619fce4f8",
+      "final_sha256": "cd31d62b888ec18717b80193fdcb49b0547604937f4b3342bd01b6aa24000ee3"
+    },
+    {
+      "packet_id": "task2_41988794__available__oracle_shared",
+      "raw_sha256": "44409eb5d3b7bd0e105335d89428f7e701ebc5c305eec607feadc1d004505492",
+      "final_sha256": "1039c57eb10c850794cd9c7a2a8a1104bcb697ff2e9b06330baafd7314302f19"
+    },
+    {
+      "packet_id": "task2_41988794__available__oracle_no_adapter",
+      "raw_sha256": "e6a4fed94ce49390773ce7277f04f16b8014823f74018d9ae3837b80ea5057c6",
+      "final_sha256": "cd31d62b888ec18717b80193fdcb49b0547604937f4b3342bd01b6aa24000ee3"
+    },
+    {
+      "packet_id": "task2_41266875__available__end_to_end",
+      "raw_sha256": "18f9027d84fe18877b41f1d1fc121db7c40ce9b104ff241e2440ea1cf11658df",
+      "final_sha256": "18f9027d84fe18877b41f1d1fc121db7c40ce9b104ff241e2440ea1cf11658df"
+    },
+    {
+      "packet_id": "task2_41266875__available__oracle_task",
+      "raw_sha256": "18f9027d84fe18877b41f1d1fc121db7c40ce9b104ff241e2440ea1cf11658df",
+      "final_sha256": "18f9027d84fe18877b41f1d1fc121db7c40ce9b104ff241e2440ea1cf11658df"
+    },
+    {
+      "packet_id": "task2_41266875__available__oracle_shared",
+      "raw_sha256": "28bb844fd99259cce3ba0da44f97f1e053801c99f6055d2f78b8b4459c729daf",
+      "final_sha256": "28bb844fd99259cce3ba0da44f97f1e053801c99f6055d2f78b8b4459c729daf"
+    },
+    {
+      "packet_id": "task2_41266875__available__oracle_no_adapter",
+      "raw_sha256": "9f1e5d04be72ff73a3c717b6783792b9f60fc639e98efbe3adff2cf75251c00d",
+      "final_sha256": "373b8a7612fb3e3a2f1f8894da4255000540d683d7df5ef0c452977e6cd0693d"
+    },
+    {
+      "packet_id": "task2_41266875__withheld__end_to_end",
+      "raw_sha256": "1f1beea191d39f2d3b834d3f2e056acd21533bcb169e068cd4d8639fd71f7092",
+      "final_sha256": "373b8a7612fb3e3a2f1f8894da4255000540d683d7df5ef0c452977e6cd0693d"
+    },
+    {
+      "packet_id": "task2_41266875__withheld__oracle_task",
+      "raw_sha256": "1f1beea191d39f2d3b834d3f2e056acd21533bcb169e068cd4d8639fd71f7092",
+      "final_sha256": "373b8a7612fb3e3a2f1f8894da4255000540d683d7df5ef0c452977e6cd0693d"
+    },
+    {
+      "packet_id": "task2_42471311__available__end_to_end",
+      "raw_sha256": "34f9f71cf01916675920348749fe65fdc3c3f9e94422153b8151ebc84c7a907c",
+      "final_sha256": "47f2923e2ed12f910047dbd7d5905c029cf1bf8886335960deb039b7453d9009"
+    },
+    {
+      "packet_id": "task2_42471311__available__oracle_task",
+      "raw_sha256": "34f9f71cf01916675920348749fe65fdc3c3f9e94422153b8151ebc84c7a907c",
+      "final_sha256": "47f2923e2ed12f910047dbd7d5905c029cf1bf8886335960deb039b7453d9009"
+    },
+    {
+      "packet_id": "task2_42471311__available__oracle_shared",
+      "raw_sha256": "1d7d3abd4c5205e0f49e18b861c530e98cb32e2d7522bf3af2ae60b3ec395c2a",
+      "final_sha256": "31d6018a42a6cd69a54e2cc8fae4bd085881274ca24e28aad73c7d8b5cf5df8a"
+    },
+    {
+      "packet_id": "task2_42471311__available__oracle_no_adapter",
+      "raw_sha256": "81ee9d1facccf27e489ac0f257c7e79019804ce62df59774e5e899a2b7e41cac",
+      "final_sha256": "47f2923e2ed12f910047dbd7d5905c029cf1bf8886335960deb039b7453d9009"
+    },
+    {
+      "packet_id": "task2_42577454__available__end_to_end",
+      "raw_sha256": "043f55b9bcbeddce7b83fd4d0986b13391e13c63c36edaf53a3380792066b803",
+      "final_sha256": "8e6389f098cd32309b31af1e0b58d97986dc0ce774fa74570530d8e1af00334f"
+    },
+    {
+      "packet_id": "task2_42577454__available__oracle_task",
+      "raw_sha256": "2841718bf3ff56431e0048beac8ed89f8ed29acf1132dd237a277ecefc42c13f",
+      "final_sha256": "8e6389f098cd32309b31af1e0b58d97986dc0ce774fa74570530d8e1af00334f"
+    },
+    {
+      "packet_id": "task2_42577454__available__oracle_shared",
+      "raw_sha256": "b81290731d0c385b7f4c9ed7f88f7f7dadbf2aa6ca2250af8009de48e9cb23bc",
+      "final_sha256": "e6c3b2c3447e3b755a6e5163fe10b8b92511727442abbf9f19fac08b154c6748"
+    },
+    {
+      "packet_id": "task2_42577454__available__oracle_no_adapter",
+      "raw_sha256": "2e16ad2fecccfd474ea060f53fcd369fedbc43c9ac1217d7031da6e712071320",
+      "final_sha256": "8e6389f098cd32309b31af1e0b58d97986dc0ce774fa74570530d8e1af00334f"
+    },
+    {
+      "packet_id": "task2_42577454__withheld__end_to_end",
+      "raw_sha256": "67669353ee3a4ca26ea3180437b2d9dce8d4f78d883d32fc107e5c526aa90dd6",
+      "final_sha256": "8e6389f098cd32309b31af1e0b58d97986dc0ce774fa74570530d8e1af00334f"
+    },
+    {
+      "packet_id": "task2_42577454__withheld__oracle_task",
+      "raw_sha256": "8bf473b760abbd8a217535e3a301e2e7ac640dbd51fd39cc7743b611aed1dc35",
+      "final_sha256": "8e6389f098cd32309b31af1e0b58d97986dc0ce774fa74570530d8e1af00334f"
+    },
+    {
+      "packet_id": "task2_42606785__available__end_to_end",
+      "raw_sha256": "d2cdbd133c9889815b974f80dec4c7ab91e4df988a9e030baeb4d870913aa321",
+      "final_sha256": "2e3ed5ee1e262c4b69a7ada20ceb1d9b8ba480f092ce35d8a32570d8087f42c9"
+    },
+    {
+      "packet_id": "task2_42606785__available__oracle_task",
+      "raw_sha256": "d2cdbd133c9889815b974f80dec4c7ab91e4df988a9e030baeb4d870913aa321",
+      "final_sha256": "2e3ed5ee1e262c4b69a7ada20ceb1d9b8ba480f092ce35d8a32570d8087f42c9"
+    },
+    {
+      "packet_id": "task2_42606785__available__oracle_shared",
+      "raw_sha256": "0d4b4e67c88989a68b2798088d6806071ddac7f2405aab31ec2409ea89ca3d8a",
+      "final_sha256": "8a71d3ef2e43ccd48f594cb30fcd822e99ad4704016cc31ffa8e557ce81c5f9b"
+    },
+    {
+      "packet_id": "task2_42606785__available__oracle_no_adapter",
+      "raw_sha256": "8d15b464f980c907b7e356cc7e8e399abdd9621a6a0cc859ea6477bbd2078e65",
+      "final_sha256": "2e3ed5ee1e262c4b69a7ada20ceb1d9b8ba480f092ce35d8a32570d8087f42c9"
+    },
+    {
+      "packet_id": "task2_42606785__withheld__end_to_end",
+      "raw_sha256": "d39fe16b0955ede70726ada1fc65a4e60e3410a1188546d9d353bf389b76b7bf",
+      "final_sha256": "2e3ed5ee1e262c4b69a7ada20ceb1d9b8ba480f092ce35d8a32570d8087f42c9"
+    },
+    {
+      "packet_id": "task2_42606785__withheld__oracle_task",
+      "raw_sha256": "d39fe16b0955ede70726ada1fc65a4e60e3410a1188546d9d353bf389b76b7bf",
+      "final_sha256": "2e3ed5ee1e262c4b69a7ada20ceb1d9b8ba480f092ce35d8a32570d8087f42c9"
+    },
+    {
+      "packet_id": "task2_42051280__available__end_to_end",
+      "raw_sha256": "6cd204244fdccad10dbcb1259ee5d709d4145bb7d95116f17f47544632cf43f7",
+      "final_sha256": "91c0d7cd2d39d9265fadcf321e672bcb51b144de59c517fc8382cd256ab55efb"
+    },
+    {
+      "packet_id": "task2_42051280__available__oracle_task",
+      "raw_sha256": "6cd204244fdccad10dbcb1259ee5d709d4145bb7d95116f17f47544632cf43f7",
+      "final_sha256": "91c0d7cd2d39d9265fadcf321e672bcb51b144de59c517fc8382cd256ab55efb"
+    },
+    {
+      "packet_id": "task2_42051280__available__oracle_shared",
+      "raw_sha256": "e1d5a19a45019cf133c4d69e70d8da9abc181330928db75adb59456c37e38093",
+      "final_sha256": "8333864efba88cb544bdc913289a903888badc234371b042de65a95b5c7066c2"
+    },
+    {
+      "packet_id": "task2_42051280__available__oracle_no_adapter",
+      "raw_sha256": "b6c4c330634954eba863a93eb84c97a858b3a6c01d00864e7954ed54e8eea657",
+      "final_sha256": "91c0d7cd2d39d9265fadcf321e672bcb51b144de59c517fc8382cd256ab55efb"
+    },
+    {
+      "packet_id": "task2_42434338__available__end_to_end",
+      "raw_sha256": "87463dd0abfa1b7c806a5449a1725fec45cf122b0164f1ef941c36ab659b9f79",
+      "final_sha256": "a4b6e12b2ee9306bd1354cb5701130d979561c388e9c3bcbbbec3698e107a894"
+    },
+    {
+      "packet_id": "task2_42434338__available__oracle_task",
+      "raw_sha256": "aa6ec899c8c3a14f9aca1d1bda21b2d7493f57a4eafc98900fd687a16c2ea23b",
+      "final_sha256": "7cee7fba524a58715c891841d3ec607a3b42edf1a631c14934502943f48c141b"
+    },
+    {
+      "packet_id": "task2_42434338__available__oracle_shared",
+      "raw_sha256": "484b39145d4ed2992e9715841cf6ebba357bc78741ebec3f554c16e18656707d",
+      "final_sha256": "7cee7fba524a58715c891841d3ec607a3b42edf1a631c14934502943f48c141b"
+    },
+    {
+      "packet_id": "task2_42434338__available__oracle_no_adapter",
+      "raw_sha256": "f955528875d442c89c479adaa7b4885153471ca515b66fae6e3c6c9f74a6397b",
+      "final_sha256": "7cee7fba524a58715c891841d3ec607a3b42edf1a631c14934502943f48c141b"
+    },
+    {
+      "packet_id": "task2_42434338__withheld__end_to_end",
+      "raw_sha256": "2d1ffb2b1dc3934c1bef6f3bf46c136579362fc1a63a1d24d7304492792965f5",
+      "final_sha256": "578bdd760b44c643cf3fe14664749077bc8ac966797a9b45da3bc61407a63608"
+    },
+    {
+      "packet_id": "task2_42434338__withheld__oracle_task",
+      "raw_sha256": "04d62df60fa2020f198a038620efb50266bc2b1cf8af8bacc5e4b82425388a54",
+      "final_sha256": "7cee7fba524a58715c891841d3ec607a3b42edf1a631c14934502943f48c141b"
+    },
+    {
+      "packet_id": "task2_42556336__available__end_to_end",
+      "raw_sha256": "c996771fdea0ccf3770aa9ff9b40e67a24ebf7231e290af7516cab649993de1f",
+      "final_sha256": "1f29385f25df702593c9d045ab85e3b48104243a8bc9c58db69346ca3d667715"
+    },
+    {
+      "packet_id": "task2_42556336__available__oracle_task",
+      "raw_sha256": "23eec18dcc73e18c41de7869309b1d51a3398da7f91fa846a2a7ece5734bfe14",
+      "final_sha256": "1f29385f25df702593c9d045ab85e3b48104243a8bc9c58db69346ca3d667715"
+    },
+    {
+      "packet_id": "task2_42556336__available__oracle_shared",
+      "raw_sha256": "5a6f998f4782bd82bf874c80404ab8b4daeed20f5eda02f86a7a07cd0dbdc3b6",
+      "final_sha256": "427716ca185590b900e8ffe9d2f1969b936d1005bbc21f18d347c2cba33ab5e3"
+    },
+    {
+      "packet_id": "task2_42556336__available__oracle_no_adapter",
+      "raw_sha256": "4e90464f746ae06a5104fed357c044f21178b6554daea9dbd9b27528de697ce5",
+      "final_sha256": "1f29385f25df702593c9d045ab85e3b48104243a8bc9c58db69346ca3d667715"
+    },
+    {
+      "packet_id": "task2_42692373__available__end_to_end",
+      "raw_sha256": "ed8f89642dd4a8ae141c8d62a8f8c55581283db9bb2798642edcb321d580eba1",
+      "final_sha256": "aaba3db4e181dc1874083cce9ff1d729542e91dadef139897ca845461f04fa5f"
+    },
+    {
+      "packet_id": "task2_42692373__available__oracle_task",
+      "raw_sha256": "bd272c07fc206a89b2c254f9cb88daf850e85a62c733515c2769dd432990d8b1",
+      "final_sha256": "bd272c07fc206a89b2c254f9cb88daf850e85a62c733515c2769dd432990d8b1"
+    },
+    {
+      "packet_id": "task2_42692373__available__oracle_shared",
+      "raw_sha256": "5133306c5b72796e972453a7719db1b4fa5b172cc1ce05360c70a91ef3f8ff67",
+      "final_sha256": "5133306c5b72796e972453a7719db1b4fa5b172cc1ce05360c70a91ef3f8ff67"
+    },
+    {
+      "packet_id": "task2_42692373__available__oracle_no_adapter",
+      "raw_sha256": "298ef5dd4bdf012f565a066dbc094e4e4737afa0325f67b5f7671926454c33a8",
+      "final_sha256": "6e7517d03661ea3ef6ef5ad2d129a56a78b8c69b35137914df74732593711131"
+    },
+    {
+      "packet_id": "task2_42255468__available__end_to_end",
+      "raw_sha256": "be38d5a44f1195305d6d2c14883a6d580636ade742aebc7eb131dd1dbff52ad0",
+      "final_sha256": "be38d5a44f1195305d6d2c14883a6d580636ade742aebc7eb131dd1dbff52ad0"
+    },
+    {
+      "packet_id": "task2_42255468__available__oracle_task",
+      "raw_sha256": "829c8fc4982ce129f002bee2ed9dfde90293538e6add0224c194d74f9d133fe2",
+      "final_sha256": "829c8fc4982ce129f002bee2ed9dfde90293538e6add0224c194d74f9d133fe2"
+    },
+    {
+      "packet_id": "task2_42255468__available__oracle_shared",
+      "raw_sha256": "cbfb15d539c1c89c8a478abdbfaa33bd93ab6a5daf9fd9cde629dd199f459a17",
+      "final_sha256": "0b207c60bca76041950dd156ee9c7f492592eeeab501f24367da4a2e1c7f9ca9"
+    },
+    {
+      "packet_id": "task2_42255468__available__oracle_no_adapter",
+      "raw_sha256": "dc754cd55837c40536eb82aee5b5acda91e4949e3251b660e73742798d55bfee",
+      "final_sha256": "9f204a5ef7bf760afeb0f228a64271b8bdb2e66704b8e9cc0d31605242fb690d"
+    },
+    {
+      "packet_id": "task2_42255468__withheld__end_to_end",
+      "raw_sha256": "ee0a7777681d3f5b92d833ad08ca5c1df6655a9ad403e83b9a3594ffd4f6c8ae",
+      "final_sha256": "9f204a5ef7bf760afeb0f228a64271b8bdb2e66704b8e9cc0d31605242fb690d"
+    },
+    {
+      "packet_id": "task2_42255468__withheld__oracle_task",
+      "raw_sha256": "b6024ca29c0c1079b38aad0c53c1bf071bc2bb7eda844a68ea18b41e4f55ef14",
+      "final_sha256": "9f204a5ef7bf760afeb0f228a64271b8bdb2e66704b8e9cc0d31605242fb690d"
+    },
+    {
+      "packet_id": "task2_42425084__available__end_to_end",
+      "raw_sha256": "169ea7897954d590624a7d252ff5639594ee9f0763f1fbb6d8899bb6d72302f5",
+      "final_sha256": "9b1350c7672453d5becc42a7e28b7cb1d0456757be1dcde36cec6ae50fd3c79b"
+    },
+    {
+      "packet_id": "task2_42425084__available__oracle_task",
+      "raw_sha256": "ffd6c9b2d458ce63416ed0bde28c7a935a4e1a348b5b2dd36239bf359661440e",
+      "final_sha256": "ffd6c9b2d458ce63416ed0bde28c7a935a4e1a348b5b2dd36239bf359661440e"
+    },
+    {
+      "packet_id": "task2_42425084__available__oracle_shared",
+      "raw_sha256": "64a6294d61e16ddb0b7fa9544265a79229a169c8fb7dfd9bdcab899f8f3df4be",
+      "final_sha256": "122f12e4bc32b6dcdd8347346eac4ab0515b7d883e21e162a28523c847ace04d"
+    },
+    {
+      "packet_id": "task2_42425084__available__oracle_no_adapter",
+      "raw_sha256": "e3409e5d3c03d579f8f9bb47997c314992a2363c45cb23fcd58fa0e0c3bb3a6d",
+      "final_sha256": "9b1350c7672453d5becc42a7e28b7cb1d0456757be1dcde36cec6ae50fd3c79b"
+    },
+    {
+      "packet_id": "task2_42425084__withheld__end_to_end",
+      "raw_sha256": "03250f7c49c557fbfd8989df77f53aace58cec0fed363f68365b30715bb6453b",
+      "final_sha256": "9b1350c7672453d5becc42a7e28b7cb1d0456757be1dcde36cec6ae50fd3c79b"
+    },
+    {
+      "packet_id": "task2_42425084__withheld__oracle_task",
+      "raw_sha256": "d8a2fc6d2db40137a8496fa2351c56d229175483aad00bc6d67e6b58431ccba9",
+      "final_sha256": "9b1350c7672453d5becc42a7e28b7cb1d0456757be1dcde36cec6ae50fd3c79b"
+    },
+    {
+      "packet_id": "task2_42738861__available__end_to_end",
+      "raw_sha256": "fa6c911ccdbad921c4c112506dc786610ee4c280ad0eb6872f4395c540037e3a",
+      "final_sha256": "fa6c911ccdbad921c4c112506dc786610ee4c280ad0eb6872f4395c540037e3a"
+    },
+    {
+      "packet_id": "task2_42738861__available__oracle_task",
+      "raw_sha256": "fa6c911ccdbad921c4c112506dc786610ee4c280ad0eb6872f4395c540037e3a",
+      "final_sha256": "fa6c911ccdbad921c4c112506dc786610ee4c280ad0eb6872f4395c540037e3a"
+    },
+    {
+      "packet_id": "task2_42738861__available__oracle_shared",
+      "raw_sha256": "b21edc24edc58a32c9f7a3e81cee7e9b949ec856edf88b8b85b90bfba75834ad",
+      "final_sha256": "b380f672754f7341b8bdb6b99f73cc355bd59a4cd7738467104e1e6e9c90b955"
+    },
+    {
+      "packet_id": "task2_42738861__available__oracle_no_adapter",
+      "raw_sha256": "7ac9d8d719cf07eec8b528442c42ba6061b86e1d777636b6a59a1867c4f529a4",
+      "final_sha256": "e28288a269b93698cc9d91a5a64cba884ad4b8bd7ec692a60649680f30f8054a"
+    },
+    {
+      "packet_id": "task2_42738861__withheld__end_to_end",
+      "raw_sha256": "e1f8b5bf9ee950a1f61a8483c647cb83e8cf683a6b40dbe351020233f2afe3a2",
+      "final_sha256": "e1f8b5bf9ee950a1f61a8483c647cb83e8cf683a6b40dbe351020233f2afe3a2"
+    },
+    {
+      "packet_id": "task2_42738861__withheld__oracle_task",
+      "raw_sha256": "e1f8b5bf9ee950a1f61a8483c647cb83e8cf683a6b40dbe351020233f2afe3a2",
+      "final_sha256": "e1f8b5bf9ee950a1f61a8483c647cb83e8cf683a6b40dbe351020233f2afe3a2"
+    },
+    {
+      "packet_id": "task2_42175278__available__end_to_end",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_sha256": "caf02fc45bee8165c1312e5d8aa8ba3676281a21921a3fb210b0fadeaa37c662"
+    },
+    {
+      "packet_id": "task2_42175278__available__oracle_task",
+      "raw_sha256": "4713b1ea7aee77854908206b1fb6d10e60301c6c73aa6d2e63c125266a9c20c2",
+      "final_sha256": "4713b1ea7aee77854908206b1fb6d10e60301c6c73aa6d2e63c125266a9c20c2"
+    },
+    {
+      "packet_id": "task2_42175278__available__oracle_shared",
+      "raw_sha256": "bf4e09139fa639adb4afaea62f156f34a1b7893328ba046ff3ea5e9664216529",
+      "final_sha256": "bf4e09139fa639adb4afaea62f156f34a1b7893328ba046ff3ea5e9664216529"
+    },
+    {
+      "packet_id": "task2_42175278__available__oracle_no_adapter",
+      "raw_sha256": "c64bd51e1d6de21d5c0d23f709469db6cf5707a6bf419de4fdb4c5012b0461cb",
+      "final_sha256": "e90d476c6673a28230349a0efb5aee3ffec0e8c500942285c74adabfbea4a63f"
+    },
+    {
+      "packet_id": "task2_42939713__available__end_to_end",
+      "raw_sha256": "6c109b56f93f5b0eda05222a7878d0dbe6aec39c3f639790ee7e205e1736c1e5",
+      "final_sha256": "ebc837e674af51ab89f7b4f9c17e8405e9824355d8146feb64e8bd203da0bd21"
+    },
+    {
+      "packet_id": "task2_42939713__available__oracle_task",
+      "raw_sha256": "6c109b56f93f5b0eda05222a7878d0dbe6aec39c3f639790ee7e205e1736c1e5",
+      "final_sha256": "ebc837e674af51ab89f7b4f9c17e8405e9824355d8146feb64e8bd203da0bd21"
+    },
+    {
+      "packet_id": "task2_42939713__available__oracle_shared",
+      "raw_sha256": "cc153814c8ef0a2a20aca5335cdc8feb6896d5f0b74dc7bae51c9da08b8e19b0",
+      "final_sha256": "cc153814c8ef0a2a20aca5335cdc8feb6896d5f0b74dc7bae51c9da08b8e19b0"
+    },
+    {
+      "packet_id": "task2_42939713__available__oracle_no_adapter",
+      "raw_sha256": "a8f802ee466f76a15b654ecc5aefb7146564258a9185c433c110b6bdf5ed9acf",
+      "final_sha256": "ebc837e674af51ab89f7b4f9c17e8405e9824355d8146feb64e8bd203da0bd21"
+    },
+    {
+      "packet_id": "task2_39976812__available__end_to_end",
+      "raw_sha256": "5260a61bd51239ee7008779b4050724f9f66bfb0d18c371315b36374adacd5a4",
+      "final_sha256": "2390c4ed82e0a4c5903fc876fa89bdaad44ac394cbeca9db4d4b0e8b5d70cab6"
+    },
+    {
+      "packet_id": "task2_39976812__available__oracle_task",
+      "raw_sha256": "1270f5f4219e666559f45f5e197c20b00de9ca5206032dce17aebea193595608",
+      "final_sha256": "683af28f5e4dd1c8ff03c3504e5133f5d64b74bee7726d6134b32f0d26019684"
+    },
+    {
+      "packet_id": "task2_39976812__available__oracle_shared",
+      "raw_sha256": "67371383933268d8dab6592db291477d2423935a5d0fdf9b2ffc3adcbdebc697",
+      "final_sha256": "e640ce87c933a2f6154727fd46c713b52b912f21e07bb7d6c3ee3395a404bfe5"
+    },
+    {
+      "packet_id": "task2_39976812__available__oracle_no_adapter",
+      "raw_sha256": "f91fa9482623ee480f9e42ae4e09a89f7e7bd3636473dfa1ae88555de7a02169",
+      "final_sha256": "683af28f5e4dd1c8ff03c3504e5133f5d64b74bee7726d6134b32f0d26019684"
+    },
+    {
+      "packet_id": "task2_39976812__withheld__end_to_end",
+      "raw_sha256": "0e9cc4e0a800f80b2f0dca1e1f7c4d2c5a23ca4976f306f7ccfba1979d10b48f",
+      "final_sha256": "ce8f5de3434628ac329b4e450327cd1aafb71b9a45af03769df404ad98462cd3"
+    },
+    {
+      "packet_id": "task2_39976812__withheld__oracle_task",
+      "raw_sha256": "e964ca232cbe318fa67bf19276cce11317b06d984d324db1251aac238f6ee991",
+      "final_sha256": "683af28f5e4dd1c8ff03c3504e5133f5d64b74bee7726d6134b32f0d26019684"
+    },
+    {
+      "packet_id": "task2_41803374__available__end_to_end",
+      "raw_sha256": "714de2b07a01111a5c9c80ba7957b78f20c4dfdc45dcd19bc6165d868e842e07",
+      "final_sha256": "714de2b07a01111a5c9c80ba7957b78f20c4dfdc45dcd19bc6165d868e842e07"
+    },
+    {
+      "packet_id": "task2_41803374__available__oracle_task",
+      "raw_sha256": "a291dbd5c24f788ae6e2e0c0c5e5a454625e60655626c35e1c26c4f8e7fb94dd",
+      "final_sha256": "84d5e315b953873e81604fd64302efa4f619f7faf91279a95a0f33269b61807e"
+    },
+    {
+      "packet_id": "task2_41803374__available__oracle_shared",
+      "raw_sha256": "e6014b22da8612f3d96c6e20519ed0f98523a20dcd9fea15b52001efaa99fd71",
+      "final_sha256": "77822b3f2c978d700e29e818fcceaa0c4921d334b4deb75d97afacedc2634cc6"
+    },
+    {
+      "packet_id": "task2_41803374__available__oracle_no_adapter",
+      "raw_sha256": "7d00180d80b3ab165266626ac91664f0413162422b76fc23ab1f3ed0d6440ee7",
+      "final_sha256": "84d5e315b953873e81604fd64302efa4f619f7faf91279a95a0f33269b61807e"
+    },
+    {
+      "packet_id": "task2_41803374__withheld__end_to_end",
+      "raw_sha256": "5fed84b8244e8067be2556e6a50f222fa9bda9acbbbf4a898bc913d7d92e4278",
+      "final_sha256": "84d5e315b953873e81604fd64302efa4f619f7faf91279a95a0f33269b61807e"
+    },
+    {
+      "packet_id": "task2_41803374__withheld__oracle_task",
+      "raw_sha256": "096400087708cf0e0e86dc40b00980c09548a6d3a83402a8206f8cd564087ed4",
+      "final_sha256": "84d5e315b953873e81604fd64302efa4f619f7faf91279a95a0f33269b61807e"
+    },
+    {
+      "packet_id": "task2_41995757__available__end_to_end",
+      "raw_sha256": "c681da76f3d73a206fe52a6bda71b061c6db227aa1853158640d84b5b032eed0",
+      "final_sha256": "81a7ab162cfbbca5be6a85ed24feb8e110a484d0019cdf1479bd31a4c740299f"
+    },
+    {
+      "packet_id": "task2_41995757__available__oracle_task",
+      "raw_sha256": "cb2c6346f0ef1f69d1d108686975184f80c4248e81413276bbe911e279da98d8",
+      "final_sha256": "cb2c6346f0ef1f69d1d108686975184f80c4248e81413276bbe911e279da98d8"
+    },
+    {
+      "packet_id": "task2_41995757__available__oracle_shared",
+      "raw_sha256": "c8303568a3392661b4971428765be0257ccda024678977ed1afeb2aaf4e8dad3",
+      "final_sha256": "28e01636aa95615f3683470712ad64a4de1dbb39c411d38694c1697d4c812e41"
+    },
+    {
+      "packet_id": "task2_41995757__available__oracle_no_adapter",
+      "raw_sha256": "d47e01d321ae405ef0d44ca558881c22a203a69c325ff431b0b8931003ae7858",
+      "final_sha256": "2dff9f43e36738302bcb57cd7a8a76c100a2ceae8e0674963a08b4baed73ef2f"
+    },
+    {
+      "packet_id": "task2_42405393__available__end_to_end",
+      "raw_sha256": "c18611a29792333e815dcfbed829ebad7f751c343775b660571d9ef76b074e36",
+      "final_sha256": "f103535bd99799a2395e5c5cf873cc0cc7f93e6e8a7b7001ab6356bd090e6e6f"
+    },
+    {
+      "packet_id": "task2_42405393__available__oracle_task",
+      "raw_sha256": "c18611a29792333e815dcfbed829ebad7f751c343775b660571d9ef76b074e36",
+      "final_sha256": "f103535bd99799a2395e5c5cf873cc0cc7f93e6e8a7b7001ab6356bd090e6e6f"
+    },
+    {
+      "packet_id": "task2_42405393__available__oracle_shared",
+      "raw_sha256": "1e16f428c4cd0aac86c56a0fff4ed4370a999f40e141d5f464285b4b6dff7304",
+      "final_sha256": "42ceeb624e1f4ca4edbe683680f8eea90506ef34b2908529700d8049f7c7db7a"
+    },
+    {
+      "packet_id": "task2_42405393__available__oracle_no_adapter",
+      "raw_sha256": "4cd6a4b3aeed4d223f62330f041efd65ff00cfe02b08ae1157c15b0b8a8d6275",
+      "final_sha256": "f103535bd99799a2395e5c5cf873cc0cc7f93e6e8a7b7001ab6356bd090e6e6f"
+    },
+    {
+      "packet_id": "task2_42405393__withheld__end_to_end",
+      "raw_sha256": "c18611a29792333e815dcfbed829ebad7f751c343775b660571d9ef76b074e36",
+      "final_sha256": "f103535bd99799a2395e5c5cf873cc0cc7f93e6e8a7b7001ab6356bd090e6e6f"
+    },
+    {
+      "packet_id": "task2_42405393__withheld__oracle_task",
+      "raw_sha256": "c18611a29792333e815dcfbed829ebad7f751c343775b660571d9ef76b074e36",
+      "final_sha256": "f103535bd99799a2395e5c5cf873cc0cc7f93e6e8a7b7001ab6356bd090e6e6f"
+    },
+    {
+      "packet_id": "task2_41952182__available__end_to_end",
+      "raw_sha256": "c4542657cd77e10f1c83e932d0d65bf9705706786232981419852eed15dc9c71",
+      "final_sha256": "3bcceaccc171145d8a427e34e66a11bd9c76aaf226ef33461df167cb3e09b3e9"
+    },
+    {
+      "packet_id": "task2_41952182__available__oracle_task",
+      "raw_sha256": "e9fbc2d05ec315a6f2a00200b619e23f31d1edd03d1e3c21211dc24e073e4b43",
+      "final_sha256": "e9fbc2d05ec315a6f2a00200b619e23f31d1edd03d1e3c21211dc24e073e4b43"
+    },
+    {
+      "packet_id": "task2_41952182__available__oracle_shared",
+      "raw_sha256": "d41ed86cab5c707cd49369ff4ce8cc5ca10826d512b764ca50540f37e6b84ba6",
+      "final_sha256": "5f0805b7e4d7d388db7059e4c8e85d8ea2163a81475d21b6c6a1313c10fa3798"
+    },
+    {
+      "packet_id": "task2_41952182__available__oracle_no_adapter",
+      "raw_sha256": "c32068f5a965b14dd588ab7e4d853daaed22b3eb2718f86b5605bd6e2b3e7f59",
+      "final_sha256": "3bcceaccc171145d8a427e34e66a11bd9c76aaf226ef33461df167cb3e09b3e9"
+    },
+    {
+      "packet_id": "task2_42160407__available__end_to_end",
+      "raw_sha256": "fa546ed7ee2341ed5e5d34da19161fa089a6bfaacfb4d2e7e9d8d8a7a9974367",
+      "final_sha256": "34c724877c82835c616e61f749ef2dfe1a464ef4ac579a7fd33ddda0297edb7c"
+    },
+    {
+      "packet_id": "task2_42160407__available__oracle_task",
+      "raw_sha256": "fa546ed7ee2341ed5e5d34da19161fa089a6bfaacfb4d2e7e9d8d8a7a9974367",
+      "final_sha256": "34c724877c82835c616e61f749ef2dfe1a464ef4ac579a7fd33ddda0297edb7c"
+    },
+    {
+      "packet_id": "task2_42160407__available__oracle_shared",
+      "raw_sha256": "94d4e91583dbc32e1a160477bfb91783b361b0931ddea3ff357027ad6c7e1b6d",
+      "final_sha256": "34c724877c82835c616e61f749ef2dfe1a464ef4ac579a7fd33ddda0297edb7c"
+    },
+    {
+      "packet_id": "task2_42160407__available__oracle_no_adapter",
+      "raw_sha256": "5ae1d2b25b4bf89982b0a5fd7f5a4ee59128ce9fb89dc6b0e2ca423d45d813cb",
+      "final_sha256": "34c724877c82835c616e61f749ef2dfe1a464ef4ac579a7fd33ddda0297edb7c"
+    },
+    {
+      "packet_id": "task2_42160407__withheld__end_to_end",
+      "raw_sha256": "1dd33041463d607edb0523bd1bb8c2f2dce2862b85482c8ae28eec9c11da0b83",
+      "final_sha256": "34c724877c82835c616e61f749ef2dfe1a464ef4ac579a7fd33ddda0297edb7c"
+    },
+    {
+      "packet_id": "task2_42160407__withheld__oracle_task",
+      "raw_sha256": "1dd33041463d607edb0523bd1bb8c2f2dce2862b85482c8ae28eec9c11da0b83",
+      "final_sha256": "34c724877c82835c616e61f749ef2dfe1a464ef4ac579a7fd33ddda0297edb7c"
+    },
+    {
+      "packet_id": "task2_42657396__available__end_to_end",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_sha256": "3d86b1371462f51e39f1dd0a1bbc979254904fcb165e8a76b6de8c6279a1d4f9"
+    },
+    {
+      "packet_id": "task2_42657396__available__oracle_task",
+      "raw_sha256": "4694f12b2683bea94b425ac0f3fe1f4079ce1ece03e61721027f32d0f8a12ea2",
+      "final_sha256": "738c171b4676e0ab4dedc9d754919c2d8c63e7e84b5865a91355fdf47a049cce"
+    },
+    {
+      "packet_id": "task2_42657396__available__oracle_shared",
+      "raw_sha256": "1951de386b9142c0ede17670cea868cc24dc5ccb3fbe8db96f89eb310ecaa36a",
+      "final_sha256": "a0475e3d6da2c53ccd38669de51e0c07f6bfbc8eba9bb6d5ccf9b1163d3f2cbd"
+    },
+    {
+      "packet_id": "task2_42657396__available__oracle_no_adapter",
+      "raw_sha256": "6274e903fd5abe9e9667fcde68b6238c46108814a6e67f4114b1eb74d7281820",
+      "final_sha256": "738c171b4676e0ab4dedc9d754919c2d8c63e7e84b5865a91355fdf47a049cce"
+    },
+    {
+      "packet_id": "task2_42657396__withheld__end_to_end",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_sha256": "3d86b1371462f51e39f1dd0a1bbc979254904fcb165e8a76b6de8c6279a1d4f9"
+    },
+    {
+      "packet_id": "task2_42657396__withheld__oracle_task",
+      "raw_sha256": "ec32192a698f2d643a7b3ca9f4158bb6ef88fbbc2e45a4fad6a99db8a52c38e9",
+      "final_sha256": "738c171b4676e0ab4dedc9d754919c2d8c63e7e84b5865a91355fdf47a049cce"
+    },
+    {
+      "packet_id": "task2_42394496__available__end_to_end",
+      "raw_sha256": "9dc0cafa712af6a22d36a6035731577a20a02060f91e9c682fbc39e09aecbcb3",
+      "final_sha256": "8ad0339eb3794b80bb6d7c64b17cc89e7dd52c982c4d0c4a4103a13414df67f9"
+    },
+    {
+      "packet_id": "task2_42394496__available__oracle_task",
+      "raw_sha256": "2db7aa8749119fb5c04bc483aea46956ac31c402e7bdb34bcaa01009f8c1dca4",
+      "final_sha256": "8ad0339eb3794b80bb6d7c64b17cc89e7dd52c982c4d0c4a4103a13414df67f9"
+    },
+    {
+      "packet_id": "task2_42394496__available__oracle_shared",
+      "raw_sha256": "cf00e93794395338238196d715b6da7b3bc493b1d8ed9edf7166e643dcae18b8",
+      "final_sha256": "b5f5d26f4c621b32508235732040a3b8670d09b4705478e8b649a4a5dad28a76"
+    },
+    {
+      "packet_id": "task2_42394496__available__oracle_no_adapter",
+      "raw_sha256": "765db5a9b55b5c06c0e454ed2c37f3270837662657068e9dacb6cad247327d7f",
+      "final_sha256": "8ad0339eb3794b80bb6d7c64b17cc89e7dd52c982c4d0c4a4103a13414df67f9"
+    },
+    {
+      "packet_id": "task2_42394496__withheld__end_to_end",
+      "raw_sha256": "c01e200262f4565f3f07cbacc5abb0cec352f804c900b53cacebef31c2703c14",
+      "final_sha256": "8ad0339eb3794b80bb6d7c64b17cc89e7dd52c982c4d0c4a4103a13414df67f9"
+    },
+    {
+      "packet_id": "task2_42394496__withheld__oracle_task",
+      "raw_sha256": "f456e3e3512c349bb371df0c4c61329dd69bea24f6bad0c37f9a9cd5cb67ea6c",
+      "final_sha256": "8ad0339eb3794b80bb6d7c64b17cc89e7dd52c982c4d0c4a4103a13414df67f9"
+    },
+    {
+      "packet_id": "task2_42145640__available__end_to_end",
+      "raw_sha256": "72a539137811a3cce7e6b536c9f27324244ebe8d910361aebe8a629e17498bdb",
+      "final_sha256": "59f47ad46e1b6b0e070e4e17d90f69897c66eb7cdcb9409a02b811f4172f6bba"
+    },
+    {
+      "packet_id": "task2_42145640__available__oracle_task",
+      "raw_sha256": "72a539137811a3cce7e6b536c9f27324244ebe8d910361aebe8a629e17498bdb",
+      "final_sha256": "59f47ad46e1b6b0e070e4e17d90f69897c66eb7cdcb9409a02b811f4172f6bba"
+    },
+    {
+      "packet_id": "task2_42145640__available__oracle_shared",
+      "raw_sha256": "6b06bf167ac5145f939096a3744450254eead00043c1c74ddbe6fa7bda5e80dc",
+      "final_sha256": "6b06bf167ac5145f939096a3744450254eead00043c1c74ddbe6fa7bda5e80dc"
+    },
+    {
+      "packet_id": "task2_42145640__available__oracle_no_adapter",
+      "raw_sha256": "4ddfdde81d3b02ad01035b5469ae1f45578525cb0e7248e81bea9a580a5f57d5",
+      "final_sha256": "59f47ad46e1b6b0e070e4e17d90f69897c66eb7cdcb9409a02b811f4172f6bba"
+    },
+    {
+      "packet_id": "task2_42158647__available__end_to_end",
+      "raw_sha256": "e7ee6f89a0198e8cf78570741cb5bd5c8f11aeae691cb7e330bcd59730909bb5",
+      "final_sha256": "662f77806b4f6b9ea583ed40bc7e9e0e3d9f0ca044bf3bf778559fd8c235de36"
+    },
+    {
+      "packet_id": "task2_42158647__available__oracle_task",
+      "raw_sha256": "e7ee6f89a0198e8cf78570741cb5bd5c8f11aeae691cb7e330bcd59730909bb5",
+      "final_sha256": "662f77806b4f6b9ea583ed40bc7e9e0e3d9f0ca044bf3bf778559fd8c235de36"
+    },
+    {
+      "packet_id": "task2_42158647__available__oracle_shared",
+      "raw_sha256": "cea9b94bad3212c08b308540513c31fade27d1e34985c872586bad7c4d927b2d",
+      "final_sha256": "acc9fc75251f8854e84fb4ad85ad8912cd540e9f16cf5409fd2cc47410dc8de6"
+    },
+    {
+      "packet_id": "task2_42158647__available__oracle_no_adapter",
+      "raw_sha256": "594fcb99ff59c66e85b95bc3f61042068076d007c034893ec82781408e3d3c59",
+      "final_sha256": "662f77806b4f6b9ea583ed40bc7e9e0e3d9f0ca044bf3bf778559fd8c235de36"
+    },
+    {
+      "packet_id": "task2_42158647__withheld__end_to_end",
+      "raw_sha256": "e7ee6f89a0198e8cf78570741cb5bd5c8f11aeae691cb7e330bcd59730909bb5",
+      "final_sha256": "662f77806b4f6b9ea583ed40bc7e9e0e3d9f0ca044bf3bf778559fd8c235de36"
+    },
+    {
+      "packet_id": "task2_42158647__withheld__oracle_task",
+      "raw_sha256": "e7ee6f89a0198e8cf78570741cb5bd5c8f11aeae691cb7e330bcd59730909bb5",
+      "final_sha256": "662f77806b4f6b9ea583ed40bc7e9e0e3d9f0ca044bf3bf778559fd8c235de36"
+    },
+    {
+      "packet_id": "task2_43085361__available__end_to_end",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_sha256": "0272d6c78cdd038ab06ca43aaa1d44d069903f882eaf9ec1c24df16d61e9117d"
+    },
+    {
+      "packet_id": "task2_43085361__available__oracle_task",
+      "raw_sha256": "ef1db805603e5785deb728e8515a1fd8289d6907a65f2a6e2f0b4bbb9f810b27",
+      "final_sha256": "c153f2e60a4c978317e927f5b4745290cb0a80bfd0f43f79b1491063e6c46905"
+    },
+    {
+      "packet_id": "task2_43085361__available__oracle_shared",
+      "raw_sha256": "dbfcc376dff44a1e8ab59fe029aaad2e1fb4719873fe3c1ca12811f7536a98d0",
+      "final_sha256": "dbfcc376dff44a1e8ab59fe029aaad2e1fb4719873fe3c1ca12811f7536a98d0"
+    },
+    {
+      "packet_id": "task2_43085361__available__oracle_no_adapter",
+      "raw_sha256": "a247e029635941fbc163dd7f9a04c59526afd6a06d2318c29ecefdbe714bcadd",
+      "final_sha256": "c153f2e60a4c978317e927f5b4745290cb0a80bfd0f43f79b1491063e6c46905"
+    },
+    {
+      "packet_id": "task2_42630699__available__end_to_end",
+      "raw_sha256": "4c769e7ca510a37bf25c8294e3d28ce286b304dd8e91519e1717f0a70fffbf25",
+      "final_sha256": "2f4fd234444945c45d5b7d7f20eca7afac18e6bd734fc645a3198da4385e1d45"
+    },
+    {
+      "packet_id": "task2_42630699__available__oracle_task",
+      "raw_sha256": "4c769e7ca510a37bf25c8294e3d28ce286b304dd8e91519e1717f0a70fffbf25",
+      "final_sha256": "2f4fd234444945c45d5b7d7f20eca7afac18e6bd734fc645a3198da4385e1d45"
+    },
+    {
+      "packet_id": "task2_42630699__available__oracle_shared",
+      "raw_sha256": "a49e328f645136879a629b788d9db4b8310ce8a1c0c71e309f6a451437beb0f2",
+      "final_sha256": "80615b8660c9f70e0fcfb3335a1a14cc64ad5a6c0f75b3220c422135b8b51f45"
+    },
+    {
+      "packet_id": "task2_42630699__available__oracle_no_adapter",
+      "raw_sha256": "f614623bb65d3ceff43953ceaa421fe654d1141ba80c56e042ba8015a854be08",
+      "final_sha256": "2f4fd234444945c45d5b7d7f20eca7afac18e6bd734fc645a3198da4385e1d45"
+    },
+    {
+      "packet_id": "task2_42337135__available__end_to_end",
+      "raw_sha256": "adc8d8f49d92fdc0ed9d212f3c893b0daa12e7c373ae7b4f4a745d4207aeaf7e",
+      "final_sha256": "d4f96f1300b3eea018735d240cf495f70add94b47c93ea3d3a3003ff7cb787be"
+    },
+    {
+      "packet_id": "task2_42337135__available__oracle_task",
+      "raw_sha256": "adc8d8f49d92fdc0ed9d212f3c893b0daa12e7c373ae7b4f4a745d4207aeaf7e",
+      "final_sha256": "d4f96f1300b3eea018735d240cf495f70add94b47c93ea3d3a3003ff7cb787be"
+    },
+    {
+      "packet_id": "task2_42337135__available__oracle_shared",
+      "raw_sha256": "4d7ecd2c9b0fef229cda9aa6cd28c3f9afc47444bd019fde02a9a07db16e3dae",
+      "final_sha256": "4d7ecd2c9b0fef229cda9aa6cd28c3f9afc47444bd019fde02a9a07db16e3dae"
+    },
+    {
+      "packet_id": "task2_42337135__available__oracle_no_adapter",
+      "raw_sha256": "a6b9566d737656b673c74a6fe617ff1a7720698b192f0bbf053621bf9ca1691d",
+      "final_sha256": "d4f96f1300b3eea018735d240cf495f70add94b47c93ea3d3a3003ff7cb787be"
+    },
+    {
+      "packet_id": "task2_42337135__withheld__end_to_end",
+      "raw_sha256": "5231356886e7ff3f0403568c3d7128a63499b9fbcbe14fcc81927adf9a873389",
+      "final_sha256": "d4f96f1300b3eea018735d240cf495f70add94b47c93ea3d3a3003ff7cb787be"
+    },
+    {
+      "packet_id": "task2_42337135__withheld__oracle_task",
+      "raw_sha256": "5231356886e7ff3f0403568c3d7128a63499b9fbcbe14fcc81927adf9a873389",
+      "final_sha256": "d4f96f1300b3eea018735d240cf495f70add94b47c93ea3d3a3003ff7cb787be"
+    },
+    {
+      "packet_id": "task2_42509937__available__end_to_end",
+      "raw_sha256": "b69f7f24f9a263f187e08798d6224eda491ae8ab12f645b72423a0a43f2a915f",
+      "final_sha256": "311c8cf1cf2e972226d88cfe91016341d90c92c189b7812ed9c3f57d0fbfd395"
+    },
+    {
+      "packet_id": "task2_42509937__available__oracle_task",
+      "raw_sha256": "b69f7f24f9a263f187e08798d6224eda491ae8ab12f645b72423a0a43f2a915f",
+      "final_sha256": "311c8cf1cf2e972226d88cfe91016341d90c92c189b7812ed9c3f57d0fbfd395"
+    },
+    {
+      "packet_id": "task2_42509937__available__oracle_shared",
+      "raw_sha256": "3bcb72b10f7aa0fa79de888e31627cd2f464fbd40bdd9fd408267b4a7de5a95a",
+      "final_sha256": "d13e96b78c39309a07f5db9ba2f53af8742976385f6390de33db08617dcc6c95"
+    },
+    {
+      "packet_id": "task2_42509937__available__oracle_no_adapter",
+      "raw_sha256": "232124663807949eb60a7389651bf784519422d079d0c9ee7ae804d343ebf42f",
+      "final_sha256": "311c8cf1cf2e972226d88cfe91016341d90c92c189b7812ed9c3f57d0fbfd395"
+    },
+    {
+      "packet_id": "task2_42367861__available__end_to_end",
+      "raw_sha256": "503dc5e809f96605c276cf84adb058f4db66cd69ef481da2ead8dea659ecef66",
+      "final_sha256": "8987b24a7e230fb1c5d99dbab861e05d4d975ab015994fe9eeb9f70dcaf260c0"
+    },
+    {
+      "packet_id": "task2_42367861__available__oracle_task",
+      "raw_sha256": "37ca74c29c58b30c6c2282703cbb3eb5600a75a8c7331607090f421be26b8bdf",
+      "final_sha256": "ad297de640a19943b2ba21de383aafea6b29bed164247baea589c6a52685ec2c"
+    },
+    {
+      "packet_id": "task2_42367861__available__oracle_shared",
+      "raw_sha256": "e03b2e6cf033ea4dbb05d7a8c22a8d3b48be433b2b9b4604dd4a37b31afd6657",
+      "final_sha256": "99f4bb37f27cafdd91ccb3911a01624b1dde2288e9b6980ca81d2e6446a581e4"
+    },
+    {
+      "packet_id": "task2_42367861__available__oracle_no_adapter",
+      "raw_sha256": "bf6ed8c2ee9e2bce8168fd6e0826cb4490458ac7b4b738d386f347330ba97b18",
+      "final_sha256": "ad297de640a19943b2ba21de383aafea6b29bed164247baea589c6a52685ec2c"
+    },
+    {
+      "packet_id": "task2_41993368__available__end_to_end",
+      "raw_sha256": "a95ca1bf2f6af38bc2b8d9b21d8e9a3b337aaabdbba61e0f478b4de2cd976164",
+      "final_sha256": "f7c8a00c511f2a544120aaf755e9befc1dc24ef3856baed028c2675c122805db"
+    },
+    {
+      "packet_id": "task2_41993368__available__oracle_task",
+      "raw_sha256": "36954c0e580d9b6399bfaf2823af97decbbf75d5df566302eeef5dc644d484ba",
+      "final_sha256": "4bc10f79b1f77ca6e176c91255cc853a8af7135aa91ca1b56862f351625465d0"
+    },
+    {
+      "packet_id": "task2_41993368__available__oracle_shared",
+      "raw_sha256": "d3ee7a2f2a8ab59f6638bc63cc27a26cc01ed8fc7cad1738eb889edfdbc6651d",
+      "final_sha256": "d3ee7a2f2a8ab59f6638bc63cc27a26cc01ed8fc7cad1738eb889edfdbc6651d"
+    },
+    {
+      "packet_id": "task2_41993368__available__oracle_no_adapter",
+      "raw_sha256": "0e187c1203839342f8c37e1bc369c8ed5bb8d393e66c6a1c9becc864dfe8ae53",
+      "final_sha256": "4bc10f79b1f77ca6e176c91255cc853a8af7135aa91ca1b56862f351625465d0"
+    },
+    {
+      "packet_id": "task3_42323050__available__end_to_end",
+      "raw_sha256": "d6990e662a895e07b55cd39a057630897008171557aac5b6ca7edf3d1c29edb1",
+      "final_sha256": "d6990e662a895e07b55cd39a057630897008171557aac5b6ca7edf3d1c29edb1"
+    },
+    {
+      "packet_id": "task3_42323050__available__oracle_task",
+      "raw_sha256": "1a751404b3df4f4a01e8e93fc0f888e07e3037859d4d4c4f255b092a780a79b7",
+      "final_sha256": "31d7a63124e68a244e105817269960dab1265739ff899db51cf36c261a2a9b78"
+    },
+    {
+      "packet_id": "task3_42323050__available__oracle_shared",
+      "raw_sha256": "c58879efb3aa07892be9f0d9141ee3f5e0682bf85572d26c86a43baa8af7d70e",
+      "final_sha256": "c2f8b3cab9aa02b5c17310cadcc12f6715a9f5c22f5e988468faaa2a1799d08a"
+    },
+    {
+      "packet_id": "task3_42323050__available__oracle_no_adapter",
+      "raw_sha256": "9256401a56b966dc4750c6fd9df8cb5a1f5a8f36477c3a4b37f2a4d4d89fd4c2",
+      "final_sha256": "31d7a63124e68a244e105817269960dab1265739ff899db51cf36c261a2a9b78"
+    },
+    {
+      "packet_id": "task3_42469481__available__end_to_end",
+      "raw_sha256": "e349413ef3aed77bf3a62d1352303a3acd00bfd4e715a980b6cd808b955558a6",
+      "final_sha256": "260f04a15339f35a568737df948554b9ff56825c61665acaaa6b1532b6ede386"
+    },
+    {
+      "packet_id": "task3_42469481__available__oracle_task",
+      "raw_sha256": "9061906a29c1955cedee64eb0dc3a5dfd0a074ff2dacbb950d9109bd1afe0663",
+      "final_sha256": "e5e9fce24a7a64a703a9820a09b97b7cbd674b638bfcb02002eccca50d72a442"
+    },
+    {
+      "packet_id": "task3_42469481__available__oracle_shared",
+      "raw_sha256": "1bae44d1d58bd45577c080925302737a625dd8276e36a38fe0174c4c23a19f0b",
+      "final_sha256": "b50f7762bc5e4c7a3161a91a13c2f5f6cf3928e78a03d5023b29120902d301da"
+    },
+    {
+      "packet_id": "task3_42469481__available__oracle_no_adapter",
+      "raw_sha256": "b61ac48d2c5ec9667e8958d0e7749c2793f69e26c687872547bee71a1fff6b91",
+      "final_sha256": "e5e9fce24a7a64a703a9820a09b97b7cbd674b638bfcb02002eccca50d72a442"
+    },
+    {
+      "packet_id": "task3_42770310__available__end_to_end",
+      "raw_sha256": "3df2206226a6d9082f705eab2dd9a70721c5c9342881762bcb55c413757a1e5f",
+      "final_sha256": "7b8d97ab73cb4841f824985d38b50722d2bf7ecafeb730e82c5ad26c00fe2e0c"
+    },
+    {
+      "packet_id": "task3_42770310__available__oracle_task",
+      "raw_sha256": "3df2206226a6d9082f705eab2dd9a70721c5c9342881762bcb55c413757a1e5f",
+      "final_sha256": "7b8d97ab73cb4841f824985d38b50722d2bf7ecafeb730e82c5ad26c00fe2e0c"
+    },
+    {
+      "packet_id": "task3_42770310__available__oracle_shared",
+      "raw_sha256": "43d2225552520f9dd0473faee94cc5d1a089cdefaf2cb397cfb4ddc73f135faa",
+      "final_sha256": "45de272cd69a617176b0d0daf3fff21b8a50717adeca8002eb28fbb497c92dec"
+    },
+    {
+      "packet_id": "task3_42770310__available__oracle_no_adapter",
+      "raw_sha256": "5a0f23ee6d52a89bea21103dea48d825f4014f255eeb68400c050fd024f755ca",
+      "final_sha256": "7b8d97ab73cb4841f824985d38b50722d2bf7ecafeb730e82c5ad26c00fe2e0c"
+    },
+    {
+      "packet_id": "task3_41926671__available__end_to_end",
+      "raw_sha256": "03036cb6e4a14ec3c4b2b5701ceb7fa9e35cf065bd6b6a93515bdf11e9649d1e",
+      "final_sha256": "e25bccb83f403c0560d6ba8beda952b0ad1dc9dd5f36e090207a91cc72a19398"
+    },
+    {
+      "packet_id": "task3_41926671__available__oracle_task",
+      "raw_sha256": "03036cb6e4a14ec3c4b2b5701ceb7fa9e35cf065bd6b6a93515bdf11e9649d1e",
+      "final_sha256": "e25bccb83f403c0560d6ba8beda952b0ad1dc9dd5f36e090207a91cc72a19398"
+    },
+    {
+      "packet_id": "task3_41926671__available__oracle_shared",
+      "raw_sha256": "27cbfdb097c95d4c5d5c328755373e3818fe8e4d8a3d8b74070191c5aba1fbe2",
+      "final_sha256": "68fd6b8992e4efc999a21b0a24fc0a1b207a7fa6eab117c5c6a0731b7d02da93"
+    },
+    {
+      "packet_id": "task3_41926671__available__oracle_no_adapter",
+      "raw_sha256": "a18774b8a54a49e7095f9b64d1f8d73dfca92b914110ee130020cb1298c11262",
+      "final_sha256": "e25bccb83f403c0560d6ba8beda952b0ad1dc9dd5f36e090207a91cc72a19398"
+    },
+    {
+      "packet_id": "task3_42404126__available__end_to_end",
+      "raw_sha256": "232e9d7806b1b471f50ac0eff2a2f67c723d4faae13cc1c55670cbcb481f1f28",
+      "final_sha256": "92719f55d8f7c2fb41305b98611079486737d7042528150dcfa2c47bdc6b3802"
+    },
+    {
+      "packet_id": "task3_42404126__available__oracle_task",
+      "raw_sha256": "232e9d7806b1b471f50ac0eff2a2f67c723d4faae13cc1c55670cbcb481f1f28",
+      "final_sha256": "92719f55d8f7c2fb41305b98611079486737d7042528150dcfa2c47bdc6b3802"
+    },
+    {
+      "packet_id": "task3_42404126__available__oracle_shared",
+      "raw_sha256": "181500f7cce24b66c5ea9f88470b50aacf5cac76e4d59dd6d9a942d9800f53fd",
+      "final_sha256": "423625ccb65e3ccd568ca0cafac982cf989c7c4d9ac557ce6f4b6330ff8d8a7d"
+    },
+    {
+      "packet_id": "task3_42404126__available__oracle_no_adapter",
+      "raw_sha256": "053126867d59fdb1015ff7b4b1008fbdc28ae81889e9c2503e3734b2e06aaaad",
+      "final_sha256": "92719f55d8f7c2fb41305b98611079486737d7042528150dcfa2c47bdc6b3802"
+    },
+    {
+      "packet_id": "task3_43071620__available__end_to_end",
+      "raw_sha256": "7f347536ec0f2c98078c0c09d20da10f2a61c11cec23eedcd08baa7d291ade49",
+      "final_sha256": "f2544bc85c5a038d9b703189f863a0b022dacaf4b87ce3c47f6753b6acaee2da"
+    },
+    {
+      "packet_id": "task3_43071620__available__oracle_task",
+      "raw_sha256": "7f347536ec0f2c98078c0c09d20da10f2a61c11cec23eedcd08baa7d291ade49",
+      "final_sha256": "f2544bc85c5a038d9b703189f863a0b022dacaf4b87ce3c47f6753b6acaee2da"
+    },
+    {
+      "packet_id": "task3_43071620__available__oracle_shared",
+      "raw_sha256": "d2934cdea3c8f540aa9347e4c6c35c534adff65b664cd622180bf22e21972c6c",
+      "final_sha256": "f9a74196506e97470ba55e35f9ca33000b4150f3173b9604976009726dbf6255"
+    },
+    {
+      "packet_id": "task3_43071620__available__oracle_no_adapter",
+      "raw_sha256": "410e2f50773ca08695a193e2263c1384eebfe84cd2dbd284e88c0bc9a688b2b2",
+      "final_sha256": "f2544bc85c5a038d9b703189f863a0b022dacaf4b87ce3c47f6753b6acaee2da"
+    },
+    {
+      "packet_id": "task3_42004682__available__end_to_end",
+      "raw_sha256": "4c3f4f5d880ddef2c612307cda5c95aa5e865dcc16047b92f620bbad13dc990c",
+      "final_sha256": "1890f1b303bbeef9962bcd6c4e8bfa3239ed35c8fd192c601a91145be189ff48"
+    },
+    {
+      "packet_id": "task3_42004682__available__oracle_task",
+      "raw_sha256": "4c3f4f5d880ddef2c612307cda5c95aa5e865dcc16047b92f620bbad13dc990c",
+      "final_sha256": "1890f1b303bbeef9962bcd6c4e8bfa3239ed35c8fd192c601a91145be189ff48"
+    },
+    {
+      "packet_id": "task3_42004682__available__oracle_shared",
+      "raw_sha256": "c6461c35118a6ddbe8c87aa27c656e14d1f02bc42581f652c9c07c148fcda757",
+      "final_sha256": "55b3f87a299d344b74094dbd62c2f63b7c30f6a018ef66a1ee7bbedffce48728"
+    },
+    {
+      "packet_id": "task3_42004682__available__oracle_no_adapter",
+      "raw_sha256": "802c84b8d773104aade3a733cc31657048ae89cb5513f3fbdc4d446cbef1c1fe",
+      "final_sha256": "1890f1b303bbeef9962bcd6c4e8bfa3239ed35c8fd192c601a91145be189ff48"
+    },
+    {
+      "packet_id": "task3_42490140__available__end_to_end",
+      "raw_sha256": "91b5c21bc641936a40cf608d5e60f2a8deb9ff6041c31aa60bba92786518a926",
+      "final_sha256": "595ef7584dcaea86e77f37e01cf302851f047aced65ca47d335573ccf888c09a"
+    },
+    {
+      "packet_id": "task3_42490140__available__oracle_task",
+      "raw_sha256": "91b5c21bc641936a40cf608d5e60f2a8deb9ff6041c31aa60bba92786518a926",
+      "final_sha256": "595ef7584dcaea86e77f37e01cf302851f047aced65ca47d335573ccf888c09a"
+    },
+    {
+      "packet_id": "task3_42490140__available__oracle_shared",
+      "raw_sha256": "91b5c21bc641936a40cf608d5e60f2a8deb9ff6041c31aa60bba92786518a926",
+      "final_sha256": "595ef7584dcaea86e77f37e01cf302851f047aced65ca47d335573ccf888c09a"
+    },
+    {
+      "packet_id": "task3_42490140__available__oracle_no_adapter",
+      "raw_sha256": "6cbd42c893535e28c776ca2f5a1dc0dccfe09f33655117a778f5fa38bf326a49",
+      "final_sha256": "595ef7584dcaea86e77f37e01cf302851f047aced65ca47d335573ccf888c09a"
+    },
+    {
+      "packet_id": "task3_42096032__available__end_to_end",
+      "raw_sha256": "29b285577d88bd2dd852974c42544eb1c9a288d3cae8f4aea40f5e61a5876ef3",
+      "final_sha256": "f29a698b906b95e2bb10ad68820ec758df7e17d4faff4a398ea231249ffde68f"
+    },
+    {
+      "packet_id": "task3_42096032__available__oracle_task",
+      "raw_sha256": "29b285577d88bd2dd852974c42544eb1c9a288d3cae8f4aea40f5e61a5876ef3",
+      "final_sha256": "f29a698b906b95e2bb10ad68820ec758df7e17d4faff4a398ea231249ffde68f"
+    },
+    {
+      "packet_id": "task3_42096032__available__oracle_shared",
+      "raw_sha256": "5d3497decba28dc84c1c7d1825a4f8af49f6a9f85c289ea77ff6b0a51c7075ec",
+      "final_sha256": "c91283fb65be610ef991e7803decf3f6f15e657abf89bed4562bf6c07c319df1"
+    },
+    {
+      "packet_id": "task3_42096032__available__oracle_no_adapter",
+      "raw_sha256": "bbe6e887858443f56586f4f199678299ccc8d528bdd546c0994c7e0d862940d1",
+      "final_sha256": "f29a698b906b95e2bb10ad68820ec758df7e17d4faff4a398ea231249ffde68f"
+    },
+    {
+      "packet_id": "task3_42393738__available__end_to_end",
+      "raw_sha256": "36ef6c26275629747bda0f5aeda9a4539fb21f87dfad528e3756c80f20e301fa",
+      "final_sha256": "aebde96179e815dfb15b2491fda229b58b18d957cada6c6f617f60e0fdfd317a"
+    },
+    {
+      "packet_id": "task3_42393738__available__oracle_task",
+      "raw_sha256": "36ef6c26275629747bda0f5aeda9a4539fb21f87dfad528e3756c80f20e301fa",
+      "final_sha256": "aebde96179e815dfb15b2491fda229b58b18d957cada6c6f617f60e0fdfd317a"
+    },
+    {
+      "packet_id": "task3_42393738__available__oracle_shared",
+      "raw_sha256": "4844099dc05afd960f35423331a3ecb8eb62e825f27a995fb35b536e95c987a3",
+      "final_sha256": "dc715fa3c74d364f38e4f32f7781107f58fdfaa3f931074a49345e6b7df2bb5e"
+    },
+    {
+      "packet_id": "task3_42393738__available__oracle_no_adapter",
+      "raw_sha256": "1bc171e35daf9138df56d0691829c9f88d9c9d0064f50622b4ffe864ee24db23",
+      "final_sha256": "aebde96179e815dfb15b2491fda229b58b18d957cada6c6f617f60e0fdfd317a"
+    },
+    {
+      "packet_id": "task3_42732390__available__end_to_end",
+      "raw_sha256": "4abd222f441803f512c2c4a1aace250322b81799e80c574c7a681a2c90e90446",
+      "final_sha256": "4abd222f441803f512c2c4a1aace250322b81799e80c574c7a681a2c90e90446"
+    },
+    {
+      "packet_id": "task3_42732390__available__oracle_task",
+      "raw_sha256": "448303e7ff014fa4efefc0507c27821037f3c0ebd32f8f405fce0333fa1a4d0e",
+      "final_sha256": "64bcceb7c91099a4d69a1f034c45c652e64eec82939614135c1edace1b100d0b"
+    },
+    {
+      "packet_id": "task3_42732390__available__oracle_shared",
+      "raw_sha256": "921e38e1ab1cffba925068e63442869738e2d9ed2d147e1e98eeebdd6e1cd098",
+      "final_sha256": "652c8023173fd0b870bf7903033ac8ee9459cb3d7d72c6112076c26f80a25814"
+    },
+    {
+      "packet_id": "task3_42732390__available__oracle_no_adapter",
+      "raw_sha256": "6367c1e65c010c0eb474da567df08c7ec521b3cb89404510681de48f5e49fd1b",
+      "final_sha256": "a646934ed368e5ec5067350d549bf8ebf6ac523220cc1844de10827b2ea12178"
+    },
+    {
+      "packet_id": "task3_42732390__withheld__end_to_end",
+      "raw_sha256": "4abd222f441803f512c2c4a1aace250322b81799e80c574c7a681a2c90e90446",
+      "final_sha256": "4abd222f441803f512c2c4a1aace250322b81799e80c574c7a681a2c90e90446"
+    },
+    {
+      "packet_id": "task3_42732390__withheld__oracle_task",
+      "raw_sha256": "f623c72514948ac3c7c466ce89e86cfb2130a5d4665dd94298eef573d6f73017",
+      "final_sha256": "993051d9923f4d03b6a4326c184937a04cca12098a7261ea7c63d9eac6a28551"
+    },
+    {
+      "packet_id": "task3_42595244__available__end_to_end",
+      "raw_sha256": "a8aa7fcf7a15c598a37844002b37ca196246ecd1434dde98d3f3a3fbd1104f56",
+      "final_sha256": "5a8f17c4661255b4a069d4d6ea81c06da845f1cf48d9366b82ce89b0efc44f69"
+    },
+    {
+      "packet_id": "task3_42595244__available__oracle_task",
+      "raw_sha256": "a8aa7fcf7a15c598a37844002b37ca196246ecd1434dde98d3f3a3fbd1104f56",
+      "final_sha256": "5a8f17c4661255b4a069d4d6ea81c06da845f1cf48d9366b82ce89b0efc44f69"
+    },
+    {
+      "packet_id": "task3_42595244__available__oracle_shared",
+      "raw_sha256": "63bd4d85b0746823522e79fcdcfedbec67c2ec915dd1245d9de4660869a13664",
+      "final_sha256": "495aca43328758cbc473fac8567de6df21b053f836c912dad4e651328d5e70e5"
+    },
+    {
+      "packet_id": "task3_42595244__available__oracle_no_adapter",
+      "raw_sha256": "8b4ce9172a7e512604e5d9a497afc1069b8d5e77ae4345f8545b562addd67904",
+      "final_sha256": "5a8f17c4661255b4a069d4d6ea81c06da845f1cf48d9366b82ce89b0efc44f69"
+    },
+    {
+      "packet_id": "task3_41749471__available__end_to_end",
+      "raw_sha256": "5e5489c26b8739ffedbb9efd7d5228fe6c9054b806690a3ad7df350c9986902f",
+      "final_sha256": "38bc198acafe05cd3a266a64f38c1337952024379ca041710da025ca6bf7166d"
+    },
+    {
+      "packet_id": "task3_41749471__available__oracle_task",
+      "raw_sha256": "5e5489c26b8739ffedbb9efd7d5228fe6c9054b806690a3ad7df350c9986902f",
+      "final_sha256": "38bc198acafe05cd3a266a64f38c1337952024379ca041710da025ca6bf7166d"
+    },
+    {
+      "packet_id": "task3_41749471__available__oracle_shared",
+      "raw_sha256": "31c2e1211cba630ab6c6b3c03e096270b0dc43980e6aec997c75ba3143b9a140",
+      "final_sha256": "114774f078b30c00ef8b19513f645102810a8f3c07b33853d78400453a600bb9"
+    },
+    {
+      "packet_id": "task3_41749471__available__oracle_no_adapter",
+      "raw_sha256": "0d8a2e1db3eafb3b0407aff73234095284e8df1c5040c18b4a74cfe0e823e3b1",
+      "final_sha256": "3d1254158f9c2c83d979c70c091402f94fea76dd6f9e73ca6c2da3d42d19053b"
+    },
+    {
+      "packet_id": "task3_41749471__withheld__end_to_end",
+      "raw_sha256": "713c567368d1230c35f5c233fdfc6a6a8c66bd86cf44e3c8c52034eb6b15983a",
+      "final_sha256": "0a860ecc48594ce0dd5a05baa6f361f936de9b6c7df2ad670bae3c1fffca7f4e"
+    },
+    {
+      "packet_id": "task3_41749471__withheld__oracle_task",
+      "raw_sha256": "713c567368d1230c35f5c233fdfc6a6a8c66bd86cf44e3c8c52034eb6b15983a",
+      "final_sha256": "0a860ecc48594ce0dd5a05baa6f361f936de9b6c7df2ad670bae3c1fffca7f4e"
+    },
+    {
+      "packet_id": "task3_42242209__available__end_to_end",
+      "raw_sha256": "397c72ba56ad12f223b30eeed9614cd0f7b67fec1c36dfac125529465b283dd2",
+      "final_sha256": "90d4475cf96315a7a8b56594f2ee9e5dc5e82530675b1a2e84875fc6b982ba07"
+    },
+    {
+      "packet_id": "task3_42242209__available__oracle_task",
+      "raw_sha256": "397c72ba56ad12f223b30eeed9614cd0f7b67fec1c36dfac125529465b283dd2",
+      "final_sha256": "90d4475cf96315a7a8b56594f2ee9e5dc5e82530675b1a2e84875fc6b982ba07"
+    },
+    {
+      "packet_id": "task3_42242209__available__oracle_shared",
+      "raw_sha256": "0e1df6507eb8bd00ba2639157f6235fa5aba8c81e0972dfaa3c2442c1cd0d300",
+      "final_sha256": "8905b538d4fa0bf345d1b3f0e61954101cf473ca49b58170c3fb850e138b55a3"
+    },
+    {
+      "packet_id": "task3_42242209__available__oracle_no_adapter",
+      "raw_sha256": "4b5ad2293706299682388903b1c3bdc608f78f384bfc89509e1fcc862e78bdf0",
+      "final_sha256": "90d4475cf96315a7a8b56594f2ee9e5dc5e82530675b1a2e84875fc6b982ba07"
+    },
+    {
+      "packet_id": "task3_43080639__available__end_to_end",
+      "raw_sha256": "98dfa27b0f414b878fff272c3224bfdb4c0ac79ad234e0917bc052f640d7e6c7",
+      "final_sha256": "add8cd1bcff6d86023170fbc31a3ea1f6cde4ec9da98a05a34def4c0d80b91d2"
+    },
+    {
+      "packet_id": "task3_43080639__available__oracle_task",
+      "raw_sha256": "98dfa27b0f414b878fff272c3224bfdb4c0ac79ad234e0917bc052f640d7e6c7",
+      "final_sha256": "add8cd1bcff6d86023170fbc31a3ea1f6cde4ec9da98a05a34def4c0d80b91d2"
+    },
+    {
+      "packet_id": "task3_43080639__available__oracle_shared",
+      "raw_sha256": "165fd6c769e8d05bd38f1cc99f146074375e5248694169f8c283e37a10509f8f",
+      "final_sha256": "8368803c39466c7848b93174d416c5439ac71af4752be6f2ea03de2d0fc068d4"
+    },
+    {
+      "packet_id": "task3_43080639__available__oracle_no_adapter",
+      "raw_sha256": "cca106a0a11bfd6ba8ca1e7eddf52981d9bd47e46a840465595e1c69c34e6444",
+      "final_sha256": "add8cd1bcff6d86023170fbc31a3ea1f6cde4ec9da98a05a34def4c0d80b91d2"
+    },
+    {
+      "packet_id": "task3_42852593__available__end_to_end",
+      "raw_sha256": "b6d3701a974249b1936336f8a0c2f0f00e2eae08d54ea03762a38499880d0e4c",
+      "final_sha256": "e32a94a5d1cfe443b2b4236dfd7da7ca5f5c1e246d80d2dae315cde0e1d1f599"
+    },
+    {
+      "packet_id": "task3_42852593__available__oracle_task",
+      "raw_sha256": "8a726a0ae235db18e95343b5fe78e2a0c21280b789ae7b40247f4624b04e5ab7",
+      "final_sha256": "6b4da7d9d01a7a8813ec9f2454072a55d5d1a7bbe458b0ac153a5b28172b64a2"
+    },
+    {
+      "packet_id": "task3_42852593__available__oracle_shared",
+      "raw_sha256": "8c13addc10b7b80eeb48c0b673d530c15d00d8a57fb94a42a8ed6e614a9cc9e4",
+      "final_sha256": "716002dde186f5f5b4e94991cb7fcd5faf8eedc5abe5a52693f7a2b1289c57cf"
+    },
+    {
+      "packet_id": "task3_42852593__available__oracle_no_adapter",
+      "raw_sha256": "b55d6409b6f312782598c0c7e12851b4a0952b8b943a8b4b6f1ace2243358c45",
+      "final_sha256": "6b4da7d9d01a7a8813ec9f2454072a55d5d1a7bbe458b0ac153a5b28172b64a2"
+    },
+    {
+      "packet_id": "task3_42852593__withheld__end_to_end",
+      "raw_sha256": "15d3c32f35f26084bcd7b792258502433e3c4b08f726d4e92b077212d2e75c42",
+      "final_sha256": "a34717ca6c4708c528e48cd49aa17379a1fc713d10d3e6945c1cb5918bd6c788"
+    },
+    {
+      "packet_id": "task3_42852593__withheld__oracle_task",
+      "raw_sha256": "8a726a0ae235db18e95343b5fe78e2a0c21280b789ae7b40247f4624b04e5ab7",
+      "final_sha256": "6b4da7d9d01a7a8813ec9f2454072a55d5d1a7bbe458b0ac153a5b28172b64a2"
+    },
+    {
+      "packet_id": "task3_42857435__available__end_to_end",
+      "raw_sha256": "ede62e57776fbea173cd9c25b3d4a4eaa53d7cfd5afccf8b5b380fa69b6f14d4",
+      "final_sha256": "a264bb10a456150051de5db66448c2f4014c0f1bc818c8ed138ac18c04e1a8d8"
+    },
+    {
+      "packet_id": "task3_42857435__available__oracle_task",
+      "raw_sha256": "03df05a9f8ef2d730188b5f9c638c6d16b4961b09edd9efbbf34ab06daac6b2d",
+      "final_sha256": "a8db567541096dce0e159b0bf9eafd5edc4c6e5760bb354e763b807976d8f949"
+    },
+    {
+      "packet_id": "task3_42857435__available__oracle_shared",
+      "raw_sha256": "36abda1c6e2cd6f368a64e5123cce39c4070b1b7c1ee37ae024c975739d472b8",
+      "final_sha256": "d4b8cda3d43cc2398e49b86cf8808dcc701a5f5fbda614676dc424e084d41200"
+    },
+    {
+      "packet_id": "task3_42857435__available__oracle_no_adapter",
+      "raw_sha256": "55402882ee241e03db1e3a8e1fd4e99d3b9a92ff47fb6c33ee19de2a96f70dc5",
+      "final_sha256": "a8db567541096dce0e159b0bf9eafd5edc4c6e5760bb354e763b807976d8f949"
+    },
+    {
+      "packet_id": "task3_42597440__available__end_to_end",
+      "raw_sha256": "4413cf6cce6209661ff039ac6d106970027826488b373646fe3eacb78a21d3db",
+      "final_sha256": "7b3cfbcba4af0ae888e6e6ecf4dd35e9987cb386927742df24a34b05389f2709"
+    },
+    {
+      "packet_id": "task3_42597440__available__oracle_task",
+      "raw_sha256": "4413cf6cce6209661ff039ac6d106970027826488b373646fe3eacb78a21d3db",
+      "final_sha256": "7b3cfbcba4af0ae888e6e6ecf4dd35e9987cb386927742df24a34b05389f2709"
+    },
+    {
+      "packet_id": "task3_42597440__available__oracle_shared",
+      "raw_sha256": "0bfb96a96bf8d35a2e640b15c1d929664687696681ee1e97db1d4756d3c67d67",
+      "final_sha256": "2b54ecb58b12dee44fdc8dc5938c916df67f95c0a636c465d552369e0c185f67"
+    },
+    {
+      "packet_id": "task3_42597440__available__oracle_no_adapter",
+      "raw_sha256": "ad7e60ac76f8bf832f46828b96f771a387206f186e6dcc16b340e73829ad5989",
+      "final_sha256": "7b3cfbcba4af0ae888e6e6ecf4dd35e9987cb386927742df24a34b05389f2709"
+    },
+    {
+      "packet_id": "task3_42801579__available__end_to_end",
+      "raw_sha256": "48483ed23c7d01260987358f91f5bd9d27ff1a3da9e84197bc872685f828c5e5",
+      "final_sha256": "13b1c65157c211d68a444b645a1b23124a1cae9c658624b28dd1d93e90fe733d"
+    },
+    {
+      "packet_id": "task3_42801579__available__oracle_task",
+      "raw_sha256": "48483ed23c7d01260987358f91f5bd9d27ff1a3da9e84197bc872685f828c5e5",
+      "final_sha256": "13b1c65157c211d68a444b645a1b23124a1cae9c658624b28dd1d93e90fe733d"
+    },
+    {
+      "packet_id": "task3_42801579__available__oracle_shared",
+      "raw_sha256": "83ad7e24dbf9c98a683b89ccde502371baa39c1251c79cf1a5cbd8b3cf987f2f",
+      "final_sha256": "afabe675dafe78a13b81fcb1ecb46d41ed1fca8f6bea98bcad8aac59c8eb0676"
+    },
+    {
+      "packet_id": "task3_42801579__available__oracle_no_adapter",
+      "raw_sha256": "d6cc72c542b09552e4fdb9f85aefa1c77d44ea989b12da7fd2172afbb447a49d",
+      "final_sha256": "13b1c65157c211d68a444b645a1b23124a1cae9c658624b28dd1d93e90fe733d"
+    },
+    {
+      "packet_id": "task3_42102315__available__end_to_end",
+      "raw_sha256": "b69f7f24f9a263f187e08798d6224eda491ae8ab12f645b72423a0a43f2a915f",
+      "final_sha256": "a6d9abdccbd2007fc842e302375a518e2b99f6426252c25954e216a3c3105855"
+    },
+    {
+      "packet_id": "task3_42102315__available__oracle_task",
+      "raw_sha256": "16cbdac70a90f7b06551272415014ac7a56c95c7309ad470e2dd7254f9ec580e",
+      "final_sha256": "cbd7b3179a2c669a5151a2cde09c4e90ed785537b7e17adfc5cf79555b55ef45"
+    },
+    {
+      "packet_id": "task3_42102315__available__oracle_shared",
+      "raw_sha256": "12c361a7e6a2176cfb8223e8fa78bad478d30c1dd6e310dfb000f2eb1d01ceb6",
+      "final_sha256": "5e5ff82fea7c20eb6d2a59a7006046f1f5e57b68c1aa3abca5834d4a72085e26"
+    },
+    {
+      "packet_id": "task3_42102315__available__oracle_no_adapter",
+      "raw_sha256": "77a26f158f81ab173ba2e9c202e488045be642821a85f4c589bcbadb64b3a498",
+      "final_sha256": "cbd7b3179a2c669a5151a2cde09c4e90ed785537b7e17adfc5cf79555b55ef45"
+    },
+    {
+      "packet_id": "task3_42643411__available__end_to_end",
+      "raw_sha256": "2570c53d1760091efa2e61fdfae6dc78b5842a95cc1b34899a0d7960a313e930",
+      "final_sha256": "d9ed1546bc9b60e4a893270d81c41a6c24c12e41070728aa6bd6abb2638b52ba"
+    },
+    {
+      "packet_id": "task3_42643411__available__oracle_task",
+      "raw_sha256": "2570c53d1760091efa2e61fdfae6dc78b5842a95cc1b34899a0d7960a313e930",
+      "final_sha256": "d9ed1546bc9b60e4a893270d81c41a6c24c12e41070728aa6bd6abb2638b52ba"
+    },
+    {
+      "packet_id": "task3_42643411__available__oracle_shared",
+      "raw_sha256": "b28373f1e38d871da4338ab2cf990d99983046608513a0489b88902a4e339808",
+      "final_sha256": "0ce02bdcbb67b81fb119e8b86a3e444b43b594929596dc6d3930cf9a583d0873"
+    },
+    {
+      "packet_id": "task3_42643411__available__oracle_no_adapter",
+      "raw_sha256": "36c1d13f402cd978124b1ad36db7d5f66c2923707891b837a63f6f88e36e9506",
+      "final_sha256": "d9ed1546bc9b60e4a893270d81c41a6c24c12e41070728aa6bd6abb2638b52ba"
+    },
+    {
+      "packet_id": "task3_42010365__available__end_to_end",
+      "raw_sha256": "d460648a90a45211cb5081ffedc576770d042a8814a7495becf68435a2a27b84",
+      "final_sha256": "9107bc722de6a1e96532b5a7ce61dba467034a92f8b431fe119fd3fc69621847"
+    },
+    {
+      "packet_id": "task3_42010365__available__oracle_task",
+      "raw_sha256": "d460648a90a45211cb5081ffedc576770d042a8814a7495becf68435a2a27b84",
+      "final_sha256": "9107bc722de6a1e96532b5a7ce61dba467034a92f8b431fe119fd3fc69621847"
+    },
+    {
+      "packet_id": "task3_42010365__available__oracle_shared",
+      "raw_sha256": "83b9727235f5c4d790de7af7d2f413c294be11346326ae7ed1d6d7a176b73e53",
+      "final_sha256": "f6a12ba5fd85a1f77965785cca973bd7915ad132953f296adb66c6d692e88a09"
+    },
+    {
+      "packet_id": "task3_42010365__available__oracle_no_adapter",
+      "raw_sha256": "7434e401efc65e809c361bea8f3088dadfb1ee2fac6bde9ac13c9ea34f6be111",
+      "final_sha256": "9107bc722de6a1e96532b5a7ce61dba467034a92f8b431fe119fd3fc69621847"
+    },
+    {
+      "packet_id": "task3_42010365__withheld__end_to_end",
+      "raw_sha256": "361db55bb4225c478fecc0e897ecaf34afff41cafe279dbde4ed1ccb76d91c19",
+      "final_sha256": "3d2c1c589286c9783bc2c1d78fdeed41f19907440c38a1a00442000b0b490c08"
+    },
+    {
+      "packet_id": "task3_42010365__withheld__oracle_task",
+      "raw_sha256": "361db55bb4225c478fecc0e897ecaf34afff41cafe279dbde4ed1ccb76d91c19",
+      "final_sha256": "3d2c1c589286c9783bc2c1d78fdeed41f19907440c38a1a00442000b0b490c08"
+    },
+    {
+      "packet_id": "task3_42322045__available__end_to_end",
+      "raw_sha256": "9c80bf41b9ffef4601393de9cfb1fe6f7d1e67dce160093ebace10a5d7f40b68",
+      "final_sha256": "f9712278d1db646c7d9df858d4e3414781b410b88c24de44583a6ea5b4f01a42"
+    },
+    {
+      "packet_id": "task3_42322045__available__oracle_task",
+      "raw_sha256": "9c80bf41b9ffef4601393de9cfb1fe6f7d1e67dce160093ebace10a5d7f40b68",
+      "final_sha256": "f9712278d1db646c7d9df858d4e3414781b410b88c24de44583a6ea5b4f01a42"
+    },
+    {
+      "packet_id": "task3_42322045__available__oracle_shared",
+      "raw_sha256": "893abccee29649a76480378f9b5163e072b007f896112e85d79583d67fc7010a",
+      "final_sha256": "9e48c529d1ab3b5e1a5e8f76e20b877a04763b14416b22b5fcd22026f9997feb"
+    },
+    {
+      "packet_id": "task3_42322045__available__oracle_no_adapter",
+      "raw_sha256": "1817c04b5dbe84c3e6743569585d64e07be26e07a90b774f65bf8cb50962b66a",
+      "final_sha256": "f9712278d1db646c7d9df858d4e3414781b410b88c24de44583a6ea5b4f01a42"
+    },
+    {
+      "packet_id": "task3_42935565__available__end_to_end",
+      "raw_sha256": "0934e771d9d061bd7a90cb74a952b6020df9fd747f31705b2cc18b3220699b20",
+      "final_sha256": "14d276143993e9f81e83a373334cb195fe0c5f918b7a6e3d179a76566b5a9f3c"
+    },
+    {
+      "packet_id": "task3_42935565__available__oracle_task",
+      "raw_sha256": "0934e771d9d061bd7a90cb74a952b6020df9fd747f31705b2cc18b3220699b20",
+      "final_sha256": "14d276143993e9f81e83a373334cb195fe0c5f918b7a6e3d179a76566b5a9f3c"
+    },
+    {
+      "packet_id": "task3_42935565__available__oracle_shared",
+      "raw_sha256": "5ca4e2f16cf3694f14a738c69ade4eeffaa45500272a135264ed9e141fca5a52",
+      "final_sha256": "18ed2592e8edd922599d34259522f347e22f468c2e96fac5380ae58f61498fa7"
+    },
+    {
+      "packet_id": "task3_42935565__available__oracle_no_adapter",
+      "raw_sha256": "cbce2f70a4fe9d2b9f7b11c6c06f2b62f09de68b55945f2f2d210ddf698108bf",
+      "final_sha256": "14d276143993e9f81e83a373334cb195fe0c5f918b7a6e3d179a76566b5a9f3c"
+    },
+    {
+      "packet_id": "task3_42244456__available__end_to_end",
+      "raw_sha256": "4383c05ef51e77dd8d2797ef02d9fc81bf8b88378069dcb4a0fd1de44bb7de54",
+      "final_sha256": "712bfaf42cd55f8627d3df5cb17d27bc80f2796b71b3d1e591ddd15acb85dda4"
+    },
+    {
+      "packet_id": "task3_42244456__available__oracle_task",
+      "raw_sha256": "4383c05ef51e77dd8d2797ef02d9fc81bf8b88378069dcb4a0fd1de44bb7de54",
+      "final_sha256": "712bfaf42cd55f8627d3df5cb17d27bc80f2796b71b3d1e591ddd15acb85dda4"
+    },
+    {
+      "packet_id": "task3_42244456__available__oracle_shared",
+      "raw_sha256": "649e1e763be1478021472faca3e64913f4da0b2f65cb09ce925022291597870e",
+      "final_sha256": "2516a2b5b6e770276b8ef3aec5df02923f9ec6fdc83c3a93bf3129e8ae5d567b"
+    },
+    {
+      "packet_id": "task3_42244456__available__oracle_no_adapter",
+      "raw_sha256": "0586234c0453e4c5cf6af93024a0ed70a1fd7cda4ac891d4449c396a1fada2e9",
+      "final_sha256": "712bfaf42cd55f8627d3df5cb17d27bc80f2796b71b3d1e591ddd15acb85dda4"
+    },
+    {
+      "packet_id": "task3_42517115__available__end_to_end",
+      "raw_sha256": "7622378ef1492b71ebb93dba3a559f37c586fcc209c612a878bc5e21367bcbad",
+      "final_sha256": "14896654c8b96fcb693e43344c457359ca098c318721b350fe4030ec02d6fb2e"
+    },
+    {
+      "packet_id": "task3_42517115__available__oracle_task",
+      "raw_sha256": "7622378ef1492b71ebb93dba3a559f37c586fcc209c612a878bc5e21367bcbad",
+      "final_sha256": "14896654c8b96fcb693e43344c457359ca098c318721b350fe4030ec02d6fb2e"
+    },
+    {
+      "packet_id": "task3_42517115__available__oracle_shared",
+      "raw_sha256": "66d1a18bd03b460fcaca51d8e65b9126c98f6c3d77ef56b02925bd39a5db86cb",
+      "final_sha256": "afa3dbaf3a3bd2c576c1588fa1c7651f98f815f801f9e321940059960157ee95"
+    },
+    {
+      "packet_id": "task3_42517115__available__oracle_no_adapter",
+      "raw_sha256": "c7af4ee76115c1b2ea2107ae4c90f3644ecc0e1e3812dbefcd026cce1557c765",
+      "final_sha256": "3bec221e3bddd05f003763ccb25a956c7af7d80401cce9fe4b47a4638c349919"
+    },
+    {
+      "packet_id": "task3_42597350__available__end_to_end",
+      "raw_sha256": "230de4898627881bd9bd6e3fdb2c2c0199e6686d721b71504363d6c5054569a6",
+      "final_sha256": "9ebaebabcbb80b382fd25a228083a950843a37b6648232dac9aa4e7747b009c5"
+    },
+    {
+      "packet_id": "task3_42597350__available__oracle_task",
+      "raw_sha256": "230de4898627881bd9bd6e3fdb2c2c0199e6686d721b71504363d6c5054569a6",
+      "final_sha256": "9ebaebabcbb80b382fd25a228083a950843a37b6648232dac9aa4e7747b009c5"
+    },
+    {
+      "packet_id": "task3_42597350__available__oracle_shared",
+      "raw_sha256": "0546aca9e1ccea37072677acad3381caf1b8b8a023db59eee7efd99e09df850f",
+      "final_sha256": "9abc4dddc9927beb32b5f8abede7630a09eeda42b0184cef4d40dc000dd89d57"
+    },
+    {
+      "packet_id": "task3_42597350__available__oracle_no_adapter",
+      "raw_sha256": "41530428eb8589ad516e8fdaa5d4ff921dea8820a21f433db11aaf440b7bc89b",
+      "final_sha256": "9ebaebabcbb80b382fd25a228083a950843a37b6648232dac9aa4e7747b009c5"
+    },
+    {
+      "packet_id": "task3_42597350__withheld__end_to_end",
+      "raw_sha256": "78faf82578524bd19c1b059a68f30d08da703a7c26697b0b534721cef54a62b4",
+      "final_sha256": "84f2c7c3304e0d1f128c296c50f36a2e36adbe5a34d5ef5fbe5349d962d542ce"
+    },
+    {
+      "packet_id": "task3_42597350__withheld__oracle_task",
+      "raw_sha256": "78faf82578524bd19c1b059a68f30d08da703a7c26697b0b534721cef54a62b4",
+      "final_sha256": "84f2c7c3304e0d1f128c296c50f36a2e36adbe5a34d5ef5fbe5349d962d542ce"
+    },
+    {
+      "packet_id": "task3_42102652__available__end_to_end",
+      "raw_sha256": "e9ed47b309d967c73d34c72e701950ea80764660f1b32941a6fec509953823a0",
+      "final_sha256": "82015bd9c232a0e57f0d64783e9d0b985c2d4ecd2304accced9dd02749ba291f"
+    },
+    {
+      "packet_id": "task3_42102652__available__oracle_task",
+      "raw_sha256": "2c5260a6514f20858cc3e24bac3bc3e07e1e60b1f7511cd0370dbe406034a12c",
+      "final_sha256": "8e1cf33beecdadcfaf4428938d053a7ea53f7423b3f659bee2b904ca4fdbfb92"
+    },
+    {
+      "packet_id": "task3_42102652__available__oracle_shared",
+      "raw_sha256": "632665a8a1fc18d076c235f73f723e630a6cac9093f52b4b5c8ae0e12f7daf31",
+      "final_sha256": "50925796911ac5d806f30aa320fe4f0b3e524b1b8ea50e840a1761d187191604"
+    },
+    {
+      "packet_id": "task3_42102652__available__oracle_no_adapter",
+      "raw_sha256": "84a57a9223ee461716d679b0ed3baad8b9e5ef7827e0379b6e3e7d8a3394fea4",
+      "final_sha256": "8e1cf33beecdadcfaf4428938d053a7ea53f7423b3f659bee2b904ca4fdbfb92"
+    },
+    {
+      "packet_id": "task3_39546169__available__end_to_end",
+      "raw_sha256": "3bf1a79223697df2d2801d82b8c38f78a8929e101fb41e72ee54453e6510040f",
+      "final_sha256": "e5b5c3fdc9846b88ada3ce4e267aa19a7fcab11f134bb3c9c252c1b6a26401af"
+    },
+    {
+      "packet_id": "task3_39546169__available__oracle_task",
+      "raw_sha256": "3bf1a79223697df2d2801d82b8c38f78a8929e101fb41e72ee54453e6510040f",
+      "final_sha256": "e5b5c3fdc9846b88ada3ce4e267aa19a7fcab11f134bb3c9c252c1b6a26401af"
+    },
+    {
+      "packet_id": "task3_39546169__available__oracle_shared",
+      "raw_sha256": "d53864eb14abc1f2496a5175aeac34dfb7688875d7666694fafeddc3c622c63f",
+      "final_sha256": "87454d480754e273cf1840f195befdf4ee96703cba7c76a2d2559f5d9c17813c"
+    },
+    {
+      "packet_id": "task3_39546169__available__oracle_no_adapter",
+      "raw_sha256": "3ef6bd77ca59cd2ab1df28b3e2e7ff58e7e6d3632dad8665ad8e92b07e32268d",
+      "final_sha256": "e5b5c3fdc9846b88ada3ce4e267aa19a7fcab11f134bb3c9c252c1b6a26401af"
+    },
+    {
+      "packet_id": "task3_39331246__available__end_to_end",
+      "raw_sha256": "22a04e62975af096d1ff6e4db588151fcacd3abe17624069f320a95b419fdcf3",
+      "final_sha256": "1e928fb5245c8808c37df56d2c716e8cbcc89fe5bf6a1bad0aa9eb5830a9795a"
+    },
+    {
+      "packet_id": "task3_39331246__available__oracle_task",
+      "raw_sha256": "22a04e62975af096d1ff6e4db588151fcacd3abe17624069f320a95b419fdcf3",
+      "final_sha256": "1e928fb5245c8808c37df56d2c716e8cbcc89fe5bf6a1bad0aa9eb5830a9795a"
+    },
+    {
+      "packet_id": "task3_39331246__available__oracle_shared",
+      "raw_sha256": "9eb04de49eb18391ae06c919f6bbebadafd5e20d68978ab1eca6fe5e86eb969f",
+      "final_sha256": "86ff18a5c00eb6a900b45cd6e0fe2ea2e8418324fcedc2518e65ef583c72e2e0"
+    },
+    {
+      "packet_id": "task3_39331246__available__oracle_no_adapter",
+      "raw_sha256": "5bb1cc8407888c7fd0d6fa993372632b55883eaeb8c31633b619afc855610320",
+      "final_sha256": "1e928fb5245c8808c37df56d2c716e8cbcc89fe5bf6a1bad0aa9eb5830a9795a"
+    },
+    {
+      "packet_id": "task3_42247163__available__end_to_end",
+      "raw_sha256": "d8624c7429e1fbff6914feb23c214a833f59477072c13f99525136ace00c3a9f",
+      "final_sha256": "7190ba5ee902a30a6d77c56798dacac4a7f471cb3f6bd2f28e0b5100c4598a86"
+    },
+    {
+      "packet_id": "task3_42247163__available__oracle_task",
+      "raw_sha256": "49100c3f0f1e3e5e4488c40382a65df9da9a8c7a60d58b89e6b0860d9aab7917",
+      "final_sha256": "c23ed8e77ae4e49a456f3606db85f9846bf8a1ef86122599e9efd473ab781fc7"
+    },
+    {
+      "packet_id": "task3_42247163__available__oracle_shared",
+      "raw_sha256": "47fec45df01a198cfaa9c376151183d71bc7c75f7b77cac56d5abe49b2ef0ce8",
+      "final_sha256": "69b300886c80606200d5d29d9b1ce0328c705b1c82a4e823f47ea69313ab5c59"
+    },
+    {
+      "packet_id": "task3_42247163__available__oracle_no_adapter",
+      "raw_sha256": "0a02e7bf511a25a9339bf57faf50f959d38afd8273aced6c51efa83dd4808e7a",
+      "final_sha256": "c23ed8e77ae4e49a456f3606db85f9846bf8a1ef86122599e9efd473ab781fc7"
+    },
+    {
+      "packet_id": "task3_42313120__available__end_to_end",
+      "raw_sha256": "275a41c0adcb867a10ee48768323fcf103005208cc213030e68c1f537012f9d5",
+      "final_sha256": "ecb7a5f55c6efb825b52d7e320eae666b9c27889bdcda3aa3700a21f1c44ed64"
+    },
+    {
+      "packet_id": "task3_42313120__available__oracle_task",
+      "raw_sha256": "275a41c0adcb867a10ee48768323fcf103005208cc213030e68c1f537012f9d5",
+      "final_sha256": "ecb7a5f55c6efb825b52d7e320eae666b9c27889bdcda3aa3700a21f1c44ed64"
+    },
+    {
+      "packet_id": "task3_42313120__available__oracle_shared",
+      "raw_sha256": "f79086326630860d104b2cd295ff829e735558f5ad8bd6b2e8707415a55e9ed6",
+      "final_sha256": "70a65a28b1d4d5d86e410142b1809e5cfd38e411a481b48cca636cc9b791e695"
+    },
+    {
+      "packet_id": "task3_42313120__available__oracle_no_adapter",
+      "raw_sha256": "b1290e86093ccb207f5def8a4bf49fd33bf97fd5c34c52b8c0aad5c34db452b6",
+      "final_sha256": "ecb7a5f55c6efb825b52d7e320eae666b9c27889bdcda3aa3700a21f1c44ed64"
+    },
+    {
+      "packet_id": "task3_42101159__available__end_to_end",
+      "raw_sha256": "aee04367e4c4ede067e2a0cf104b7da0e6a5f7e5a12d6a11ac8d98d027e62a80",
+      "final_sha256": "d03831834d3d561971d4e191922cfeaafff43173975577742a879f3f301f7db2"
+    },
+    {
+      "packet_id": "task3_42101159__available__oracle_task",
+      "raw_sha256": "aee04367e4c4ede067e2a0cf104b7da0e6a5f7e5a12d6a11ac8d98d027e62a80",
+      "final_sha256": "d03831834d3d561971d4e191922cfeaafff43173975577742a879f3f301f7db2"
+    },
+    {
+      "packet_id": "task3_42101159__available__oracle_shared",
+      "raw_sha256": "ec45aca538658b9b7e852e1cda77bca878430478f537fa778120ba62cb1e3ea2",
+      "final_sha256": "1ea3aeb35400f277571e9c67e89f4f7ea0726e5b22ab39aa8b87a70aa0748cea"
+    },
+    {
+      "packet_id": "task3_42101159__available__oracle_no_adapter",
+      "raw_sha256": "00f01c74c5cd6efa772d94d69cc6d5597b4e7e6e8d47b2d2b893cac6a3cabc20",
+      "final_sha256": "d03831834d3d561971d4e191922cfeaafff43173975577742a879f3f301f7db2"
+    },
+    {
+      "packet_id": "task3_41934558__available__end_to_end",
+      "raw_sha256": "88f16840b17eb73f210a2eb5a4ba9f6f3b92fe096146560ead3424e602f00bdb",
+      "final_sha256": "809f3a8a6a00ba3b621a6d8a7954e4808b0c5c4ff643017e0bc08e24cd75aa27"
+    },
+    {
+      "packet_id": "task3_41934558__available__oracle_task",
+      "raw_sha256": "88f16840b17eb73f210a2eb5a4ba9f6f3b92fe096146560ead3424e602f00bdb",
+      "final_sha256": "809f3a8a6a00ba3b621a6d8a7954e4808b0c5c4ff643017e0bc08e24cd75aa27"
+    },
+    {
+      "packet_id": "task3_41934558__available__oracle_shared",
+      "raw_sha256": "ebb7d3a2dc41edd5b313a5ab696f9b12e01f1f8856df207b7cf4bbced056be9c",
+      "final_sha256": "7ca9965df217bdc5feadcec86c52c7623077c3b725489baf3534b3cb5b8bc700"
+    },
+    {
+      "packet_id": "task3_41934558__available__oracle_no_adapter",
+      "raw_sha256": "6bd570a974e07e3cd8a6e5f5482d6a538fdc01d042c7a98f75f877c7d773f79d",
+      "final_sha256": "809f3a8a6a00ba3b621a6d8a7954e4808b0c5c4ff643017e0bc08e24cd75aa27"
+    },
+    {
+      "packet_id": "task3_43051729__available__end_to_end",
+      "raw_sha256": "75a16fa616adfa7903304b7c399d3e4ac277e6609a9371a287f992563c61bee2",
+      "final_sha256": "2de034087c4c2f70fbca62cd5daafbc9435965fd5a451c28c5bbffd99dded63b"
+    },
+    {
+      "packet_id": "task3_43051729__available__oracle_task",
+      "raw_sha256": "75a16fa616adfa7903304b7c399d3e4ac277e6609a9371a287f992563c61bee2",
+      "final_sha256": "2de034087c4c2f70fbca62cd5daafbc9435965fd5a451c28c5bbffd99dded63b"
+    },
+    {
+      "packet_id": "task3_43051729__available__oracle_shared",
+      "raw_sha256": "aa34499edadfd284baf90c951b7eb9bf861d6e7e4fc455b7b712de185583377a",
+      "final_sha256": "b0c1dd314ec304921260b0b6a2fc8ea6ad3cd2624b77022f7ccd44678b8a6d6e"
+    },
+    {
+      "packet_id": "task3_43051729__available__oracle_no_adapter",
+      "raw_sha256": "ec49ff552b5ca14300cc0e76b537535a149aed072bd4388ba0b069395d0e32a1",
+      "final_sha256": "2de034087c4c2f70fbca62cd5daafbc9435965fd5a451c28c5bbffd99dded63b"
+    },
+    {
+      "packet_id": "task3_43051729__withheld__end_to_end",
+      "raw_sha256": "74a49126f87607a050890d4c75e9ab6f62a4c65b2b9e5ae5e9fcbea3474f20e7",
+      "final_sha256": "81a915d25ffdb26bf07217191c9de7c01bd6f500559467988e101a69900d25da"
+    },
+    {
+      "packet_id": "task3_43051729__withheld__oracle_task",
+      "raw_sha256": "74a49126f87607a050890d4c75e9ab6f62a4c65b2b9e5ae5e9fcbea3474f20e7",
+      "final_sha256": "81a915d25ffdb26bf07217191c9de7c01bd6f500559467988e101a69900d25da"
+    },
+    {
+      "packet_id": "task3_41751622__available__end_to_end",
+      "raw_sha256": "649665d0d2c444d9a73464c549f0562e7568018f5ce87bbe8c1ca49f1f25094c",
+      "final_sha256": "204e929787040d08487dfebabfb93e31c0c222f9700fad9c61386a675c40c720"
+    },
+    {
+      "packet_id": "task3_41751622__available__oracle_task",
+      "raw_sha256": "8eca4c1b30d63f4225a0aed3ba55c4cd63b703f17ef13ef5778bb9f334455a35",
+      "final_sha256": "2ea03f730f12a18633ecd82fc74c3f5ede936426fc27808526896105a3fc8e1f"
+    },
+    {
+      "packet_id": "task3_41751622__available__oracle_shared",
+      "raw_sha256": "58d39605017cc973017141b772ca15636b0c78a95af84e6fbf8cdbbc6c8f4f1c",
+      "final_sha256": "3602cf58385bdb7322c0608ac75ee9193d980fc5817a091201bfaa17283ba720"
+    },
+    {
+      "packet_id": "task3_41751622__available__oracle_no_adapter",
+      "raw_sha256": "3dfcee8ce75c1eeaf4c43a3e590afa3e2e53cc91301fba2a02f54ed1459694d8",
+      "final_sha256": "2ea03f730f12a18633ecd82fc74c3f5ede936426fc27808526896105a3fc8e1f"
+    },
+    {
+      "packet_id": "task3_42983829__available__end_to_end",
+      "raw_sha256": "c31b40041483fea0a16e03da61502b19e8a60bba1bf96708ae2d30cce8270b89",
+      "final_sha256": "f72cd7d03ebac9c28847a6a8b29b4af54e5c2b09ccae1ce92de1ce2feff979be"
+    },
+    {
+      "packet_id": "task3_42983829__available__oracle_task",
+      "raw_sha256": "c31b40041483fea0a16e03da61502b19e8a60bba1bf96708ae2d30cce8270b89",
+      "final_sha256": "f72cd7d03ebac9c28847a6a8b29b4af54e5c2b09ccae1ce92de1ce2feff979be"
+    },
+    {
+      "packet_id": "task3_42983829__available__oracle_shared",
+      "raw_sha256": "022e6f338769cdcd3b0b4c65093c3ca6652815acd82f10dd50efb77195e780b3",
+      "final_sha256": "6a5b80acd0c4617e6082751ce117b3a1ecb442a67a1d2027b83a75c4fb56e81c"
+    },
+    {
+      "packet_id": "task3_42983829__available__oracle_no_adapter",
+      "raw_sha256": "7593897099a3960976f98ea2508e5281911dbed5e12760134a0bb02c23161367",
+      "final_sha256": "f72cd7d03ebac9c28847a6a8b29b4af54e5c2b09ccae1ce92de1ce2feff979be"
+    },
+    {
+      "packet_id": "task3_42983829__withheld__end_to_end",
+      "raw_sha256": "cc2bfcc1bd36aa1743dc1a1fa0231ee7a84543ae16eccc4d17fb553c1bfef7b7",
+      "final_sha256": "06d5838d32132a10488a5d4f7e52834a59cbb5638956599f20d5ccf40e10a945"
+    },
+    {
+      "packet_id": "task3_42983829__withheld__oracle_task",
+      "raw_sha256": "cc2bfcc1bd36aa1743dc1a1fa0231ee7a84543ae16eccc4d17fb553c1bfef7b7",
+      "final_sha256": "06d5838d32132a10488a5d4f7e52834a59cbb5638956599f20d5ccf40e10a945"
+    },
+    {
+      "packet_id": "task3_41330257__available__end_to_end",
+      "raw_sha256": "acab670327839259ff0570266afe188c6050e69893fbee1c5e6de9e313a8f16f",
+      "final_sha256": "5059b5dd435ef6a4d98d7898ca7f2799bdfafb39644c205d21f1aa8b032b54b8"
+    },
+    {
+      "packet_id": "task3_41330257__available__oracle_task",
+      "raw_sha256": "acab670327839259ff0570266afe188c6050e69893fbee1c5e6de9e313a8f16f",
+      "final_sha256": "5059b5dd435ef6a4d98d7898ca7f2799bdfafb39644c205d21f1aa8b032b54b8"
+    },
+    {
+      "packet_id": "task3_41330257__available__oracle_shared",
+      "raw_sha256": "089e9f136aec493be615aced878e505b875e079b5c65f01d6fa3d0c8f5bb9619",
+      "final_sha256": "163841528920ca6af80715fff6f81d45f723ffb17096b30857232b89e2080d8e"
+    },
+    {
+      "packet_id": "task3_41330257__available__oracle_no_adapter",
+      "raw_sha256": "4a7f308e65fdfcce9ee14291a9437c013e8fab5cc4ab3cf146f508445c404cc1",
+      "final_sha256": "5059b5dd435ef6a4d98d7898ca7f2799bdfafb39644c205d21f1aa8b032b54b8"
+    },
+    {
+      "packet_id": "task3_42088678__available__end_to_end",
+      "raw_sha256": "75f8267daba6e3f0d0b5d6cb6d5bb7124032793e0789eb89d5c98fc1cc35eeba",
+      "final_sha256": "11f582ca6bb69ce1caf9a0634b0e8e4966876e68bd48883a60b92b76e3df5595"
+    },
+    {
+      "packet_id": "task3_42088678__available__oracle_task",
+      "raw_sha256": "75f8267daba6e3f0d0b5d6cb6d5bb7124032793e0789eb89d5c98fc1cc35eeba",
+      "final_sha256": "11f582ca6bb69ce1caf9a0634b0e8e4966876e68bd48883a60b92b76e3df5595"
+    },
+    {
+      "packet_id": "task3_42088678__available__oracle_shared",
+      "raw_sha256": "337d9015f8045a40bf06c5639b412f0e0f867104b8e451818648f4a8ccfa0128",
+      "final_sha256": "d6f4a6c848a4fed3b6b2e2129dd645d1246c6bc6ff0d77b42c1f594fdd968aa6"
+    },
+    {
+      "packet_id": "task3_42088678__available__oracle_no_adapter",
+      "raw_sha256": "5fd3ef6bf2994225c4cfb9177e3813ec2b0e5e56899b6fcd93ee90d81fd1f28e",
+      "final_sha256": "11f582ca6bb69ce1caf9a0634b0e8e4966876e68bd48883a60b92b76e3df5595"
+    },
+    {
+      "packet_id": "task3_42162800__available__end_to_end",
+      "raw_sha256": "9b39321c3e79c679e0bed4cc77853b1a836c0965bda942e6eba96bc50efaabee",
+      "final_sha256": "bbfe569935aa1575ae1618e1f97f09ee025e8df1f3ac388ffb059fe065238b81"
+    },
+    {
+      "packet_id": "task3_42162800__available__oracle_task",
+      "raw_sha256": "41e8e0d311c5d1ab25cd042d88c32a3e80f773573f0305d54c1204b800df282c",
+      "final_sha256": "22b772bfce20942664f585b19aaf1a92a8a40e9cbe5d3562b9c1f4ff95cf35b4"
+    },
+    {
+      "packet_id": "task3_42162800__available__oracle_shared",
+      "raw_sha256": "873f649699fa8761f6d50debf77be2d760a89efa60e349033cfc095a41c17998",
+      "final_sha256": "f71a988b8dacbac8132a6c131ac9e48a830791766da9942fd37c72bdd76442bc"
+    },
+    {
+      "packet_id": "task3_42162800__available__oracle_no_adapter",
+      "raw_sha256": "0a8082238e68155a2cd32b4dffe0b899147f1996191605685b0af89fdab93215",
+      "final_sha256": "22b772bfce20942664f585b19aaf1a92a8a40e9cbe5d3562b9c1f4ff95cf35b4"
+    },
+    {
+      "packet_id": "task3_41673270__available__end_to_end",
+      "raw_sha256": "cdc4ab33c6da4e45c87b2e95d7e5729312e514f16580efd99f3c2a87d97c210d",
+      "final_sha256": "89b382380c4a140d6f02630862c9d8dd04c29013a0343e63066d1cb569e4567d"
+    },
+    {
+      "packet_id": "task3_41673270__available__oracle_task",
+      "raw_sha256": "115cd2601364d936752ae61870ad8651e4a644be34aa0a0e3e87ccda8935990c",
+      "final_sha256": "53b07a4f8acc3a9a18d03eaad3f9a0d7a7e3e17876afa64694912e0d0f07777d"
+    },
+    {
+      "packet_id": "task3_41673270__available__oracle_shared",
+      "raw_sha256": "5d1f82fa6268b1fc9febefe888be95b8caf55e8e7360111408de84e839cfa61b",
+      "final_sha256": "d5d4e12a87af9b785e02552859531c719eb8323aaeb11c99de174b84c160620a"
+    },
+    {
+      "packet_id": "task3_41673270__available__oracle_no_adapter",
+      "raw_sha256": "624b7b28d8405fcd1410332dec5f99b7a446785c2714b73d1906205fcb4e9fe4",
+      "final_sha256": "53b07a4f8acc3a9a18d03eaad3f9a0d7a7e3e17876afa64694912e0d0f07777d"
+    },
+    {
+      "packet_id": "task3_42282527__available__end_to_end",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_sha256": "e3571e9f90106fd108ba4235945d7fcbf48c810ff85fb6daa6017c3695a9cf8b"
+    },
+    {
+      "packet_id": "task3_42282527__available__oracle_task",
+      "raw_sha256": "e0394e6e411f3e27431016735580d5cea4be74e14e2ab444a853511c7394772c",
+      "final_sha256": "fdbf8b7bf40876fcf0d8fbcb44d44d665fac23ef87a59aeac4f7a1c5f5ca5400"
+    },
+    {
+      "packet_id": "task3_42282527__available__oracle_shared",
+      "raw_sha256": "22a45638a608bd084231557cc8370d3118b4ca127fa5682adb285cb03b139f9b",
+      "final_sha256": "d16a51d3e73755d639096f58317af812719e6c61d4e915e75ca73eb889dbf1f4"
+    },
+    {
+      "packet_id": "task3_42282527__available__oracle_no_adapter",
+      "raw_sha256": "9b2103fc8244d25126a5b274455083bbe0b1c668c0aeb6bd650fc922e57a58f6",
+      "final_sha256": "fdbf8b7bf40876fcf0d8fbcb44d44d665fac23ef87a59aeac4f7a1c5f5ca5400"
+    },
+    {
+      "packet_id": "task3_42282527__withheld__end_to_end",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_sha256": "e3571e9f90106fd108ba4235945d7fcbf48c810ff85fb6daa6017c3695a9cf8b"
+    },
+    {
+      "packet_id": "task3_42282527__withheld__oracle_task",
+      "raw_sha256": "85be36d939b775cad481202cf4a4225a06410355c6b412678569ad2f0030663a",
+      "final_sha256": "0796256d0b2aebd992689470464d7a76f92389f952fa03324874033a10f70ade"
+    },
+    {
+      "packet_id": "task3_42103872__available__end_to_end",
+      "raw_sha256": "da063e5c0f1357074041061610386ac5c4e388db6124938cf8657dfea31f1db4",
+      "final_sha256": "bc978c06a9d0a942c6229b09f0bbd05d2645d8187360db569746288b95099f1d"
+    },
+    {
+      "packet_id": "task3_42103872__available__oracle_task",
+      "raw_sha256": "da063e5c0f1357074041061610386ac5c4e388db6124938cf8657dfea31f1db4",
+      "final_sha256": "bc978c06a9d0a942c6229b09f0bbd05d2645d8187360db569746288b95099f1d"
+    },
+    {
+      "packet_id": "task3_42103872__available__oracle_shared",
+      "raw_sha256": "46cf3b0e86168e5399bd12634f55238f0f87d570923ee21d3371adc063a41ad2",
+      "final_sha256": "6ffd2ab1bc439e3bdc44e1113dc71079ba60ed3d07d7e1c6c503832f38b15dcc"
+    },
+    {
+      "packet_id": "task3_42103872__available__oracle_no_adapter",
+      "raw_sha256": "1de427d050a357b4bc2098aac5b5b6d14e234593af32b997a96f69f3e5a6b2bd",
+      "final_sha256": "bc978c06a9d0a942c6229b09f0bbd05d2645d8187360db569746288b95099f1d"
+    },
+    {
+      "packet_id": "task3_42629572__available__end_to_end",
+      "raw_sha256": "f9f5ff12c0c0581094d06bd9023de00e5ebe345d3a016b95624c05d4bb3204bf",
+      "final_sha256": "0804f48a58cf2b1d695c9eab067090adf06bfb1ef3235a84e28069791a5425c0"
+    },
+    {
+      "packet_id": "task3_42629572__available__oracle_task",
+      "raw_sha256": "cbe011ec837e8966514566958a405c46e5adeaa9e286621c7f2231058d821d47",
+      "final_sha256": "8b4391912bccd01130d6802be14991384e5280f2eff54203450021b3280bd6ac"
+    },
+    {
+      "packet_id": "task3_42629572__available__oracle_shared",
+      "raw_sha256": "19c5129da4c42505190778d30bff33e8c3d3cad2c17a8d0f3c0c07bb3e9abdde",
+      "final_sha256": "23d96b67ad2884b643918c40f21d4c1fda8ce58054badd7968fa0464b0063f07"
+    },
+    {
+      "packet_id": "task3_42629572__available__oracle_no_adapter",
+      "raw_sha256": "4ae890bac0464df2236da9a554933e846ea2ad43749a7874d2257c1bac6b6dad",
+      "final_sha256": "8b4391912bccd01130d6802be14991384e5280f2eff54203450021b3280bd6ac"
+    },
+    {
+      "packet_id": "task3_42461879__available__end_to_end",
+      "raw_sha256": "63b227e2d16acfbacdeb701961a171767429fffb058ad9b5c71b5d33879d4701",
+      "final_sha256": "32cd932b3443a4228f3974de541e879b569ebb9326ab7a94971f8c405d4d3e38"
+    },
+    {
+      "packet_id": "task3_42461879__available__oracle_task",
+      "raw_sha256": "63b227e2d16acfbacdeb701961a171767429fffb058ad9b5c71b5d33879d4701",
+      "final_sha256": "32cd932b3443a4228f3974de541e879b569ebb9326ab7a94971f8c405d4d3e38"
+    },
+    {
+      "packet_id": "task3_42461879__available__oracle_shared",
+      "raw_sha256": "63b227e2d16acfbacdeb701961a171767429fffb058ad9b5c71b5d33879d4701",
+      "final_sha256": "32cd932b3443a4228f3974de541e879b569ebb9326ab7a94971f8c405d4d3e38"
+    },
+    {
+      "packet_id": "task3_42461879__available__oracle_no_adapter",
+      "raw_sha256": "78247428e2ccd1be527d2823ed86a879d6641644223af0cec81c1757242f3fe1",
+      "final_sha256": "32cd932b3443a4228f3974de541e879b569ebb9326ab7a94971f8c405d4d3e38"
+    },
+    {
+      "packet_id": "task3_41793610__available__end_to_end",
+      "raw_sha256": "7e10835cc29af378a2ca9ee5f380dcbd77c76b73cfd21f8f6a4d14ede54347f3",
+      "final_sha256": "cd0f936a97eb02b5eb97b2db725d2401c6e0c76d78b21b5f7edb7ce58cc61079"
+    },
+    {
+      "packet_id": "task3_41793610__available__oracle_task",
+      "raw_sha256": "7e10835cc29af378a2ca9ee5f380dcbd77c76b73cfd21f8f6a4d14ede54347f3",
+      "final_sha256": "cd0f936a97eb02b5eb97b2db725d2401c6e0c76d78b21b5f7edb7ce58cc61079"
+    },
+    {
+      "packet_id": "task3_41793610__available__oracle_shared",
+      "raw_sha256": "72bbf7d75e89f5bd39c4259fb55f44eca05e714c3aee119e5c9995c279d3bccf",
+      "final_sha256": "ca9c14db75ac9c1648d20ed257147ed14706364efe7a1777e1fba0505c3d37c9"
+    },
+    {
+      "packet_id": "task3_41793610__available__oracle_no_adapter",
+      "raw_sha256": "d598205117e16fb606e40a962725fc47336c304587c3f4dcb38a00a75d4731f5",
+      "final_sha256": "cd0f936a97eb02b5eb97b2db725d2401c6e0c76d78b21b5f7edb7ce58cc61079"
+    },
+    {
+      "packet_id": "task3_42663882__available__end_to_end",
+      "raw_sha256": "828fd08cc27a4415ccaba797aad4876569ae68800409998ec19bc38cecafd53d",
+      "final_sha256": "009a03f06a91627bd4e3963eb3729ac73b2d2fce07c803a5d5aecdf64c2acbc2"
+    },
+    {
+      "packet_id": "task3_42663882__available__oracle_task",
+      "raw_sha256": "828fd08cc27a4415ccaba797aad4876569ae68800409998ec19bc38cecafd53d",
+      "final_sha256": "009a03f06a91627bd4e3963eb3729ac73b2d2fce07c803a5d5aecdf64c2acbc2"
+    },
+    {
+      "packet_id": "task3_42663882__available__oracle_shared",
+      "raw_sha256": "5925c76c6b7ecf84cb7baf8be852072722752f686972a366e491678019351269",
+      "final_sha256": "429f5ffbbbdcbe28ae3703a84d1b69ec2b490d143aa113868801b0138421e3ac"
+    },
+    {
+      "packet_id": "task3_42663882__available__oracle_no_adapter",
+      "raw_sha256": "1a88071adfbfa4c1564423e06af9f74ab26697471a3d0234198f83820100a334",
+      "final_sha256": "009a03f06a91627bd4e3963eb3729ac73b2d2fce07c803a5d5aecdf64c2acbc2"
+    },
+    {
+      "packet_id": "task3_42651261__available__end_to_end",
+      "raw_sha256": "00ca222e1f1e1d3bf638c9b04e577d3aa9776ee59bff582207aea6ee57097281",
+      "final_sha256": "4556e7ccfa5d93c0538e7ef5f88cfef6c67eb67b20c6d265462c0cb60650d09b"
+    },
+    {
+      "packet_id": "task3_42651261__available__oracle_task",
+      "raw_sha256": "00ca222e1f1e1d3bf638c9b04e577d3aa9776ee59bff582207aea6ee57097281",
+      "final_sha256": "4556e7ccfa5d93c0538e7ef5f88cfef6c67eb67b20c6d265462c0cb60650d09b"
+    },
+    {
+      "packet_id": "task3_42651261__available__oracle_shared",
+      "raw_sha256": "7a0c9d88cbaa8a0531fc8efc82de0edcea0864cbefb8a1ada82551c1af0e3958",
+      "final_sha256": "25f7663c5c6c502ff2939125c28e1b03c6cb7dc61dcbab0d406fbadab415009d"
+    },
+    {
+      "packet_id": "task3_42651261__available__oracle_no_adapter",
+      "raw_sha256": "fb3e0974af8ea4297f1159f9fcc8fa5f8cf580982cb5e51848926da33f372376",
+      "final_sha256": "4556e7ccfa5d93c0538e7ef5f88cfef6c67eb67b20c6d265462c0cb60650d09b"
+    },
+    {
+      "packet_id": "task3_42498471__available__end_to_end",
+      "raw_sha256": "6b7a027cf7374477fb8dbfbc102459056575bbfb4d7d7c2173d9bb0de367f096",
+      "final_sha256": "0c074b7de0811ae9ce848858ae979c399931d0891d94438afecb469b7cd6e95a"
+    },
+    {
+      "packet_id": "task3_42498471__available__oracle_task",
+      "raw_sha256": "a0c06c09d100c317f16c0fcd1fd998c18d14aa20791ebca42eca1d0cba4c90b5",
+      "final_sha256": "c91d57fe67098d3f3cc1ac1fba104736686628cef1e9f904d0626b1a2371c701"
+    },
+    {
+      "packet_id": "task3_42498471__available__oracle_shared",
+      "raw_sha256": "778e5aea060f50cbaab81e4b66b0200638b5927c875a473264bf3c4001bd2ca7",
+      "final_sha256": "0178829e8ea189e4d9bd36e2f75a5ca61451681cc88fc36faad7a7fefafd8ada"
+    },
+    {
+      "packet_id": "task3_42498471__available__oracle_no_adapter",
+      "raw_sha256": "28b7336c83b66fe35bc02c88cac9b6ee73d897067b7f0be023fb3bc4d4a15f48",
+      "final_sha256": "c91d57fe67098d3f3cc1ac1fba104736686628cef1e9f904d0626b1a2371c701"
+    },
+    {
+      "packet_id": "task3_42498471__withheld__end_to_end",
+      "raw_sha256": "6b7a027cf7374477fb8dbfbc102459056575bbfb4d7d7c2173d9bb0de367f096",
+      "final_sha256": "0c074b7de0811ae9ce848858ae979c399931d0891d94438afecb469b7cd6e95a"
+    },
+    {
+      "packet_id": "task3_42498471__withheld__oracle_task",
+      "raw_sha256": "0824d32b3775407765c8fea9fb769b4cbfe3e02256f1fc9c3ad63495636a56c3",
+      "final_sha256": "8de85a7e0145e85eff96d521d9889ff0c98d1a86a9393ad5bbcb0d25bc155ff2"
+    },
+    {
+      "packet_id": "task3_42523674__available__end_to_end",
+      "raw_sha256": "983174ad6b817fd54cab7b4074310f51b2fe2c2eec97ffb94da3e447c411b31d",
+      "final_sha256": "faa350bd013d65c20b55f45022ae9cc052a4832860ec2adb5d7ada845e045860"
+    },
+    {
+      "packet_id": "task3_42523674__available__oracle_task",
+      "raw_sha256": "5cad0c4d79e0bdf0f12f40540d058c57409d7eb905a0d1a956d126495f060afe",
+      "final_sha256": "4f789d8f31b00791bd98371539aac6dc31fe9e9e6b74dcac157371e815fc471b"
+    },
+    {
+      "packet_id": "task3_42523674__available__oracle_shared",
+      "raw_sha256": "2c4b800e854d302826e095690cf5b9c93c86af886fd01f866a9fa5a1cca1b06d",
+      "final_sha256": "c6626cc621f9668fb9cdd70544da0370de0fe7d9049b9dfc26a2ea63a3e94df4"
+    },
+    {
+      "packet_id": "task3_42523674__available__oracle_no_adapter",
+      "raw_sha256": "f6d1684c4cc0c730cf653a2613b737265d9344c6c36d4d8c057c89834cf3d27b",
+      "final_sha256": "4f789d8f31b00791bd98371539aac6dc31fe9e9e6b74dcac157371e815fc471b"
+    },
+    {
+      "packet_id": "task3_42610167__available__end_to_end",
+      "raw_sha256": "37a77eac131f35b038b22a1ca4189d88f80339a05299fde588ad6e7e1066bb6e",
+      "final_sha256": "37a77eac131f35b038b22a1ca4189d88f80339a05299fde588ad6e7e1066bb6e"
+    },
+    {
+      "packet_id": "task3_42610167__available__oracle_task",
+      "raw_sha256": "407b83e5ee1362ee642be48de43479e2e83991e2b859ad7e44cedb01c92848b2",
+      "final_sha256": "712847057efd6e4859626f63f4b396f75e77ccddc9671f5f1e7e66f16884f2b1"
+    },
+    {
+      "packet_id": "task3_42610167__available__oracle_shared",
+      "raw_sha256": "ca047035740df681f5bb388da06fba1a2892c6893c40af565ab7ddda847435cd",
+      "final_sha256": "83c49142b00a306d2b5b56edec7255b7289a02f8fabb059cdccf0c852635da06"
+    },
+    {
+      "packet_id": "task3_42610167__available__oracle_no_adapter",
+      "raw_sha256": "99f2a850bd62c302ef7adcd4eb48a4143943147f8e945e6c925441eb1c235d37",
+      "final_sha256": "712847057efd6e4859626f63f4b396f75e77ccddc9671f5f1e7e66f16884f2b1"
+    },
+    {
+      "packet_id": "task3_42709718__available__end_to_end",
+      "raw_sha256": "122baf04eaf8774822fdea946edefcf1159350757923b1d36d49784e7b6234ee",
+      "final_sha256": "41af6ecccfe480e05af793838aedd77933e98e813f1f55d9adb47eb0b1da56b2"
+    },
+    {
+      "packet_id": "task3_42709718__available__oracle_task",
+      "raw_sha256": "122baf04eaf8774822fdea946edefcf1159350757923b1d36d49784e7b6234ee",
+      "final_sha256": "41af6ecccfe480e05af793838aedd77933e98e813f1f55d9adb47eb0b1da56b2"
+    },
+    {
+      "packet_id": "task3_42709718__available__oracle_shared",
+      "raw_sha256": "8b4f8fdca38bad9c5fc2d1b5d20fe347219668c8ae6263e776982e3ff6ffc465",
+      "final_sha256": "0eeea76853c63deadc70830d372633f2404a07ff69dc77b765e7d69b2b29242f"
+    },
+    {
+      "packet_id": "task3_42709718__available__oracle_no_adapter",
+      "raw_sha256": "7fdd863d4dda67dec19ac650ae29423bfa7e64b7a46b10c9035989346d253e25",
+      "final_sha256": "41af6ecccfe480e05af793838aedd77933e98e813f1f55d9adb47eb0b1da56b2"
+    },
+    {
+      "packet_id": "task3_42885161__available__end_to_end",
+      "raw_sha256": "5218f464ab2a477c04fca4184238739e4bbec38fdb386757d6fb67eb04709179",
+      "final_sha256": "332e390915bae1c692d79ef5deba2f6941660fcbef131c661df841a2b482dede"
+    },
+    {
+      "packet_id": "task3_42885161__available__oracle_task",
+      "raw_sha256": "5218f464ab2a477c04fca4184238739e4bbec38fdb386757d6fb67eb04709179",
+      "final_sha256": "332e390915bae1c692d79ef5deba2f6941660fcbef131c661df841a2b482dede"
+    },
+    {
+      "packet_id": "task3_42885161__available__oracle_shared",
+      "raw_sha256": "f69c24a6544404c3f9207d819caf03237a948850aae470cdf103026f426d2c4f",
+      "final_sha256": "c4211f618ce983d482bf21740df9a7ce6e85eeaeab08e3fc72d103d6651ccb79"
+    },
+    {
+      "packet_id": "task3_42885161__available__oracle_no_adapter",
+      "raw_sha256": "864595cb36666d07ed9990e143c867830573e48624826cc7a3e5c0fa46f6d56e",
+      "final_sha256": "332e390915bae1c692d79ef5deba2f6941660fcbef131c661df841a2b482dede"
+    },
+    {
+      "packet_id": "task3_42860767__available__end_to_end",
+      "raw_sha256": "dff453390dd3631b486c7877b039f3647af54dd726b7756461fd5102b98b62e7",
+      "final_sha256": "dff453390dd3631b486c7877b039f3647af54dd726b7756461fd5102b98b62e7"
+    },
+    {
+      "packet_id": "task3_42860767__available__oracle_task",
+      "raw_sha256": "8832992ac292af230d98fa1bc6bf1297704a6eb031db6c5d358da64fc12e5756",
+      "final_sha256": "6da6abc0a179e5468df4667730bb1ebf47916315161fc3ede98bbe6e1de59573"
+    },
+    {
+      "packet_id": "task3_42860767__available__oracle_shared",
+      "raw_sha256": "fdcf64015246d1e6ca4466dd61b03672900e2cf33eb4a52a2a3afe5127dc619c",
+      "final_sha256": "a112ad1286e88b51fed8679f5fbc93df7241560c5e8c9449d7e198ad055374b1"
+    },
+    {
+      "packet_id": "task3_42860767__available__oracle_no_adapter",
+      "raw_sha256": "5a5576cf99f31611825be9aa64a36d9c00b947e0022144a3c9e36fdf6b8a4e8f",
+      "final_sha256": "6da6abc0a179e5468df4667730bb1ebf47916315161fc3ede98bbe6e1de59573"
+    },
+    {
+      "packet_id": "task3_39342543__available__end_to_end",
+      "raw_sha256": "8b4b707d9cc9bcfb1888167f8bed100d6672a439b1eb93c02ee3bc98573d8bf9",
+      "final_sha256": "5e9d9d127a36106257932f18bf052c8bfb97b2cbf6b9efed76ac43ed4e2b9534"
+    },
+    {
+      "packet_id": "task3_39342543__available__oracle_task",
+      "raw_sha256": "8b4b707d9cc9bcfb1888167f8bed100d6672a439b1eb93c02ee3bc98573d8bf9",
+      "final_sha256": "5e9d9d127a36106257932f18bf052c8bfb97b2cbf6b9efed76ac43ed4e2b9534"
+    },
+    {
+      "packet_id": "task3_39342543__available__oracle_shared",
+      "raw_sha256": "170024c310680a668750ad88d4c9670ad21120785af0cba9d33d1fbba88b68f4",
+      "final_sha256": "9f6aa44696fbf3583a1973ff37b13ca04d5f6090f7965d673cb41b8892b76649"
+    },
+    {
+      "packet_id": "task3_39342543__available__oracle_no_adapter",
+      "raw_sha256": "646a1af1555343f023fd4844d7ebd07d5ca04d530d1f2b66d3ee4a5cdc81e3ea",
+      "final_sha256": "5e9d9d127a36106257932f18bf052c8bfb97b2cbf6b9efed76ac43ed4e2b9534"
+    },
+    {
+      "packet_id": "task3_42503460__available__end_to_end",
+      "raw_sha256": "6e466d2e9ac095f06986e12fa279114639f9f664b4b1f9084d1be38dbe63a95e",
+      "final_sha256": "c17a037119d13fa272ecb3d1643fc3959f64f86d8eedfbf1ab530a4f74748a09"
+    },
+    {
+      "packet_id": "task3_42503460__available__oracle_task",
+      "raw_sha256": "6e466d2e9ac095f06986e12fa279114639f9f664b4b1f9084d1be38dbe63a95e",
+      "final_sha256": "c17a037119d13fa272ecb3d1643fc3959f64f86d8eedfbf1ab530a4f74748a09"
+    },
+    {
+      "packet_id": "task3_42503460__available__oracle_shared",
+      "raw_sha256": "c4300012b7f30c8057234a06e0dbcfcb69551d83a7ffdbe67ba7d1b5365a556a",
+      "final_sha256": "4be9bafa6f16103c2ef2f3647f7a02694174793a9120ad73fb4198ac8376d2c1"
+    },
+    {
+      "packet_id": "task3_42503460__available__oracle_no_adapter",
+      "raw_sha256": "fd4959b48f13cc762e4ece9363f42a4ea0fe508fe93cd8315e12dd06929a191e",
+      "final_sha256": "c17a037119d13fa272ecb3d1643fc3959f64f86d8eedfbf1ab530a4f74748a09"
+    },
+    {
+      "packet_id": "task3_42670014__available__end_to_end",
+      "raw_sha256": "8c09ebfdf5e2e1e0d2d81263b64a0f73534431d05341244552a65a9a094448fd",
+      "final_sha256": "ce24f7f914cb5583cbde4a2372c515d9170914599d8c36c79ea358345e7e7aec"
+    },
+    {
+      "packet_id": "task3_42670014__available__oracle_task",
+      "raw_sha256": "8c09ebfdf5e2e1e0d2d81263b64a0f73534431d05341244552a65a9a094448fd",
+      "final_sha256": "ce24f7f914cb5583cbde4a2372c515d9170914599d8c36c79ea358345e7e7aec"
+    },
+    {
+      "packet_id": "task3_42670014__available__oracle_shared",
+      "raw_sha256": "a5be7afe910b23e29c9a7027c5764e09b05d5d87c7e40230b014e558bd1a663f",
+      "final_sha256": "ab5640387c4e8192124e8cf5ae91ef42ca0072719ed9f775f738222ea6bdba65"
+    },
+    {
+      "packet_id": "task3_42670014__available__oracle_no_adapter",
+      "raw_sha256": "c6d853691b89b2776c87bcb80b65dab40264ac251cae95e0d2febe8308045f57",
+      "final_sha256": "ce24f7f914cb5583cbde4a2372c515d9170914599d8c36c79ea358345e7e7aec"
+    },
+    {
+      "packet_id": "task3_42670014__withheld__end_to_end",
+      "raw_sha256": "1aff37a1990b745afe58ce6c45f3f2d3f7c5b543393e5c1616cab75dde2d858b",
+      "final_sha256": "3ed7ffabaed2e8bbfa1b4d7ca5e0ad6b347a63b9b3ff6c1c124fbe6f5adb9175"
+    },
+    {
+      "packet_id": "task3_42670014__withheld__oracle_task",
+      "raw_sha256": "1aff37a1990b745afe58ce6c45f3f2d3f7c5b543393e5c1616cab75dde2d858b",
+      "final_sha256": "3ed7ffabaed2e8bbfa1b4d7ca5e0ad6b347a63b9b3ff6c1c124fbe6f5adb9175"
+    },
+    {
+      "packet_id": "task3_39994155__available__end_to_end",
+      "raw_sha256": "2defee96cccd8591b4a4b1c32c231fc2f37d653a12d2ea59b82955bb94c1df46",
+      "final_sha256": "fcec13317004e0cd910b5eb994bd0a6cb81913ce0d8beef2e850897994a60433"
+    },
+    {
+      "packet_id": "task3_39994155__available__oracle_task",
+      "raw_sha256": "2defee96cccd8591b4a4b1c32c231fc2f37d653a12d2ea59b82955bb94c1df46",
+      "final_sha256": "fcec13317004e0cd910b5eb994bd0a6cb81913ce0d8beef2e850897994a60433"
+    },
+    {
+      "packet_id": "task3_39994155__available__oracle_shared",
+      "raw_sha256": "bcf275f676bc9ac3326f92a1f0c7d44163e22bb5378906c788e6f0a0ee5ad00c",
+      "final_sha256": "854c4c8b15010977757c44d104c9d65907f982c492f71c404d782e61234221d0"
+    },
+    {
+      "packet_id": "task3_39994155__available__oracle_no_adapter",
+      "raw_sha256": "6b5657586927f7d00b0171d7527d825285e502fe4a92acc9ad5407219ca1fd39",
+      "final_sha256": "fcec13317004e0cd910b5eb994bd0a6cb81913ce0d8beef2e850897994a60433"
+    },
+    {
+      "packet_id": "task3_39994155__withheld__end_to_end",
+      "raw_sha256": "2f2cdd346edaa8ce462a78751d5bee2220728c002f12394aaeb8bfc064957e89",
+      "final_sha256": "b08917a92fc961be51eb1d52e9fde137f2c4ba2e30d1c1ab189a25b10b3e1391"
+    },
+    {
+      "packet_id": "task3_39994155__withheld__oracle_task",
+      "raw_sha256": "4db0cffd49134a10fce4c0a42ae0b691535a5be76f881fd2bff517215017c5ff",
+      "final_sha256": "e69f2a348f871198a55f4d2fabd3364e9ec08f68ce4f2ca8cfda1287a478f35d"
+    },
+    {
+      "packet_id": "task3_42429223__available__end_to_end",
+      "raw_sha256": "754ca142221c8b7ada3c1a68ccc65c3c140828f97a12e25abea17d1c528d15e4",
+      "final_sha256": "78f67b0dbf46b4e26a4df924d6cabce5f39813b53d69b116476a87c1be030626"
+    },
+    {
+      "packet_id": "task3_42429223__available__oracle_task",
+      "raw_sha256": "754ca142221c8b7ada3c1a68ccc65c3c140828f97a12e25abea17d1c528d15e4",
+      "final_sha256": "78f67b0dbf46b4e26a4df924d6cabce5f39813b53d69b116476a87c1be030626"
+    },
+    {
+      "packet_id": "task3_42429223__available__oracle_shared",
+      "raw_sha256": "8fd613dea55d2884dce3d712c9969f55eef964ccc8aa9897b55c58c542efb885",
+      "final_sha256": "867732f51a13ee961abb7fd14ff975af9443ebb772b13e4c8600495d6c7abd1d"
+    },
+    {
+      "packet_id": "task3_42429223__available__oracle_no_adapter",
+      "raw_sha256": "80c64c9bc7d536c97e8da3bc96247baaf5a2f38ed53aaa82f7d83faf8af23b3d",
+      "final_sha256": "78f67b0dbf46b4e26a4df924d6cabce5f39813b53d69b116476a87c1be030626"
+    },
+    {
+      "packet_id": "task3_42429223__withheld__end_to_end",
+      "raw_sha256": "1c43106e364d721fc96de1f5eb121acd288d5ecfb5a7d056b599da22b4df428b",
+      "final_sha256": "f447b2fee9b2b1b41d62ebbceab70cec3d1fe14a755ed0b2d03e3808c17e7bf4"
+    },
+    {
+      "packet_id": "task3_42429223__withheld__oracle_task",
+      "raw_sha256": "1c43106e364d721fc96de1f5eb121acd288d5ecfb5a7d056b599da22b4df428b",
+      "final_sha256": "f447b2fee9b2b1b41d62ebbceab70cec3d1fe14a755ed0b2d03e3808c17e7bf4"
+    },
+    {
+      "packet_id": "task3_42040389__available__end_to_end",
+      "raw_sha256": "427afa587976cb52e3a92b811a37eb14f9fa120f9ee6dbf5699c8511f0e686fe",
+      "final_sha256": "4ef091b8bec7e75955ea23c5d50aab2efc8aefb6476b56b8b55c768a86040021"
+    },
+    {
+      "packet_id": "task3_42040389__available__oracle_task",
+      "raw_sha256": "427afa587976cb52e3a92b811a37eb14f9fa120f9ee6dbf5699c8511f0e686fe",
+      "final_sha256": "4ef091b8bec7e75955ea23c5d50aab2efc8aefb6476b56b8b55c768a86040021"
+    },
+    {
+      "packet_id": "task3_42040389__available__oracle_shared",
+      "raw_sha256": "6717dbdfb26333caec801b2abc770b8e0d732bd397953e0f042aa2c04474ee81",
+      "final_sha256": "33abfc38a8bff640019a071325292f7ab231ea125bd53d2677126518f3abb154"
+    },
+    {
+      "packet_id": "task3_42040389__available__oracle_no_adapter",
+      "raw_sha256": "44eb539b2e44c9960f99e58efff015fa2377ad21cc8a33adc631fc5c925c6301",
+      "final_sha256": "4ef091b8bec7e75955ea23c5d50aab2efc8aefb6476b56b8b55c768a86040021"
+    },
+    {
+      "packet_id": "task3_42740454__available__end_to_end",
+      "raw_sha256": "37ca74c29c58b30c6c2282703cbb3eb5600a75a8c7331607090f421be26b8bdf",
+      "final_sha256": "71b8b4e1ddceb9f457d3aec2a2c2dce02a9171bd0b9ad73e68231af9e95c2ef0"
+    },
+    {
+      "packet_id": "task3_42740454__available__oracle_task",
+      "raw_sha256": "c41e0d03a9d5a6e58a46dbf25bda5e599251343849ac7f8233bf533262904569",
+      "final_sha256": "902a69f7e81bee73638a7ee81dbc548fe4513be657b9db95cf25029860ed83c3"
+    },
+    {
+      "packet_id": "task3_42740454__available__oracle_shared",
+      "raw_sha256": "e09a46ef2957232af60cf97cb6ef23eb88dbf53a9ac074e6e41e4a391f2df8df",
+      "final_sha256": "4c43005524c4ada3deba5d6781328a4839a4d2eebf4db89ab58c0f17481ba8dd"
+    },
+    {
+      "packet_id": "task3_42740454__available__oracle_no_adapter",
+      "raw_sha256": "67aa5e01acf9eae0d14ed766094ab739312c905a88fbb320e490c49533a7db27",
+      "final_sha256": "902a69f7e81bee73638a7ee81dbc548fe4513be657b9db95cf25029860ed83c3"
+    },
+    {
+      "packet_id": "task3_42492721__available__end_to_end",
+      "raw_sha256": "b0a29368e497326955f9ca00d3f1c3475d7a0bed005be3338d9d10828b7f36a9",
+      "final_sha256": "817bd60eecfaaf78e73523009b7657a706943a15d48bfe45e2dd328af116eaae"
+    },
+    {
+      "packet_id": "task3_42492721__available__oracle_task",
+      "raw_sha256": "b0a29368e497326955f9ca00d3f1c3475d7a0bed005be3338d9d10828b7f36a9",
+      "final_sha256": "817bd60eecfaaf78e73523009b7657a706943a15d48bfe45e2dd328af116eaae"
+    },
+    {
+      "packet_id": "task3_42492721__available__oracle_shared",
+      "raw_sha256": "f2b924c8f9860b166d59585bcb421e5621bc7a01af1d057ffca65ba42d369188",
+      "final_sha256": "42d13f0abfcdcede8192e9f176033989c159a98433be9112225ddce648934a36"
+    },
+    {
+      "packet_id": "task3_42492721__available__oracle_no_adapter",
+      "raw_sha256": "ae9677535d07ea451874492b3d37409698ccd55a86f11b41e7dc40986e855793",
+      "final_sha256": "817bd60eecfaaf78e73523009b7657a706943a15d48bfe45e2dd328af116eaae"
+    },
+    {
+      "packet_id": "task3_42521637__available__end_to_end",
+      "raw_sha256": "c5ccff7be1246d0de8919628c2c8f6836f9636948565bbf3f556cc9faf1aeb1d",
+      "final_sha256": "d4af1d148423e73a4a7e1aae52bb603a7dce89c2aadcb6e066e6900466f2c76d"
+    },
+    {
+      "packet_id": "task3_42521637__available__oracle_task",
+      "raw_sha256": "c5ccff7be1246d0de8919628c2c8f6836f9636948565bbf3f556cc9faf1aeb1d",
+      "final_sha256": "d4af1d148423e73a4a7e1aae52bb603a7dce89c2aadcb6e066e6900466f2c76d"
+    },
+    {
+      "packet_id": "task3_42521637__available__oracle_shared",
+      "raw_sha256": "096b48fb41ad0ee4d24b22c916352dcc053c274a2d11aa08086f5d8f8f508c9e",
+      "final_sha256": "91abeeb1744b0c6cd8cc3d09467fe74386b87c852b3fa331f2d6397133fa74b5"
+    },
+    {
+      "packet_id": "task3_42521637__available__oracle_no_adapter",
+      "raw_sha256": "314f661a1fddf8ed75e7cdf57e3f9d12b175b28699a6e3c37594a811851693c8",
+      "final_sha256": "d4af1d148423e73a4a7e1aae52bb603a7dce89c2aadcb6e066e6900466f2c76d"
+    },
+    {
+      "packet_id": "task3_41927508__available__end_to_end",
+      "raw_sha256": "d4d1e9f3578d090949aa7fe41571f313145990035b99327643e3eee18275af48",
+      "final_sha256": "c8f53294c3a9e3cf55a222bd2999695de6d125b3ce6ab288eea69fb7e127ac5b"
+    },
+    {
+      "packet_id": "task3_41927508__available__oracle_task",
+      "raw_sha256": "d4d1e9f3578d090949aa7fe41571f313145990035b99327643e3eee18275af48",
+      "final_sha256": "c8f53294c3a9e3cf55a222bd2999695de6d125b3ce6ab288eea69fb7e127ac5b"
+    },
+    {
+      "packet_id": "task3_41927508__available__oracle_shared",
+      "raw_sha256": "d4d1e9f3578d090949aa7fe41571f313145990035b99327643e3eee18275af48",
+      "final_sha256": "c8f53294c3a9e3cf55a222bd2999695de6d125b3ce6ab288eea69fb7e127ac5b"
+    },
+    {
+      "packet_id": "task3_41927508__available__oracle_no_adapter",
+      "raw_sha256": "b76f691af3b7c11d0bcc213edc16af464bc4887789b558d6e6c21111e4efa30d",
+      "final_sha256": "c8f53294c3a9e3cf55a222bd2999695de6d125b3ce6ab288eea69fb7e127ac5b"
+    },
+    {
+      "packet_id": "task3_41927508__withheld__end_to_end",
+      "raw_sha256": "b75d2ec43e3669644c790024072825df8e9a7b32d614a9edbc14168b6beb33d2",
+      "final_sha256": "4853d79ce9997906b6ced64ae40ed28c560bf953cf486f24902c8648544d73f9"
+    },
+    {
+      "packet_id": "task3_41927508__withheld__oracle_task",
+      "raw_sha256": "b75d2ec43e3669644c790024072825df8e9a7b32d614a9edbc14168b6beb33d2",
+      "final_sha256": "4853d79ce9997906b6ced64ae40ed28c560bf953cf486f24902c8648544d73f9"
+    },
+    {
+      "packet_id": "task3_41944640__available__end_to_end",
+      "raw_sha256": "c7491e33b28f7d7269a1e9257b68a29d8fcf1987f2adc55ce1178483c2a07557",
+      "final_sha256": "f4290493bcd42e78ecf37626ee3480cb720e2606ab6de0d56d73609045f2ef4e"
+    },
+    {
+      "packet_id": "task3_41944640__available__oracle_task",
+      "raw_sha256": "c7491e33b28f7d7269a1e9257b68a29d8fcf1987f2adc55ce1178483c2a07557",
+      "final_sha256": "f4290493bcd42e78ecf37626ee3480cb720e2606ab6de0d56d73609045f2ef4e"
+    },
+    {
+      "packet_id": "task3_41944640__available__oracle_shared",
+      "raw_sha256": "73163597983160c48efafbb8e6a2218c376d28f575e834a42f1b7ffc42ef77c7",
+      "final_sha256": "f4bacbaf539e5ccea81467dfeceb12a44fb1ecbe57d30437c048a20887766c9f"
+    },
+    {
+      "packet_id": "task3_41944640__available__oracle_no_adapter",
+      "raw_sha256": "90f9e01e71d920e93d7c980d5076a08d135d3761b26f95063696f4973ed2b2f5",
+      "final_sha256": "f4290493bcd42e78ecf37626ee3480cb720e2606ab6de0d56d73609045f2ef4e"
+    },
+    {
+      "packet_id": "task3_42522954__available__end_to_end",
+      "raw_sha256": "36351c1c69b346c23ebfe1eb9065c484187a46e5341a7d9b6a0cf0b1e344c054",
+      "final_sha256": "df3bd1c8c27557949841495fa82029bff6cbe735ee1472ce24b7f34de62bf780"
+    },
+    {
+      "packet_id": "task3_42522954__available__oracle_task",
+      "raw_sha256": "36351c1c69b346c23ebfe1eb9065c484187a46e5341a7d9b6a0cf0b1e344c054",
+      "final_sha256": "df3bd1c8c27557949841495fa82029bff6cbe735ee1472ce24b7f34de62bf780"
+    },
+    {
+      "packet_id": "task3_42522954__available__oracle_shared",
+      "raw_sha256": "3e9ea539ecef6c22a217af2b06c845825b48c723f16c482060078842b20560e1",
+      "final_sha256": "3f7beb0fff72b6f591f8935c35810323f72f36de309ae420c7c2d9701a0ae096"
+    },
+    {
+      "packet_id": "task3_42522954__available__oracle_no_adapter",
+      "raw_sha256": "5c208069e94d68253fca88296e0aaacc6e35a511940ec2dd11165b68676a311c",
+      "final_sha256": "df3bd1c8c27557949841495fa82029bff6cbe735ee1472ce24b7f34de62bf780"
+    },
+    {
+      "packet_id": "task3_42865690__available__end_to_end",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_sha256": "0272d6c78cdd038ab06ca43aaa1d44d069903f882eaf9ec1c24df16d61e9117d"
+    },
+    {
+      "packet_id": "task3_42865690__available__oracle_task",
+      "raw_sha256": "8d035cc82c37ad5e54de6a6b377a823de060b05b0eba9a459a2641aeb4e629da",
+      "final_sha256": "eaa834e73995e0f4e96e8239cda5b2a6a466ff7def82301d01d759bbcdbbbbfa"
+    },
+    {
+      "packet_id": "task3_42865690__available__oracle_shared",
+      "raw_sha256": "738b8d96e40283a8d915b2b159d9f28365a4d6a673ee1df980575133616faa20",
+      "final_sha256": "f5e18b61399390cc5cfdc6d98ac0f922e8e3f6517d15f91e95956fd44a502ce8"
+    },
+    {
+      "packet_id": "task3_42865690__available__oracle_no_adapter",
+      "raw_sha256": "195b682f32464d68fc1c9f94a8028ec273439fd5ad70df0d199e5d8f78772641",
+      "final_sha256": "eaa834e73995e0f4e96e8239cda5b2a6a466ff7def82301d01d759bbcdbbbbfa"
+    },
+    {
+      "packet_id": "task3_42236229__available__end_to_end",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "final_sha256": "a9abac12f2f292ddd4fd0149ab39add660fa6fd8ae7ca47297d889421b19455b"
+    },
+    {
+      "packet_id": "task3_42236229__available__oracle_task",
+      "raw_sha256": "6d05624b68b25fea670aa73b8dd53e62881ea3b87dced06c9d0d526f9d21851f",
+      "final_sha256": "8ffb140a3034eab8538938eb10ec687c2d85a7dda449b547d721ef874d829f75"
+    },
+    {
+      "packet_id": "task3_42236229__available__oracle_shared",
+      "raw_sha256": "398df5f866f169d1b9e8e77dd4d41a5e5dbf3b788b0efb35f28b5f06745e2b00",
+      "final_sha256": "48b0dc37868adb04d091b5c67d54b45be4716541a5e2142c6d653589ad8b17e3"
+    },
+    {
+      "packet_id": "task3_42236229__available__oracle_no_adapter",
+      "raw_sha256": "cb5d93b3fa4d8229fc11449353738290734cd4af06a7a65d5ecb0a67463d5996",
+      "final_sha256": "6fdf6d6b622e1b185914e17d71ff056017e00bfd370b6429a99208fdb4ef8372"
+    },
+    {
+      "packet_id": "task3_42627722__available__end_to_end",
+      "raw_sha256": "7775558d9cc7c6082eb324ed534467b42195858aa46dfa8e6ef6176d321ec2e1",
+      "final_sha256": "549ddf5038bb3f4ba9d764c4e18a53bb6d15d738bd95713238b6d79256fd0eaf"
+    },
+    {
+      "packet_id": "task3_42627722__available__oracle_task",
+      "raw_sha256": "7775558d9cc7c6082eb324ed534467b42195858aa46dfa8e6ef6176d321ec2e1",
+      "final_sha256": "549ddf5038bb3f4ba9d764c4e18a53bb6d15d738bd95713238b6d79256fd0eaf"
+    },
+    {
+      "packet_id": "task3_42627722__available__oracle_shared",
+      "raw_sha256": "a178efbbd71392b361efde920e94333ee00844ebae1a260d7cd919b324e6c6df",
+      "final_sha256": "2cab846cba6da5d77331ad510cd601fde2557c12f2e6695d0f79924e23128ebb"
+    },
+    {
+      "packet_id": "task3_42627722__available__oracle_no_adapter",
+      "raw_sha256": "c6af01adc874fa5417b3600398c1ca09e1a87ca531cec222ef85f7dc35418cba",
+      "final_sha256": "549ddf5038bb3f4ba9d764c4e18a53bb6d15d738bd95713238b6d79256fd0eaf"
+    },
+    {
+      "packet_id": "task3_42684076__available__end_to_end",
+      "raw_sha256": "d3690c7eb6119491d9d370beb5fadef39762e945e79516a10a27fe2d4ed6d3c7",
+      "final_sha256": "ba2d9147ec6194ba8b05b68955d5f28d932cc7150f7aa567c9447b352935f134"
+    },
+    {
+      "packet_id": "task3_42684076__available__oracle_task",
+      "raw_sha256": "d3690c7eb6119491d9d370beb5fadef39762e945e79516a10a27fe2d4ed6d3c7",
+      "final_sha256": "ba2d9147ec6194ba8b05b68955d5f28d932cc7150f7aa567c9447b352935f134"
+    },
+    {
+      "packet_id": "task3_42684076__available__oracle_shared",
+      "raw_sha256": "3f2f5903d5b5d6f9ea2cf48330c8d43ba8d8a63c7db4173b3ba1e23f7b5322ee",
+      "final_sha256": "0a046ab52581b83142be5aa30450897b4c22029a7b172a84d62e0c989197e899"
+    },
+    {
+      "packet_id": "task3_42684076__available__oracle_no_adapter",
+      "raw_sha256": "4bb57457770446ae43a27937397bf26738ab4ddbe42ffe65690233bef7fac7c6",
+      "final_sha256": "ba2d9147ec6194ba8b05b68955d5f28d932cc7150f7aa567c9447b352935f134"
+    },
+    {
+      "packet_id": "task3_42333816__available__end_to_end",
+      "raw_sha256": "b7844c2df2835acb2f89a3b2fede3a718c4d59bb9809f5dadb0db8d70fefadcd",
+      "final_sha256": "e6dc87a6d0545e19a28dbac7aa2201fe0f150eac00d9f146155e7f0b9f12b24d"
+    },
+    {
+      "packet_id": "task3_42333816__available__oracle_task",
+      "raw_sha256": "b7844c2df2835acb2f89a3b2fede3a718c4d59bb9809f5dadb0db8d70fefadcd",
+      "final_sha256": "e6dc87a6d0545e19a28dbac7aa2201fe0f150eac00d9f146155e7f0b9f12b24d"
+    },
+    {
+      "packet_id": "task3_42333816__available__oracle_shared",
+      "raw_sha256": "5c41d4df77839a98fa5974353d61432e4b83d2bbeb176f6924db9d61fc4c62b5",
+      "final_sha256": "11d643e9c72ba5fc58e21a31abdb81d14ac508e35251a3d580ab3e5b7a81d5a4"
+    },
+    {
+      "packet_id": "task3_42333816__available__oracle_no_adapter",
+      "raw_sha256": "9400411948f755a35ccef271736e467cde57101a91f5ce468b38e41a027816fb",
+      "final_sha256": "e6dc87a6d0545e19a28dbac7aa2201fe0f150eac00d9f146155e7f0b9f12b24d"
+    },
+    {
+      "packet_id": "task3_42333816__withheld__end_to_end",
+      "raw_sha256": "b7844c2df2835acb2f89a3b2fede3a718c4d59bb9809f5dadb0db8d70fefadcd",
+      "final_sha256": "e6dc87a6d0545e19a28dbac7aa2201fe0f150eac00d9f146155e7f0b9f12b24d"
+    },
+    {
+      "packet_id": "task3_42333816__withheld__oracle_task",
+      "raw_sha256": "b7844c2df2835acb2f89a3b2fede3a718c4d59bb9809f5dadb0db8d70fefadcd",
+      "final_sha256": "e6dc87a6d0545e19a28dbac7aa2201fe0f150eac00d9f146155e7f0b9f12b24d"
+    },
+    {
+      "packet_id": "task3_41872583__available__end_to_end",
+      "raw_sha256": "7bd38ec6dc65bdf3fec7e5c409c4a00994159a738f3f6d2d370a31ce7f381b20",
+      "final_sha256": "22a442dd9f4e4209992afd720d344769d947a508a1271f95b4a3b3a294329d57"
+    },
+    {
+      "packet_id": "task3_41872583__available__oracle_task",
+      "raw_sha256": "2abc591fc78e00bf9e08f9850561d86cc479bc7e1ffd28ee6084e0840591654d",
+      "final_sha256": "dfad0fb76b48ef2bbae1816127d4125c0492acda4a8597b37375175cc83d6877"
+    },
+    {
+      "packet_id": "task3_41872583__available__oracle_shared",
+      "raw_sha256": "f54a1bc944f9b98bf2367642c8abdeae2570e06849cf40fd770830edf365ac9e",
+      "final_sha256": "7ef99f3a98d70b4a1c82dd19bd27c660d1dcf442254e7e314b76964a852612cb"
+    },
+    {
+      "packet_id": "task3_41872583__available__oracle_no_adapter",
+      "raw_sha256": "aa5938ac0e07beac4aad8c952ea5f2b42f62186d68b61f3dce754c6da2a7970d",
+      "final_sha256": "dfad0fb76b48ef2bbae1816127d4125c0492acda4a8597b37375175cc83d6877"
+    },
+    {
+      "packet_id": "task3_42572352__available__end_to_end",
+      "raw_sha256": "fc66a6009a6d92c084b94ade6a74c1da06fa9c237643dec9c5272ca3ebad49ff",
+      "final_sha256": "46a7b2e73981c600ad0a4e184c9aa2c93c7fea625ef35e9633bde895442fcdd3"
+    },
+    {
+      "packet_id": "task3_42572352__available__oracle_task",
+      "raw_sha256": "fc66a6009a6d92c084b94ade6a74c1da06fa9c237643dec9c5272ca3ebad49ff",
+      "final_sha256": "46a7b2e73981c600ad0a4e184c9aa2c93c7fea625ef35e9633bde895442fcdd3"
+    },
+    {
+      "packet_id": "task3_42572352__available__oracle_shared",
+      "raw_sha256": "463f275d4c7a9ab3ca9b0a7c77ee782e93fa212b50b0630f6ce95f748074f0bc",
+      "final_sha256": "87782250e15eb0877cbcc924a3c63ba4a0c69cd01754fc0ed075edfe2097b6cf"
+    },
+    {
+      "packet_id": "task3_42572352__available__oracle_no_adapter",
+      "raw_sha256": "03bea743d1bb412a9c6ab9693be208ada15e070270ce267c261ff794b70db71b",
+      "final_sha256": "46a7b2e73981c600ad0a4e184c9aa2c93c7fea625ef35e9633bde895442fcdd3"
+    },
+    {
+      "packet_id": "task3_41506515__available__end_to_end",
+      "raw_sha256": "fc0aceb5b7409aa7d60d4e020081dc83071de44775704151e2ffba308f6d0b2c",
+      "final_sha256": "7021a42a4ebc6bed70dae8c6e98988de5e741d77300b5535ddcdbd520710c975"
+    },
+    {
+      "packet_id": "task3_41506515__available__oracle_task",
+      "raw_sha256": "fc0aceb5b7409aa7d60d4e020081dc83071de44775704151e2ffba308f6d0b2c",
+      "final_sha256": "7021a42a4ebc6bed70dae8c6e98988de5e741d77300b5535ddcdbd520710c975"
+    },
+    {
+      "packet_id": "task3_41506515__available__oracle_shared",
+      "raw_sha256": "6f0e996ccda9be6298897b466fe91e134741e72654dc7950709c992b61c166f0",
+      "final_sha256": "cdb1689212e7d0728ce9f165047c64611c2b59c6483f2f18e50d5852883ab66e"
+    },
+    {
+      "packet_id": "task3_41506515__available__oracle_no_adapter",
+      "raw_sha256": "6d38292dc14658f5c423b35875e65c7a766ebe67e66cd10517ccd3e5dd92a3ab",
+      "final_sha256": "7021a42a4ebc6bed70dae8c6e98988de5e741d77300b5535ddcdbd520710c975"
+    },
+    {
+      "packet_id": "task3_41506515__withheld__end_to_end",
+      "raw_sha256": "a6edbc9b656aea9fa5ada8896a01845aa2a7cefa0147bff01b54992c03ed9609",
+      "final_sha256": "18bdab5cb52c16fa3e450389b7128f35f539c72aee68d602dda37b9c18ef41d7"
+    },
+    {
+      "packet_id": "task3_41506515__withheld__oracle_task",
+      "raw_sha256": "a6edbc9b656aea9fa5ada8896a01845aa2a7cefa0147bff01b54992c03ed9609",
+      "final_sha256": "18bdab5cb52c16fa3e450389b7128f35f539c72aee68d602dda37b9c18ef41d7"
+    },
+    {
+      "packet_id": "task3_42360620__available__end_to_end",
+      "raw_sha256": "b0fb56f50cc4a4f782e2b0fdebbaebd67394ddf6e336968ae59a8cb670023c83",
+      "final_sha256": "12e7918f45baf63cf1660ba77411b8b5af85ab36b5a93d2245fb789bb690e0dd"
+    },
+    {
+      "packet_id": "task3_42360620__available__oracle_task",
+      "raw_sha256": "b0fb56f50cc4a4f782e2b0fdebbaebd67394ddf6e336968ae59a8cb670023c83",
+      "final_sha256": "12e7918f45baf63cf1660ba77411b8b5af85ab36b5a93d2245fb789bb690e0dd"
+    },
+    {
+      "packet_id": "task3_42360620__available__oracle_shared",
+      "raw_sha256": "b0fb56f50cc4a4f782e2b0fdebbaebd67394ddf6e336968ae59a8cb670023c83",
+      "final_sha256": "12e7918f45baf63cf1660ba77411b8b5af85ab36b5a93d2245fb789bb690e0dd"
+    },
+    {
+      "packet_id": "task3_42360620__available__oracle_no_adapter",
+      "raw_sha256": "a98a824f2636ad5b1b5e33e8db37e83eea4a3a92665d9dc88c3ba058904215c3",
+      "final_sha256": "12e7918f45baf63cf1660ba77411b8b5af85ab36b5a93d2245fb789bb690e0dd"
+    },
+    {
+      "packet_id": "task3_42360620__withheld__end_to_end",
+      "raw_sha256": "273d187f8a85496d83012399cc606841757f69e37f54af1382bb88a5b2e42545",
+      "final_sha256": "a86f7440d8af53015b5e8006936539dc49ba63638138ddb64731b046cdac6334"
+    },
+    {
+      "packet_id": "task3_42360620__withheld__oracle_task",
+      "raw_sha256": "273d187f8a85496d83012399cc606841757f69e37f54af1382bb88a5b2e42545",
+      "final_sha256": "a86f7440d8af53015b5e8006936539dc49ba63638138ddb64731b046cdac6334"
+    },
+    {
+      "packet_id": "task3_42333580__available__end_to_end",
+      "raw_sha256": "5da2b228049000fb203193b7eeb479ae8a67c5d8693e1a889fb9b07f8666003e",
+      "final_sha256": "1d555e89565891f3973ee9f77727afb191c9ed0d9b0d351fbef3ae7514d20722"
+    },
+    {
+      "packet_id": "task3_42333580__available__oracle_task",
+      "raw_sha256": "5da2b228049000fb203193b7eeb479ae8a67c5d8693e1a889fb9b07f8666003e",
+      "final_sha256": "1d555e89565891f3973ee9f77727afb191c9ed0d9b0d351fbef3ae7514d20722"
+    },
+    {
+      "packet_id": "task3_42333580__available__oracle_shared",
+      "raw_sha256": "5da2b228049000fb203193b7eeb479ae8a67c5d8693e1a889fb9b07f8666003e",
+      "final_sha256": "1d555e89565891f3973ee9f77727afb191c9ed0d9b0d351fbef3ae7514d20722"
+    },
+    {
+      "packet_id": "task3_42333580__available__oracle_no_adapter",
+      "raw_sha256": "3a6ddc529ad21760bca6d8a7cd057a4fa78832f4202ef98f65763091f10da0b7",
+      "final_sha256": "1d555e89565891f3973ee9f77727afb191c9ed0d9b0d351fbef3ae7514d20722"
+    },
+    {
+      "packet_id": "task3_42728861__available__end_to_end",
+      "raw_sha256": "00d65f95519e757c7bfcc4ed35996a1d9fae31999edc09a98504d84ac86027a9",
+      "final_sha256": "76bf9de1f0481b31abbf99b6d94376244a6d6b67b242656a8bee2797f0b37a4f"
+    },
+    {
+      "packet_id": "task3_42728861__available__oracle_task",
+      "raw_sha256": "00d65f95519e757c7bfcc4ed35996a1d9fae31999edc09a98504d84ac86027a9",
+      "final_sha256": "76bf9de1f0481b31abbf99b6d94376244a6d6b67b242656a8bee2797f0b37a4f"
+    },
+    {
+      "packet_id": "task3_42728861__available__oracle_shared",
+      "raw_sha256": "bb938d6351105cf5c6d06215ccd3cc29e5acc9bf0226512bcbc0219fa87cb7a2",
+      "final_sha256": "e88d4c5c264f2688f6f1aa89e703218a1d917f639ab0940a9ae14c9947982364"
+    },
+    {
+      "packet_id": "task3_42728861__available__oracle_no_adapter",
+      "raw_sha256": "fd58b6a7405290578b7556c58f5abe5e423b4a306c91b26aa92218a435a44707",
+      "final_sha256": "76bf9de1f0481b31abbf99b6d94376244a6d6b67b242656a8bee2797f0b37a4f"
+    },
+    {
+      "packet_id": "task3_42182414__available__end_to_end",
+      "raw_sha256": "880fbea73135df75e5f54d7caf38564c9fc7e18153507eb119bb6cccc4f7bca2",
+      "final_sha256": "69e89f16d3f4936a6f3983bcd1ebc91604253531d0f5cf016cc0d35bfa1283ad"
+    },
+    {
+      "packet_id": "task3_42182414__available__oracle_task",
+      "raw_sha256": "880fbea73135df75e5f54d7caf38564c9fc7e18153507eb119bb6cccc4f7bca2",
+      "final_sha256": "69e89f16d3f4936a6f3983bcd1ebc91604253531d0f5cf016cc0d35bfa1283ad"
+    },
+    {
+      "packet_id": "task3_42182414__available__oracle_shared",
+      "raw_sha256": "57dc396d375141e9fbaae44bab982968745e97a6cae591a6d0712b61607647cf",
+      "final_sha256": "7a00544c1293651cbc1385f3e33713f8ba4cc5a27259fd581160fdb8cb45eaca"
+    },
+    {
+      "packet_id": "task3_42182414__available__oracle_no_adapter",
+      "raw_sha256": "6d4314c73d23ae41b79cac9d232bfbc0cc7c1efb3aacfcad8e293442e8b9b413",
+      "final_sha256": "69e89f16d3f4936a6f3983bcd1ebc91604253531d0f5cf016cc0d35bfa1283ad"
+    },
+    {
+      "packet_id": "task3_42531791__available__end_to_end",
+      "raw_sha256": "0ec3c70265187eadc712adba5ced7b5200b0b9851633f6bb2fffc6909697c797",
+      "final_sha256": "0aefa04cbba10b94fe864d611b3572f93c8f9d267b91230a330a3a714e4b29a3"
+    },
+    {
+      "packet_id": "task3_42531791__available__oracle_task",
+      "raw_sha256": "0ec3c70265187eadc712adba5ced7b5200b0b9851633f6bb2fffc6909697c797",
+      "final_sha256": "0aefa04cbba10b94fe864d611b3572f93c8f9d267b91230a330a3a714e4b29a3"
+    },
+    {
+      "packet_id": "task3_42531791__available__oracle_shared",
+      "raw_sha256": "d9b7c4c64a76eb8f82f943eebfd68bfcf83152909233a30e3db0b1f4b48e2bcc",
+      "final_sha256": "0dc0b3ec4cf16e528d9e44db0d9c18c2d006f31839342f41d74d22127e90ae43"
+    },
+    {
+      "packet_id": "task3_42531791__available__oracle_no_adapter",
+      "raw_sha256": "ba57e8b276c4fa4bfc2bcc1e26e0a51e611ba0bbc3cb81b80499643e032d809a",
+      "final_sha256": "0aefa04cbba10b94fe864d611b3572f93c8f9d267b91230a330a3a714e4b29a3"
+    },
+    {
+      "packet_id": "task3_42259652__available__end_to_end",
+      "raw_sha256": "e214ee1d8d8485659ce938a06930dcc620f436296be608862703a6aa9ab4c246",
+      "final_sha256": "0ff577861cb19e26f6ff89d794e82aa318d8548f9f3b068c78cfc79c2e320258"
+    },
+    {
+      "packet_id": "task3_42259652__available__oracle_task",
+      "raw_sha256": "e214ee1d8d8485659ce938a06930dcc620f436296be608862703a6aa9ab4c246",
+      "final_sha256": "0ff577861cb19e26f6ff89d794e82aa318d8548f9f3b068c78cfc79c2e320258"
+    },
+    {
+      "packet_id": "task3_42259652__available__oracle_shared",
+      "raw_sha256": "b8dada146a61ed7a80e9327e8c7b37d3b21553c27b178225dcbdc9b42b5dc70b",
+      "final_sha256": "3cc11b7e53be673c29fd214968efd08127b177313cae2e04091b33ce48787123"
+    },
+    {
+      "packet_id": "task3_42259652__available__oracle_no_adapter",
+      "raw_sha256": "0997263f83f7a3139c63c9bd4e71beca896e090750ea9fceb8534ef60da18995",
+      "final_sha256": "0ff577861cb19e26f6ff89d794e82aa318d8548f9f3b068c78cfc79c2e320258"
+    },
+    {
+      "packet_id": "task3_41736062__available__end_to_end",
+      "raw_sha256": "84b0f98340ad52467dd31924257587d349336646771137c96678522da95635c9",
+      "final_sha256": "7f3978f1f72d1919da3da77736b92e65626572066961f619ccb0719eb9496e64"
+    },
+    {
+      "packet_id": "task3_41736062__available__oracle_task",
+      "raw_sha256": "830677caa774a4bbd27b0b9818535fd021b06c57b27b5e07acdb51e0ebd61b58",
+      "final_sha256": "4b04046b3b6166a6cfb49ba9a4557778e8df20a7b5a9f644c485227c3b158a80"
+    },
+    {
+      "packet_id": "task3_41736062__available__oracle_shared",
+      "raw_sha256": "71ce9b6b41470d73f6837a5a5fd2ba1e2cdaebdc1fad2fbfa72fd745a35b6f49",
+      "final_sha256": "1028201581ba885c0f5a8edf4b1eb87453f05cefa9a1f18b9237c429b36e1a0e"
+    },
+    {
+      "packet_id": "task3_41736062__available__oracle_no_adapter",
+      "raw_sha256": "3017694d71753011c5693d388ae8065e36d6eb8f18c999153d8ce72ea687025b",
+      "final_sha256": "4b04046b3b6166a6cfb49ba9a4557778e8df20a7b5a9f644c485227c3b158a80"
+    },
+    {
+      "packet_id": "task3_41975932__available__end_to_end",
+      "raw_sha256": "40f935f88bd80a7917574f18e99ced25b8bd6789e00d8dd89ab21f524ac9357d",
+      "final_sha256": "a3d8dadd5d24b30e08bbe1f5d9d5bcdfb88a17379c561ea088effd781ebb8a19"
+    },
+    {
+      "packet_id": "task3_41975932__available__oracle_task",
+      "raw_sha256": "40f935f88bd80a7917574f18e99ced25b8bd6789e00d8dd89ab21f524ac9357d",
+      "final_sha256": "a3d8dadd5d24b30e08bbe1f5d9d5bcdfb88a17379c561ea088effd781ebb8a19"
+    },
+    {
+      "packet_id": "task3_41975932__available__oracle_shared",
+      "raw_sha256": "a954db430d2df9d7f63ad8264d0fd914058c1840811a8b6cf5c5b973df2cdb95",
+      "final_sha256": "610c303ddb47dc44e94cf844b3fd0f14792b7a5286a789e18e7aa90aefa6d89d"
+    },
+    {
+      "packet_id": "task3_41975932__available__oracle_no_adapter",
+      "raw_sha256": "c8257ba8ee28ba12ad7c66160a60c1e9f8ddac15b4331f1c1345f75406a7e082",
+      "final_sha256": "a3d8dadd5d24b30e08bbe1f5d9d5bcdfb88a17379c561ea088effd781ebb8a19"
+    },
+    {
+      "packet_id": "task3_41975932__withheld__end_to_end",
+      "raw_sha256": "546155f63d58c3a251d664bf214a3b1fee762b078d546135b55281af1ef98f24",
+      "final_sha256": "ac3314863471d0f2e927cb31a8aad4aa76e442934cbd77632d0feeabbf6d5cf5"
+    },
+    {
+      "packet_id": "task3_41975932__withheld__oracle_task",
+      "raw_sha256": "546155f63d58c3a251d664bf214a3b1fee762b078d546135b55281af1ef98f24",
+      "final_sha256": "ac3314863471d0f2e927cb31a8aad4aa76e442934cbd77632d0feeabbf6d5cf5"
+    },
+    {
+      "packet_id": "task3_42234299__available__end_to_end",
+      "raw_sha256": "d6a24ffe9ca0da14fdb03fc82208b633872fdd143485f0e14ff863b28adccfd5",
+      "final_sha256": "41e8f9bd8facbd74db258e01cb46446512fcedab86a5d379f9af249abc7a91d9"
+    },
+    {
+      "packet_id": "task3_42234299__available__oracle_task",
+      "raw_sha256": "f343d3affee94fcf6942c6c1eb26dea080e3aa00a05c61b79c4aebacf086b11e",
+      "final_sha256": "897436ae03b0d595359318384867b754bc97614c792f7d66ef7695ca05f643a1"
+    },
+    {
+      "packet_id": "task3_42234299__available__oracle_shared",
+      "raw_sha256": "2a777ac013c1b3621fdaae26b5347b13244b15e158c87d370818992f9aa65191",
+      "final_sha256": "b60a5c4eb44961b968cb5fc50fe6bf656e6003ad73ef009dafde44a78b151e2d"
+    },
+    {
+      "packet_id": "task3_42234299__available__oracle_no_adapter",
+      "raw_sha256": "e08a36217de9d4630572dfd295e9f0785e84836ce856980f8e478e995befc915",
+      "final_sha256": "897436ae03b0d595359318384867b754bc97614c792f7d66ef7695ca05f643a1"
+    },
+    {
+      "packet_id": "task3_42732694__available__end_to_end",
+      "raw_sha256": "359f2b3bfcd7ed5e8f9222ba794f7e8abb7c79051cb2effba813a196de947266",
+      "final_sha256": "1ba11ff74833cd733949e07c1a4120c6004700150725734d09b1f82d83124e8e"
+    },
+    {
+      "packet_id": "task3_42732694__available__oracle_task",
+      "raw_sha256": "37e5dce69e20694ecc02a775f851cdaa913e8616a4b3144fd163aaa23e8213e1",
+      "final_sha256": "8cdf74eb8cc5a3f9e1466bd5413c2466c77577a65a2e5bd1295af4a25c7b2acb"
+    },
+    {
+      "packet_id": "task3_42732694__available__oracle_shared",
+      "raw_sha256": "56e6a2bb0a8a4a94717ae178a52dc21755947db174832923b527c3cf40e90a49",
+      "final_sha256": "32e0b81471ac3c46e585ce010b2e788217a80e7ee2d7c2af6ae7f1e49c030b8c"
+    },
+    {
+      "packet_id": "task3_42732694__available__oracle_no_adapter",
+      "raw_sha256": "334b6548875f6c9e46c5d03ee486d801ea811475e9b2cd5deea71ede8996d4c4",
+      "final_sha256": "8cdf74eb8cc5a3f9e1466bd5413c2466c77577a65a2e5bd1295af4a25c7b2acb"
+    },
+    {
+      "packet_id": "task3_42476717__available__end_to_end",
+      "raw_sha256": "a39afae45576bc426927c64f5fdb8a5c55614de4edf0ee2e6864dbe2fe6330a9",
+      "final_sha256": "1bd3cc61f8b2a2b6ba05ff54e2e185d1a8798c4a55fdb0b1a958c76f72e9f0e7"
+    },
+    {
+      "packet_id": "task3_42476717__available__oracle_task",
+      "raw_sha256": "a39afae45576bc426927c64f5fdb8a5c55614de4edf0ee2e6864dbe2fe6330a9",
+      "final_sha256": "1bd3cc61f8b2a2b6ba05ff54e2e185d1a8798c4a55fdb0b1a958c76f72e9f0e7"
+    },
+    {
+      "packet_id": "task3_42476717__available__oracle_shared",
+      "raw_sha256": "e1d092956ee9788941a9a9796213c3185eabc864826ea096a64aa21c95218d9f",
+      "final_sha256": "8281a5a750ab6c235454ca3b2cabc34c842810035cd49f8e16dc3838a10c9538"
+    },
+    {
+      "packet_id": "task3_42476717__available__oracle_no_adapter",
+      "raw_sha256": "2cba7f19bff869eafe25a7b98e2e53d915b9d61951988d3c303abe3eb6547954",
+      "final_sha256": "1bd3cc61f8b2a2b6ba05ff54e2e185d1a8798c4a55fdb0b1a958c76f72e9f0e7"
+    },
+    {
+      "packet_id": "task3_40536996__available__end_to_end",
+      "raw_sha256": "e9ef25c6b05c426dd084625b2fe5f12a900deafba0c2ef862d4db1f6d1fa9adb",
+      "final_sha256": "bc79d83e3e59f1ee447f15c00c436eff13d45bd539e9855e3f7ddb2cb134aead"
+    },
+    {
+      "packet_id": "task3_40536996__available__oracle_task",
+      "raw_sha256": "e9ef25c6b05c426dd084625b2fe5f12a900deafba0c2ef862d4db1f6d1fa9adb",
+      "final_sha256": "bc79d83e3e59f1ee447f15c00c436eff13d45bd539e9855e3f7ddb2cb134aead"
+    },
+    {
+      "packet_id": "task3_40536996__available__oracle_shared",
+      "raw_sha256": "ab3410a81162e08ec452de8d121b5397cfc343a9daa1ff78aefdeaabdf6784b7",
+      "final_sha256": "30f1dea7afa9bc58cd0b09fd654b1833705700c8c7fd95dd40a0dc093251d7a5"
+    },
+    {
+      "packet_id": "task3_40536996__available__oracle_no_adapter",
+      "raw_sha256": "19632f4aaca3de12b2ee46c48515587904e6aca7c6c9ebccefdbd374237aae01",
+      "final_sha256": "5f985c42b9a05e4409fb42ee251a77cff74398edc595511b27a088071d544fad"
+    },
+    {
+      "packet_id": "task3_43073471__available__end_to_end",
+      "raw_sha256": "c94c3e4e1b09e44aee407b35e006ce89ba0aa554d52b3cc230896ef5fd151ef3",
+      "final_sha256": "e72d3d5369303895b8a11d28944716ece4f82e3f79241e9b07b72c01041471ee"
+    },
+    {
+      "packet_id": "task3_43073471__available__oracle_task",
+      "raw_sha256": "c8f7884db877ab414480fed5ca440cc2a46cbfb86d7b811434e582c7bed5fa10",
+      "final_sha256": "66832d9fce2232529c693fa1225b131d1b804173f8fde4cbf3bce58f86caafb6"
+    },
+    {
+      "packet_id": "task3_43073471__available__oracle_shared",
+      "raw_sha256": "ade8ff9447edb4ec5a82d6f9d42c800ff475f86a6fd0db1d0bec9a86b84c0d92",
+      "final_sha256": "0f7f124f2dd01c09d61326f826ffcf4f2d2012151060c0fda7adfddd93a34b26"
+    },
+    {
+      "packet_id": "task3_43073471__available__oracle_no_adapter",
+      "raw_sha256": "5d083bbbef8c661703c1463aba5403e6950d229cf7ac0344e6f8e88648df3fc7",
+      "final_sha256": "44a8702e51168aa63ec7cb276dcdaf6f172d6a588e3af73746034ef334b1e808"
+    },
+    {
+      "packet_id": "task3_43073471__withheld__end_to_end",
+      "raw_sha256": "c94c3e4e1b09e44aee407b35e006ce89ba0aa554d52b3cc230896ef5fd151ef3",
+      "final_sha256": "e72d3d5369303895b8a11d28944716ece4f82e3f79241e9b07b72c01041471ee"
+    },
+    {
+      "packet_id": "task3_43073471__withheld__oracle_task",
+      "raw_sha256": "c8f7884db877ab414480fed5ca440cc2a46cbfb86d7b811434e582c7bed5fa10",
+      "final_sha256": "66832d9fce2232529c693fa1225b131d1b804173f8fde4cbf3bce58f86caafb6"
+    },
+    {
+      "packet_id": "task3_42639911__available__end_to_end",
+      "raw_sha256": "06b28e78e91a56bcd229320ec1c392686ee384dea6d8b3fff8d959f2d7eab6d3",
+      "final_sha256": "d87c0671e024d1f8c7a7e26408976842eb2401967ea1b9a0ab52b09571abf2ce"
+    },
+    {
+      "packet_id": "task3_42639911__available__oracle_task",
+      "raw_sha256": "06b28e78e91a56bcd229320ec1c392686ee384dea6d8b3fff8d959f2d7eab6d3",
+      "final_sha256": "d87c0671e024d1f8c7a7e26408976842eb2401967ea1b9a0ab52b09571abf2ce"
+    },
+    {
+      "packet_id": "task3_42639911__available__oracle_shared",
+      "raw_sha256": "6d48a2ee489a0958879e2f48a4bfa84e7d169b167eaef0a1ee9f12bd9e1e50e3",
+      "final_sha256": "734d0bc130eec41618ccf7b2228a03e5972430a295acba8dc960cefe7ff61d77"
+    },
+    {
+      "packet_id": "task3_42639911__available__oracle_no_adapter",
+      "raw_sha256": "182af4aea51ff00d898fb19ae17a6bbfdd6269a6f97e09735a8ab2117fb2ce60",
+      "final_sha256": "d87c0671e024d1f8c7a7e26408976842eb2401967ea1b9a0ab52b09571abf2ce"
+    },
+    {
+      "packet_id": "task3_42516762__available__end_to_end",
+      "raw_sha256": "c0662d0b516723e2b578b62527f3a5d07cb53f9a34b8c8c9952fc0f2715f71d7",
+      "final_sha256": "ae047269ca49c84a9d299a45d47f77f2cb277f137d3bdc42d459dd7ae41e097c"
+    },
+    {
+      "packet_id": "task3_42516762__available__oracle_task",
+      "raw_sha256": "a9ea31fec31c1deec1313c73a19cadba62ca49b08e348c74112604aa738e0c4e",
+      "final_sha256": "57ed4c4162812cdcfbc443b4681d80a8f9d44f3e1e2c5c8abb5de959e03c6cc0"
+    },
+    {
+      "packet_id": "task3_42516762__available__oracle_shared",
+      "raw_sha256": "1f29e5265cb7add0c57c823d1d80bbb55075e053d58158c8255d18cff72b07d5",
+      "final_sha256": "28ff22afddd1902a15f6ba1753b3975b94324e1639906ebfcdb9f21c7915d201"
+    },
+    {
+      "packet_id": "task3_42516762__available__oracle_no_adapter",
+      "raw_sha256": "70718a99d35b902e0471d4b5ea09e8f106d76a6d81eaaec22e7ccd41d19b1760",
+      "final_sha256": "57ed4c4162812cdcfbc443b4681d80a8f9d44f3e1e2c5c8abb5de959e03c6cc0"
+    },
+    {
+      "packet_id": "task3_41761636__available__end_to_end",
+      "raw_sha256": "d74095a15c65a7da010832b3fe0d8159d9bec72dacc9bce790d4dc3cd9b57cfb",
+      "final_sha256": "8d3bec02241aa643847965b6593ea2e246e4993c7ef41da791960acceeb909d0"
+    },
+    {
+      "packet_id": "task3_41761636__available__oracle_task",
+      "raw_sha256": "d74095a15c65a7da010832b3fe0d8159d9bec72dacc9bce790d4dc3cd9b57cfb",
+      "final_sha256": "8d3bec02241aa643847965b6593ea2e246e4993c7ef41da791960acceeb909d0"
+    },
+    {
+      "packet_id": "task3_41761636__available__oracle_shared",
+      "raw_sha256": "d74095a15c65a7da010832b3fe0d8159d9bec72dacc9bce790d4dc3cd9b57cfb",
+      "final_sha256": "8d3bec02241aa643847965b6593ea2e246e4993c7ef41da791960acceeb909d0"
+    },
+    {
+      "packet_id": "task3_41761636__available__oracle_no_adapter",
+      "raw_sha256": "6d0dbe2b30d99436fe76d6258c4cc066106109c4736f97d83a24ccd44ad23fec",
+      "final_sha256": "6fa8f44976f45fdb53142988055147567e59fcca806b0c0de2801ca3fe2e47fc"
+    },
+    {
+      "packet_id": "task3_42424309__available__end_to_end",
+      "raw_sha256": "c6ee9688feb61b6415c660ad5d77da7f4990a3177ab414ff65712b9be2a77f66",
+      "final_sha256": "6a82430c8c73d584dca65f6b530092a107317f5ab04087b8a99ba430137345d1"
+    },
+    {
+      "packet_id": "task3_42424309__available__oracle_task",
+      "raw_sha256": "c6ee9688feb61b6415c660ad5d77da7f4990a3177ab414ff65712b9be2a77f66",
+      "final_sha256": "6a82430c8c73d584dca65f6b530092a107317f5ab04087b8a99ba430137345d1"
+    },
+    {
+      "packet_id": "task3_42424309__available__oracle_shared",
+      "raw_sha256": "c6ee9688feb61b6415c660ad5d77da7f4990a3177ab414ff65712b9be2a77f66",
+      "final_sha256": "6a82430c8c73d584dca65f6b530092a107317f5ab04087b8a99ba430137345d1"
+    },
+    {
+      "packet_id": "task3_42424309__available__oracle_no_adapter",
+      "raw_sha256": "ab473985a21092027071a6f26d8e2daf80c357fe87817c8ee54fc1d014fbc364",
+      "final_sha256": "6a82430c8c73d584dca65f6b530092a107317f5ab04087b8a99ba430137345d1"
+    },
+    {
+      "packet_id": "task3_42424309__withheld__end_to_end",
+      "raw_sha256": "22901ba2e8f4113ad951ff2fc8ca975660d02297410d6d9a392fb0bf311e988e",
+      "final_sha256": "40f5f8a981f3a7fa6cedbf8bbac2f2c0ebd6764551a198c7d5def6272889a772"
+    },
+    {
+      "packet_id": "task3_42424309__withheld__oracle_task",
+      "raw_sha256": "22901ba2e8f4113ad951ff2fc8ca975660d02297410d6d9a392fb0bf311e988e",
+      "final_sha256": "40f5f8a981f3a7fa6cedbf8bbac2f2c0ebd6764551a198c7d5def6272889a772"
+    },
+    {
+      "packet_id": "task3_42145590__available__end_to_end",
+      "raw_sha256": "c5545f267646dc42ceedb6c9b80522e88cfe328a8ce64309d05f151863ac1734",
+      "final_sha256": "cbb6874d9e27309cd4907c949884fb547811f7c4939eb479bdfb81d2aea63eba"
+    },
+    {
+      "packet_id": "task3_42145590__available__oracle_task",
+      "raw_sha256": "c5545f267646dc42ceedb6c9b80522e88cfe328a8ce64309d05f151863ac1734",
+      "final_sha256": "cbb6874d9e27309cd4907c949884fb547811f7c4939eb479bdfb81d2aea63eba"
+    },
+    {
+      "packet_id": "task3_42145590__available__oracle_shared",
+      "raw_sha256": "dcb0d9c2ec260ca9caa9196c6fb0587475a835660ce272d7e0f470fbbbe78c62",
+      "final_sha256": "e96e187e1005d831d88bd227d9d217c50deb38e1cfd15f5912a4163b1b774d22"
+    },
+    {
+      "packet_id": "task3_42145590__available__oracle_no_adapter",
+      "raw_sha256": "0efbe5a2b1718f75e8ab1919ce5e3eb41cf9573a3cf235003d994aa44e41993d",
+      "final_sha256": "cbb6874d9e27309cd4907c949884fb547811f7c4939eb479bdfb81d2aea63eba"
+    },
+    {
+      "packet_id": "task3_42663559__available__end_to_end",
+      "raw_sha256": "5286e63e071574d7b251241fc603f8043c3b2684dcccc92dc942eaf6412c36d6",
+      "final_sha256": "9009d59475c749ea2f849afff30b0529e4413ce053bd4b224a4174d862d8ee6a"
+    },
+    {
+      "packet_id": "task3_42663559__available__oracle_task",
+      "raw_sha256": "5286e63e071574d7b251241fc603f8043c3b2684dcccc92dc942eaf6412c36d6",
+      "final_sha256": "9009d59475c749ea2f849afff30b0529e4413ce053bd4b224a4174d862d8ee6a"
+    },
+    {
+      "packet_id": "task3_42663559__available__oracle_shared",
+      "raw_sha256": "c3815f64e5a70f28f6717228b279ed81acc66b5db12aa1f5d8c8c26603103c08",
+      "final_sha256": "54686d75109f211dc4390a40ffd3fb81710c5e0fa227d1990ba445bfd8db2b7c"
+    },
+    {
+      "packet_id": "task3_42663559__available__oracle_no_adapter",
+      "raw_sha256": "6b3b20ea1bb8d238bcf4f37664b4ae52e34ca5735bef865ea16664b22a60f05b",
+      "final_sha256": "9009d59475c749ea2f849afff30b0529e4413ce053bd4b224a4174d862d8ee6a"
+    },
+    {
+      "packet_id": "task3_42644032__available__end_to_end",
+      "raw_sha256": "2e50e76d1dda106bc0ead253dd24173c5b6d4647e86f768b333a3a3cbf109946",
+      "final_sha256": "a445f7e2abbbdabbabd71ecd7e14f1894746985468261b6a45833127ea0f9561"
+    },
+    {
+      "packet_id": "task3_42644032__available__oracle_task",
+      "raw_sha256": "8609f27aff2f49b5fba80a4bc0dbed816b4ffd83c3a62e2ec8b293a97262f854",
+      "final_sha256": "56eb174b6ca5cd74adc5c9303a226861e17f291987b1ce19b59805fc8264280e"
+    },
+    {
+      "packet_id": "task3_42644032__available__oracle_shared",
+      "raw_sha256": "3982bdcf11afed56cffb06ee5587d76b4b444298d0246433a049feaf03e041b3",
+      "final_sha256": "ee9218ec53eb94d8dbceb08d5efb5296b7e46ac8efa7887978ed3fcdd81cf2f8"
+    },
+    {
+      "packet_id": "task3_42644032__available__oracle_no_adapter",
+      "raw_sha256": "56d74610fcc187d7b842fdcef6420ce901fc8ede2e8f01fb3464548fd8935215",
+      "final_sha256": "56eb174b6ca5cd74adc5c9303a226861e17f291987b1ce19b59805fc8264280e"
+    },
+    {
+      "packet_id": "task3_42501491__available__end_to_end",
+      "raw_sha256": "4c334dabf9f8394aa412296c9a9f6d94bc255a8cbd6981514b776f9420f4cda0",
+      "final_sha256": "a7a5e00ac3036fb0b05a57d44f88955403859a7070b7ae6cfee85225b219608f"
+    },
+    {
+      "packet_id": "task3_42501491__available__oracle_task",
+      "raw_sha256": "4c334dabf9f8394aa412296c9a9f6d94bc255a8cbd6981514b776f9420f4cda0",
+      "final_sha256": "a7a5e00ac3036fb0b05a57d44f88955403859a7070b7ae6cfee85225b219608f"
+    },
+    {
+      "packet_id": "task3_42501491__available__oracle_shared",
+      "raw_sha256": "9984c65f4407bb2ad3779c5fe2d39af2949a70d1afbacdcbfdaef20016a061c7",
+      "final_sha256": "2fb53b67c3a17aba09b2fffd2ac74b62622dc404dd21eb3e7a1b8da3409c4ec0"
+    },
+    {
+      "packet_id": "task3_42501491__available__oracle_no_adapter",
+      "raw_sha256": "437159d3d51f36646329ab7c2b05d9c3909095ba431f2594f27c2fe8e41cd3c4",
+      "final_sha256": "a7a5e00ac3036fb0b05a57d44f88955403859a7070b7ae6cfee85225b219608f"
+    },
+    {
+      "packet_id": "task3_41714775__available__end_to_end",
+      "raw_sha256": "9130bcd7f1b1dca1883e016c346407dd9db62de86bc6aafcc1f9d864ef5dcd72",
+      "final_sha256": "9b09a5558f7cc58e0f7daf0855bc069b1336e4844b9186b6cf13b9d6c491c49d"
+    },
+    {
+      "packet_id": "task3_41714775__available__oracle_task",
+      "raw_sha256": "9130bcd7f1b1dca1883e016c346407dd9db62de86bc6aafcc1f9d864ef5dcd72",
+      "final_sha256": "9b09a5558f7cc58e0f7daf0855bc069b1336e4844b9186b6cf13b9d6c491c49d"
+    },
+    {
+      "packet_id": "task3_41714775__available__oracle_shared",
+      "raw_sha256": "c30323ee2d3eac1b27b9f0cc23de666703d1d9a58af2417be9d32fcf4296773b",
+      "final_sha256": "bf352f3cb8a7ba255fb59ac3bf6e3c53082547a7cd1db509d5e508116d37a172"
+    },
+    {
+      "packet_id": "task3_41714775__available__oracle_no_adapter",
+      "raw_sha256": "34a6ef3874f71aac45e1bac4a70fcfee4c92466d5ea45d516a6adc329869114b",
+      "final_sha256": "9b09a5558f7cc58e0f7daf0855bc069b1336e4844b9186b6cf13b9d6c491c49d"
+    },
+    {
+      "packet_id": "task3_42638908__available__end_to_end",
+      "raw_sha256": "41b20e6f3d47ab8725f2e9867c8d520700fa184d3376ca39eeea05e0b8f660be",
+      "final_sha256": "3fff9f609f9959b89635473dcb2bfe0c3a93bf78193883cf3b6f0e104e8695ce"
+    },
+    {
+      "packet_id": "task3_42638908__available__oracle_task",
+      "raw_sha256": "41b20e6f3d47ab8725f2e9867c8d520700fa184d3376ca39eeea05e0b8f660be",
+      "final_sha256": "3fff9f609f9959b89635473dcb2bfe0c3a93bf78193883cf3b6f0e104e8695ce"
+    },
+    {
+      "packet_id": "task3_42638908__available__oracle_shared",
+      "raw_sha256": "193225df1ed5d41e33b392fb0b81a12df919e36f090640c03cd041aab4d8bc9f",
+      "final_sha256": "b2f521177f3c76787013d0e5c42ee1b675d95a1b8b670dcdfd3a139689f1f637"
+    },
+    {
+      "packet_id": "task3_42638908__available__oracle_no_adapter",
+      "raw_sha256": "a4dcea323763409366007e0573d569677c41b899beea32cb71d9f48245c33e64",
+      "final_sha256": "3fff9f609f9959b89635473dcb2bfe0c3a93bf78193883cf3b6f0e104e8695ce"
+    },
+    {
+      "packet_id": "task3_43044686__available__end_to_end",
+      "raw_sha256": "c58d05fcf80cb9a2d8710168ecf090c933112e5ea090842f5a516cc5fc976726",
+      "final_sha256": "86b4189502af88a552e4cd4d65bce4b37c601da22ab941539259d0633176f568"
+    },
+    {
+      "packet_id": "task3_43044686__available__oracle_task",
+      "raw_sha256": "c58d05fcf80cb9a2d8710168ecf090c933112e5ea090842f5a516cc5fc976726",
+      "final_sha256": "86b4189502af88a552e4cd4d65bce4b37c601da22ab941539259d0633176f568"
+    },
+    {
+      "packet_id": "task3_43044686__available__oracle_shared",
+      "raw_sha256": "b47f687cb360da0f70fd25e6dfc8064d337e346b88aee0942662853c417659ba",
+      "final_sha256": "6c1856fb837c34da09fbdd44bc22b543e2a354a862b538882ee48c242915d20d"
+    },
+    {
+      "packet_id": "task3_43044686__available__oracle_no_adapter",
+      "raw_sha256": "82d524f6a2edc88b9333e7b43952e66b0e5d049b89f7b27c16ce265bcffa518c",
+      "final_sha256": "86b4189502af88a552e4cd4d65bce4b37c601da22ab941539259d0633176f568"
+    },
+    {
+      "packet_id": "task3_41748807__available__end_to_end",
+      "raw_sha256": "19474808f0b8754d036189cb58c06228b137822c7ec2169902edc3f9289c8ac8",
+      "final_sha256": "66bfe5f63e52d9dcc8f9141c8061167efec8e985c4339ceb4e7f3cc2e5204b67"
+    },
+    {
+      "packet_id": "task3_41748807__available__oracle_task",
+      "raw_sha256": "19474808f0b8754d036189cb58c06228b137822c7ec2169902edc3f9289c8ac8",
+      "final_sha256": "66bfe5f63e52d9dcc8f9141c8061167efec8e985c4339ceb4e7f3cc2e5204b67"
+    },
+    {
+      "packet_id": "task3_41748807__available__oracle_shared",
+      "raw_sha256": "739f3d6d97e4f44fe59666ed0621644a694aa0638280a6e34ba60c5aacec9025",
+      "final_sha256": "b9507014829549ef89395635427d0935e4e924128987eb840dd79420f478d453"
+    },
+    {
+      "packet_id": "task3_41748807__available__oracle_no_adapter",
+      "raw_sha256": "62ed93612107427d03039912f33d3522fcbb932555f33f3cd8f26cccb62f460b",
+      "final_sha256": "66bfe5f63e52d9dcc8f9141c8061167efec8e985c4339ceb4e7f3cc2e5204b67"
+    },
+    {
+      "packet_id": "task3_43034050__available__end_to_end",
+      "raw_sha256": "be8b9421cd1edb5358527b7fb7ba930bf909b7164e1996227f7e90e83e665556",
+      "final_sha256": "e3047b9cb65c65844e280ebf15173f5e22b157e3905387574422c1e931e23e5c"
+    },
+    {
+      "packet_id": "task3_43034050__available__oracle_task",
+      "raw_sha256": "be8b9421cd1edb5358527b7fb7ba930bf909b7164e1996227f7e90e83e665556",
+      "final_sha256": "e3047b9cb65c65844e280ebf15173f5e22b157e3905387574422c1e931e23e5c"
+    },
+    {
+      "packet_id": "task3_43034050__available__oracle_shared",
+      "raw_sha256": "b1a1306bdf315560f0527a2f25344c1e86cc8f0f66bf5b4d8179cff10d705cff",
+      "final_sha256": "2523fb286848616977e4061c63f5a9c6ecf15807959efbba0c3dfd2b4ae38a36"
+    },
+    {
+      "packet_id": "task3_43034050__available__oracle_no_adapter",
+      "raw_sha256": "c641b3c126ad8ffee7362a3e8124438b73eeabfc05422d143017a04530e167a2",
+      "final_sha256": "e3047b9cb65c65844e280ebf15173f5e22b157e3905387574422c1e931e23e5c"
+    },
+    {
+      "packet_id": "task3_43034050__withheld__end_to_end",
+      "raw_sha256": "eb5c6fcc923513b6d39bff7b8900e47ff60a9b48cfba635fd4c21c615f3b8983",
+      "final_sha256": "a39fa7068889ca248d8ca43a535a960b68243ce99a938fb20d821535f9a45793"
+    },
+    {
+      "packet_id": "task3_43034050__withheld__oracle_task",
+      "raw_sha256": "eb5c6fcc923513b6d39bff7b8900e47ff60a9b48cfba635fd4c21c615f3b8983",
+      "final_sha256": "a39fa7068889ca248d8ca43a535a960b68243ce99a938fb20d821535f9a45793"
+    }
+  ]
+}

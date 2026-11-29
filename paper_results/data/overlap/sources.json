@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "task1_main",
+      "role": "evaluation",
+      "available": true,
+      "n": 1200,
+      "source_file_sha256": "4f11ef9d3721c1f53b4b774024f202c73198f261e13de7aca57ff16080fafd13"
+    },
+    {
+      "source_id": "task2_curated",
+      "role": "evaluation",
+      "available": true,
+      "n": 20,
+      "source_file_sha256": "a308e1e9ca8ba1672221a25a3a46d3faed9db4cd06e9d81bc7bf7c9d6af2c548"
+    },
+    {
+      "source_id": "task3_curated",
+      "role": "evaluation",
+      "available": true,
+      "n": 28,
+      "source_file_sha256": "d274a2f95ce35c3b61329543600cb5cb474ea633bb503a8acbb3d37b389fd38c"
+    },
+    {
+      "source_id": "task2_large",
+      "role": "evaluation",
+      "available": true,
+      "n": 100,
+      "source_file_sha256": "9f577813a7db381d5093a4492637a19bf55ce980e4f5c7e91ee8ce2c19b76990"
+    },
+    {
+      "source_id": "task3_large",
+      "role": "evaluation",
+      "available": true,
+      "n": 98,
+      "source_file_sha256": "a7db6748b2636758d91e8936f6ed2bde3a76c1eee320ab550075d7dba79a01d7"
+    },
+    {
+      "source_id": "sft_supported_v1_task1",
+      "role": "declared_training",
+      "available": true,
+      "n": 600,
+      "source_file_sha256": "d951a93be10715b6584298a5a4f01a629cbe119f1da0fc95cdc7ba79adcfa3f2"
+    },
+    {
+      "source_id": "sft_supported_v1_task2",
+      "role": "declared_training",
+      "available": true,
+      "n": 400,
+      "source_file_sha256": "d3cdb046752234a2464e630f0427674e2a5d9f72bf6705e2e155def27643213d"
+    },
+    {
+      "source_id": "sft_supported_v1_task3",
+      "role": "declared_training",
+      "available": true,
+      "n": 284,
+      "source_file_sha256": "d18ff2bea2b334748a6cf109ce81217cca8de3659867324fafec3c12f5a4c866"
+    },
+    {
+      "source_id": "sft_task2_pubtator_v1_task1",
+      "role": "declared_training",
+      "available": true,
+      "n": 537,
+      "source_file_sha256": "592cbe2cdfc3a02f88ee02b6115fac0235b4bb7f586378b637453abbad37d91b"
+    },
+    {
+      "source_id": "sft_task2_pubtator_v1_task2",
+      "role": "declared_training",
+      "available": true,
+      "n": 537,
+      "source_file_sha256": "07e86ead2a347f983bb92f8f893cfc00f35996a0f2d0c777e7ee9f2d790f1429"
+    },
+    {
+      "source_id": "sft_task2_pubtator_v1_task3",
+      "role": "declared_training",
+      "available": true,
+      "n": 750,
+      "source_file_sha256": "37893d81046e71b9617fd9c67c2ca46a366ce10e533d0f1e98c22b9c5432bda5"
+    },
+    {
+      "source_id": "sft_bigpubmed_task2lit_v2_task1",
+      "role": "declared_training",
+      "available": true,
+      "n": 600,
+      "source_file_sha256": "d951a93be10715b6584298a5a4f01a629cbe119f1da0fc95cdc7ba79adcfa3f2"
+    },
+    {
+      "source_id": "sft_bigpubmed_task2lit_v2_task2",
+      "role": "declared_training",
+      "available": true,
+      "n": 600,
+      "source_file_sha256": "ff0aae207e5c4d7527158fb246095515cbb09d72ad3aee1a38298697f27efe5d"
+    },
+    {
+      "source_id": "sft_bigpubmed_task2lit_v2_task3",
+      "role": "declared_training",
+      "available": true,
+      "n": 40601,
+      "source_file_sha256": "70c5bea5bc64d2d26cf5876c5be5ac27376a8ab43dbd4a86dfb1dfb71896114e"
+    },
+    {
+      "source_id": "router_supported_v1_train",
+      "role": "declared_training",
+      "available": true,
+      "n": 2750,
+      "source_file_sha256": "577a827c215482b79c7bcd8492a6881a9a622d119f01d908d6803c960e592adc"
+    },
+    {
+      "source_id": "router_task2_pubtator_v1_train",
+      "role": "declared_training",
+      "available": false,
+      "n": 0
+    },
+    {
+      "source_id": "router_bigpubmed_task2lit_v2_train",
+      "role": "declared_training",
+      "available": true,
+      "n": 2750,
+      "source_file_sha256": "577a827c215482b79c7bcd8492a6881a9a622d119f01d908d6803c960e592adc"
+    }
+  ],
+  "records": 51855,
+  "source_audit_sha256": "523685b6c417608012f4233e8610b8c9b2dd29a2e193c2c083954974551d0318",
+  "question_identity": "SHA-256 of UTF-8 question with outer whitespace stripped; no paraphrase matching.",
+  "normalized_identity": "SHA-256 after lowercase, non-ASCII-alphanumeric replacement by spaces, whitespace collapse.",
+  "id_identity": "SHA-256 of recorded example_id (or id); absent identifiers stay null.",
+  "comparison_scope": "Union of available declared SFT and router files in the source audit, not verified optimizer membership.",
+  "publication_scope": "Identities and row ordinals only; no raw questions, answers, or source excerpts."
+}

@@ -1,0 +1,105 @@
+{
+  "training": [
+    {
+      "task": "task2",
+      "source_sha256": "4e0c7946ae89e6c511e0a751cb7ad2b90489083f304fc0397d75412c3fb1ec47",
+      "train_rows": 483,
+      "eval_rows": 54,
+      "train_examples_retained": 464,
+      "eval_examples_retained": 52,
+      "epochs": 1.0,
+      "input_limit": 2048,
+      "input_limit_source": "documentation/training_and_generation.csv",
+      "count_scope": "Saved trainer summary; tokens_retained fields count examples, not tokens."
+    },
+    {
+      "task": "task3",
+      "source_sha256": "601be083cdbe5fe8a033b02f6a0c8d133b0d7f5f800295ef5bb0712d7900e747",
+      "train_rows": 30000,
+      "eval_rows": 4060,
+      "train_examples_retained": 27160,
+      "eval_examples_retained": 3707,
+      "epochs": 1.0,
+      "input_limit": 1536,
+      "input_limit_source": "documentation/training_and_generation.csv",
+      "count_scope": "Saved trainer summary; tokens_retained fields count examples, not tokens."
+    }
+  ],
+  "index_sources": [
+    {
+      "evaluation_task": "task2",
+      "corpus": "task1",
+      "metadata_rows": "179",
+      "faiss_vectors": "179",
+      "embedding_dimension": "768",
+      "embedding_model": "BAAI/bge-base-en-v1.5",
+      "metadata_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66",
+      "index_directory": "retained_index_snapshot_task2",
+      "file_mtime_utc_NOT_acquisition_date": "2026-04-05T22:00:29.813060+00:00",
+      "original_acquisition_date_verified": "False"
+    },
+    {
+      "evaluation_task": "task2",
+      "corpus": "task2",
+      "metadata_rows": "1108",
+      "faiss_vectors": "1108",
+      "embedding_dimension": "768",
+      "embedding_model": "BAAI/bge-base-en-v1.5",
+      "metadata_sha256": "b852ad7cf60cab3a4ecf7d0e90d56f2e82e3816d89933a061530cc2cff2a86d1",
+      "index_directory": "retained_index_snapshot_task2",
+      "file_mtime_utc_NOT_acquisition_date": "2026-04-06T05:14:03.845925+00:00",
+      "original_acquisition_date_verified": "False"
+    },
+    {
+      "evaluation_task": "task2",
+      "corpus": "task3",
+      "metadata_rows": "59463",
+      "faiss_vectors": "59463",
+      "embedding_dimension": "768",
+      "embedding_model": "BAAI/bge-base-en-v1.5",
+      "metadata_sha256": "f5ccb3e4c947bd2e01a20be7e0aa3b6a663cd2670cdd82a64506585e104bb4c8",
+      "index_directory": "retained_index_snapshot_task2",
+      "file_mtime_utc_NOT_acquisition_date": "2026-04-05T22:04:48.646476+00:00",
+      "original_acquisition_date_verified": "False"
+    },
+    {
+      "evaluation_task": "task3",
+      "corpus": "task1",
+      "metadata_rows": "179",
+      "faiss_vectors": "179",
+      "embedding_dimension": "768",
+      "embedding_model": "BAAI/bge-base-en-v1.5",
+      "metadata_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66",
+      "index_directory": "retained_index_snapshot_task3",
+      "file_mtime_utc_NOT_acquisition_date": "2026-04-05T22:00:29.813060+00:00",
+      "original_acquisition_date_verified": "False"
+    },
+    {
+      "evaluation_task": "task3",
+      "corpus": "task2",
+      "metadata_rows": "893",
+      "faiss_vectors": "893",
+      "embedding_dimension": "768",
+      "embedding_model": "BAAI/bge-base-en-v1.5",
+      "metadata_sha256": "d6797d6f4fcf55156d95dca9a018fabcfda80b6210fd86ab93e6cade4af1336e",
+      "index_directory": "retained_index_snapshot_task3",
+      "file_mtime_utc_NOT_acquisition_date": "2026-04-05T22:00:33.624769+00:00",
+      "original_acquisition_date_verified": "False"
+    },
+    {
+      "evaluation_task": "task3",
+      "corpus": "task3",
+      "metadata_rows": "59463",
+      "faiss_vectors": "59463",
+      "embedding_dimension": "768",
+      "embedding_model": "BAAI/bge-base-en-v1.5",
+      "metadata_sha256": "f5ccb3e4c947bd2e01a20be7e0aa3b6a663cd2670cdd82a64506585e104bb4c8",
+      "index_directory": "retained_index_snapshot_task3",
+      "file_mtime_utc_NOT_acquisition_date": "2026-04-05T22:04:48.646476+00:00",
+      "original_acquisition_date_verified": "False"
+    }
+  ],
+  "unique_metadata_assets": 4,
+  "row_digest_rule": "SHA-256 of each nonempty original metadata line excluding line ending; repeated rows are retained.",
+  "scope": "Configuration-record verification and index-row recount, not optimizer replay, embedding regeneration, or index rebuild."
+}

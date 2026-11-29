@@ -1,0 +1,67 @@
+# Paper reproduction coverage
+
+This index follows the current compiled paper, not an earlier table numbering.
+Expected cells are validation targets only. Replay inputs are the recorded
+query-level values/counts; a successful subset is not a full-paper pass.
+
+| Paper item | Computational route | Scope |
+| --- | --- | --- |
+| main figure 1 | development_statistics | reconstructed numeric panels |
+| main table 1 | development_statistics | saved score replay |
+| main table 2 | source_bound_comparison | saved score replay |
+| main table 3 | development_statistics | saved score replay |
+| main figure 2 | development_statistics | rendered |
+| main figure 3 | conceptual_diagram_asset | retained vector asset |
+| supplement table 1 | development_statistics | synthesis count replay task1 summary only |
+| supplement table 2 | overlap_and_configuration | hashed identity intersection |
+| supplement table 3 | query_banks | counts and exclusions |
+| supplement table 4 | overlap_and_configuration | configuration record verification |
+| supplement table 5 | overlap_and_configuration | metadata row recount |
+| supplement table 6 | development_statistics | saved score replay |
+| supplement table 7 | development_statistics | saved score replay |
+| supplement table 8 | development_statistics | saved score replay |
+| supplement table 9 | development_statistics | saved score replay |
+| supplement table 10 | development_statistics | saved score replay |
+| supplement table 11 | development_statistics | saved score replay |
+| supplement table 12 | evidence_settings | per record replay |
+| supplement figure 1 | development_statistics | rendered |
+| supplement table 13 | development_statistics | saved score replay |
+| supplement table 14 | development_statistics | saved score replay |
+| supplement table 15 | development_statistics | saved score replay |
+| supplement figure 2 | development_statistics | rendered |
+| supplement table 16 | development_statistics | saved score replay |
+| supplement table 17 | development_statistics | saved score replay |
+| supplement table 18 | development_statistics | saved score replay |
+| supplement table 19 | development_statistics | saved score replay |
+| supplement table 20 | development_statistics | saved score replay |
+| supplement table 21 | development_statistics | saved score replay |
+| supplement table 22 | development_statistics | saved score replay |
+| supplement table 23 | Unresolved / nonexperimental | qualitative taxonomy |
+| supplement table 24 | development_statistics | saved score replay |
+| supplement table 25 | development_statistics | saved score replay |
+| supplement table 26 | source_bound_comparison | saved score replay |
+| supplement table 27 | source_bound_comparison | saved score replay |
+| supplement table 28 | source_bound_comparison | saved score replay |
+| supplement table 29 | development_statistics | saved score replay |
+
+## Remaining completion gates
+
+- Numerical prose: explicit assertions cover primary source-bound results and key diagnostics, but the complete statement-to-input mapping is unfinished.
+- Text-based metric recomputation and fresh training/inference require additional answer/context, model/index and execution assets.
+
+## Verified record checks
+
+- Supplement Table 2: exact-question and ID overlap is recomputed by hash-set intersection across 51,855 declared-bank records.
+- Supplement Table 4: saved trainer-summary fields and input limits are checked, not a training rerun.
+- Supplement Table 5: six metadata inventories are recounted from line digests; this is not a vector-index rebuild.
+- Main Figure 3: the exact conceptual vector PDF is restored and checksum-verified; it is not a numerical plot.
+
+The 1,200-row structured-lookup trace and eight evidence-setting record sets
+are included under paper_results/data. Query-bank sizes and curated-gene
+exclusion are independently checked. Figure values are derived from the
+numeric artifacts; exact pixel/font identity is not claimed.
+
+Use scripts/reproduce_paper.py as the entry point. It always records the
+remaining gates in REPORT.json and fails by default when any remain.
+The explicit --available-only option is for inspecting the supported subset.
+No missing observation is imputed and no evaluator or paper result is changed.

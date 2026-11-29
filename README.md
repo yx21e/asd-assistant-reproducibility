@@ -1,104 +1,85 @@
-# ASD-Assistant: code and saved-score replay
+# ASD-Assistant: paper reproduction
 
-This repository provides implementation code and statistical replay artifacts
-for ASD-Assistant, a task-structured retrieval framework for autism research.
-It contains every retained row in the included matched-retrieval and new-question
-comparisons. It does not select new results, regenerate answers, or rescore them.
+This repository provides one paper-indexed entry point for the computational
+results of ASD-Assistant. Navigation is organized by experiment purpose:
+structured lookup, retrieval controls, source-bound model comparisons, evidence
+settings, query-bank diagnostics, and figures.
 
-## New prospective-study replay
+## Run the paper check
 
-The companion in prospective_20261126/ covers the 147-question prospective
-study: 1,416 primary outcomes, 80 fixed-cap diagnostic records, and the numerical
-rows of main Table 2 and Supplement Tables 26-28 in the revised manuscript.
-It preserves the single empty response and distinguishes supplied-task from
-end-to-end configurations. It does not replace the historical artifacts below.
+Use Python 3.13 for the tested locked environment.
+All replay runs are offline and need no model API key or GPU.
 
-With Python 3.10+ and NumPy 2.1.3, run from the repository root:
+    python -m pip install -r requirements-paper-lock.txt
+    python -B scripts/reproduce_paper.py --out reproduced --render
 
-    python -B prospective_20261126/scripts/reproduce.py
-    python -B -m unittest discover -s prospective_20261126/tests -v
+Choose a new output directory for every run. The command checks current-paper
+numbering and numerical table parity, runs the component regression tests,
+reaggregates supplied records, renders the four numerical figures, and restores
+the exact vector system diagram. Logs,
+computed tables and REPORT.json are written to the output directory.
 
-This checks all 28 configuration summaries, 26 paired contrasts, source-cluster
-intervals and 46 table rows, plus 14 integrity/contract tests. No GPU, model
-download, API key or network request is needed. These are saved-score checks,
-not fresh answer generation or text-based metric recomputation. See
-documentation/PROSPECTIVE_REPLAY.md for access scope and interpretation.
+**Full-paper coverage is not yet complete. The command intentionally exits with
+failure while an item remains unresolved.** It must not be described as a
+successful end-to-end reproduction. To inspect the verified available subset:
 
-## Historical offline checks
+    python -B scripts/reproduce_paper.py --out reproduced_subset --render --available-only
 
-Use Python 3.11 or 3.12. No API keys, model downloads or GPU are required.
+This explicit subset option does not change full_paper_complete in the report.
+See documentation/PAPER_REPRODUCTION.md and paper_results/inventory.json for
+current coverage: 32 tables and five figures, including nonexperimental items.
 
-    python -m pip install -r requirements-replay.txt
-    python scripts/reproduce.py
+## Experiment inputs
 
-The command checks the distribution manifest, 22 table sources, 148 matched-study
-bootstrap intervals, 24 new-question paired intervals, external-model aggregates,
-historical statistics, routing decisions and exact-text invariance. It also runs
-24 replay/parity/corruption tests. These operations replay existing scores and
-decisions, not scientific judgments. They do not cover every historical result.
-
-See documentation/REPRODUCTION_COVERAGE.md for every compiled table/figure and
-remaining blockers. A strict full-paper gate is available and currently fails:
-
-    python scripts/reproduce.py --require-complete
-
-Three recovered figures can be rendered with matplotlib and numpy installed:
-
-    python scripts/render_historical_figures.py --out figure_replay
-
-Use an empty output directory. Fonts/layout/PDF metadata may vary by host.
-
-The combined scorecard and 198-point distribution figure has a separate numeric
-reconstruction. It is not the recovered original composition script:
-
-    python scripts/render_combined_results.py --out combined_replay
-
-Its source values and every plotted point are exported to figure_data.json.
-Task 1 uses the recorded historical summary, not reconstructed answer logs.
-
-## Contents
-
-| Directory | Contents |
+| Purpose | Inputs and implementation |
 | --- | --- |
-| code_inspection/ | Retained runtime, evaluators, analysis, helpers and diagnostic runners |
-| evidence/matched/ | All 594 matched-study score records, summaries and sensitivity results |
-| evidence/new_question/ | 32 question records and all 128 diagnostic score records |
-| evidence/external/ | External-provider coverage, per-question scores and aggregate summaries |
-| evidence/historical/ | 246 historical bank records, 560 development score rows, 140 routing records and 96 text-fingerprint records |
-| documentation/ | Retained prompts, configuration, training summaries and asset inventories |
-| latex/tables/ | Twenty-two table sources, including measured CSR and CVR; original Task 1 summary rows remain summary-only |
-| scripts/ | Offline replay and tests |
-| prospective_20261126/ | New-study numerical replay, retained aggregation functions, source hashes and tests |
+| Structured lookup | paper_results/data/task1/ contains all 1,200 logged verification rows |
+| Retrieval controls | evidence/matched/ contains 594 paired configuration records |
+| Source-bound model comparison | prospective_20261126/ contains 1,416 primary outcome records and the output-cap diagnostic |
+| Evidence settings | paper_results/data/evidence_settings.json contains 224 score rows and 224 lexical-count rows |
+| Query banks and diagnostic analyses | evidence/historical/ and evidence/new_question/ retain their existing identifiers |
+| Training/query overlap | paper_results/data/overlap/ contains 51,855 row identities from the declared banks |
+| Configuration records | paper_results/data/configuration/ contains trainer-summary projections and metadata-line digests |
+| Paired output identity | paper_results/data/output_identities.json contains exact-string fingerprints, not answer text |
+| Numerical prose checks | scripts/replay_result_claims.py checks named statements against computed results |
+| Plot calculations | scripts/derive_plot_values.py computes plotted scores, threshold rates and topic-hit rates from query records |
+| Runtime inspection | code_inspection/ contains the retained generation, retrieval and evaluator code |
+| Paper assertions | paper_results/inventory.json maps each compiled table/figure to its inputs and expected cells |
 
-## Public data scope
+Stable underlying paths are retained so existing scripts and citations keep
+working. The unified entry point uses purpose-based names rather than treating
+these datasets as interchangeable versions of one experiment. Actual task,
+scoring, evidence-access, and configuration differences remain documented.
 
-JSON/JSONL inputs are explicit field projections of the retained artifacts.
-All questions/condition rows, numeric values, pairing keys and ordering needed
-for replay are preserved. Article excerpts, retrieved contexts, generated answer
-text and full request traces are omitted from the public distribution. Thus an
-outputs.jsonl file here is a numeric replay input, not a complete answer log.
-PROVENANCE.json records source digests, distributed digests and retained fields.
-The historical additions are documented separately in HISTORICAL_PROVENANCE.json.
-REVISION_ALIGNMENT.json documents the historical table corrections and additional
-count-only projections. No per-query score changed. The replay checks distinguish
-unique PMIDs from parser entries and query-level CSR from citation-bearing units.
-The complete source artifacts are preserved separately; this repository does not
-establish their external availability or redistribution permission.
+## What is and is not reproduced
 
-The public files support statistical replay and implementation inspection. They
-do not support re-evaluation of every answer against its source text. Model
-weights and retrieval indexes are not included. See documentation/FRESH_RUN.md
-for required assets and the distinction between a generic fresh run and exact
-historical reproduction.
+Statistical replay calculates reported summaries from saved query-level scores,
+counts and decisions. Structured-lookup aggregates now come from the complete
+logged verification trace, not just the reported summary. For the eight evidence
+settings, grounding and topic-anchor sufficient counts were recomputed locally
+from retained answers and contexts; the distributed artifacts contain only
+numeric fields. Their Faithfulness and AR fields are retained per-query scores.
+Expected paper cells are assertions, not inputs for generating outputs.
 
-## Interpretation
+This is distinct from recomputing every metric from answer/source text or
+rerunning all model training and inference. Full context/answer text, weights,
+indexes and some original execution records are not distributed. Query/ID
+overlap is recalculated from identity sets, and all six recorded index counts
+are checked against per-row digests. Configuration verification is not training
+or index reconstruction. A complete executable mapping of numerical prose is
+also unfinished, although named result assertions now cover source-bound means,
+paired intervals, output-identity comparisons, cap diagnostics, development means,
+routing and source-withholding diagnostics (107 explicit assertions).
+These gaps remain
+visible and keep the full-paper gate closed. Unavailable data are not replaced
+with fabricated rows or reconstructed requests presented as originals.
 
-Automated Faithfulness and citation checks are evidence-alignment proxies, not
-expert validation of scientific conclusions. The 32-question diagnostic uses
-assistant-authored reference constraints and is not a fully expert-validated
-difficult benchmark. Historical training-row membership is not established by
-the retained summaries. See documentation/BENCHMARK_STATUS.md.
+No expert validation is inferred from automated checks. Existing data and
+provenance files retain their scientific meanings and checksums. No permission
+to redistribute third-party text or model assets is inferred; see
+RIGHTS_AND_SCOPE.md. Manuscript drafts, reviewer correspondence, credentials
+and private configuration are not included.
 
-No open-source license or permission to redistribute third-party material is
-inferred. See RIGHTS_AND_SCOPE.md. Review correspondence, manuscript drafts,
-credentials, private configuration and original Git history are not included.
+The system diagram is a retained vector asset, copied with exact checksum
+verification rather than presented as a newly generated experimental result.
+The original editable drawing script is not supplied.

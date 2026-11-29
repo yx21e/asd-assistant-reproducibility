@@ -1,0 +1,126 @@
+{
+  "task1": {
+    "records_sha256": "12b11f7de690771c30426f0484ba55ace67fca05c900f089c08120a459e320da",
+    "prediction_sha256": "5eda9fe24bc1e763177341526c91e6388d2a333910aeb892d5ff1b0ca0ee9ae9",
+    "scope": "All 1200 rows of the logged structured-lookup verification. This trace reproduces the reported aggregates; it is not the missing original output log."
+  },
+  "evidence_settings": {
+    "summary_sha256": "cfe63aa82cda0070e2a2dc8d53ec6e47f0740a6b7660f82fcfa13b17a16e1e5a",
+    "inputs": [
+      {
+        "configuration": "baseline",
+        "paper_records_sha256": "76b9b16ac7550852a07131fe320d6a91a0cb0c814e95fd3308dae8c0d76b6505",
+        "lexical_records_sha256": "b4518bfc4b296e932566aee7a981cf7937bf8ea634bf1b34bad7e2556d3d8457",
+        "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+      },
+      {
+        "configuration": "selfroute1",
+        "paper_records_sha256": "6f86c43585835b03054960e04c57a630878899a56f892473ac91877b1781ceae",
+        "lexical_records_sha256": "5d236705b896a884454b478c7dae8ccd3e1b9a3fb3ef110b6a14c7ec7406240e",
+        "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+      },
+      {
+        "configuration": "generalroute1",
+        "paper_records_sha256": "4923895d68c2fe7adfb3b60abdfdbebc801aabd30680066ba9d1b6eeacdbea01",
+        "lexical_records_sha256": "bb0032bf2419cd1f4239c4c786434b9ed21447c3de96e0fdec457024d7b78dbb",
+        "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+      },
+      {
+        "configuration": "generalroute1_graphrag1",
+        "paper_records_sha256": "ae10421b1f0f40185a8e8c0944d5a5181f7f6f1c2d82ab09e9e899acffadb454",
+        "lexical_records_sha256": "abfc736cba9efa667cfad925270013b96ccedeb10863f4f53f75127a3b2dfe4c",
+        "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+      },
+      {
+        "configuration": "generalroute1_iter1",
+        "paper_records_sha256": "206f66204e3f663888f97bac482c068861d55dc52f817e5e53a27a29d657e737",
+        "lexical_records_sha256": "b40e7552f53e392a07f198fec19bfc904502a5ba71c41d3df2d3645ee3486ba9",
+        "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+      },
+      {
+        "configuration": "fullstack1",
+        "paper_records_sha256": "345a6c7e8abb331c040b330a307ce3b01b645b4569c026022c80898119b6ad69",
+        "lexical_records_sha256": "a094053715b24ae9fcdb85bc83da44886bf230246dc072ccd7623125581a89a6",
+        "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+      },
+      {
+        "configuration": "generalroute1_dynamic1",
+        "paper_records_sha256": "bc28fd9f5c3e58b26b70e54858b82da811b8d8181ed529176464b2f91decdc6f",
+        "lexical_records_sha256": "5f98fbb2a4aa122422679f3f852ff55ab282eb468cb5192eb8acc39db103d5ff",
+        "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+      },
+      {
+        "configuration": "fullstack1_dynamic1",
+        "paper_records_sha256": "e7af37f28224342901f84b29d0d66b9b501989400be16d942b80fb03e703b17c",
+        "lexical_records_sha256": "fd964988e40546dcf9f34c1cd9bd1daa8607a80105e280dcb34d7d81b2d68796",
+        "query_bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+      }
+    ],
+    "extracted_functions": [
+      {
+        "file": "evaluate_task3_realistic.py",
+        "names": [
+          "STOPWORDS"
+        ],
+        "segment_sha256": "15b47e82ea59d7f8e5ead40ce96e820b87af8803fcb8387494a1ec6a68fe9a83"
+      },
+      {
+        "file": "evaluate_task3_realistic.py",
+        "names": [
+          "normalize_text"
+        ],
+        "segment_sha256": "95fa929e627c7ebeb822c79c18c2d39bbcbb5e24760fb82ab788be920ae476a6"
+      },
+      {
+        "file": "evaluate_task3_realistic.py",
+        "names": [
+          "content_tokens"
+        ],
+        "segment_sha256": "a954533636538f9b59f775bc6de3369ea2c181541bf6767cab7aa5c15fca01dd"
+      },
+      {
+        "file": "evaluate_task3_realistic.py",
+        "names": [
+          "grounded_token_ratio"
+        ],
+        "segment_sha256": "421b0fc42717a4527cd4c7dcd0b8e62352967f361d9e1a20d0ea462545694e9c"
+      },
+      {
+        "file": "task3_topic_rules.py",
+        "names": [
+          "normalize_task3_text"
+        ],
+        "segment_sha256": "89514e5d72b7d02e307ccf8ffc04d105621f92499e8bab16b6d2abe31a7c3a40"
+      },
+      {
+        "file": "task3_topic_rules.py",
+        "names": [
+          "topic_anchor_terms"
+        ],
+        "segment_sha256": "19958704894584b463049f98b85e6044772d8b7f92da0c3a6d7b75c3c5d12b7a"
+      },
+      {
+        "file": "task3_topic_rules.py",
+        "names": [
+          "count_anchor_hits"
+        ],
+        "segment_sha256": "0878eb63c234ecaff36082f3d99fa5ed10fb8233fec48caf6081b7c682c4019d"
+      },
+      {
+        "file": "autism_gpt_mvp.py",
+        "names": [
+          "_repair_mojibake"
+        ],
+        "segment_sha256": "7d3b1ed132679e94a9b82d297e4cd7359c796d19d59801323f7b52719d11d3e6"
+      },
+      {
+        "file": "autism_gpt_mvp.py",
+        "names": [
+          "_norm_space"
+        ],
+        "segment_sha256": "bac358170afcc001580310d2e2e7812e616dd877801f4c4bd3c7a6b08c5b6c20"
+      }
+    ],
+    "scope": "Faithfulness/AR are retained per-record scores. Grounding/anchor counts were recalculated from retained answers and contexts using exact extracted functions. Only numeric fields are distributed."
+  }
+}

@@ -8,6 +8,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, Normalize
 from matplotlib.patches import Rectangle
+from replay_paper_inputs import task1
 
 
 def render(root, out):
@@ -15,7 +16,8 @@ def render(root, out):
     out.mkdir(parents=True,exist_ok=True)
     banks={k:[json.loads(s) for s in (root/'evidence/historical'/f'{k}.jsonl').read_text().splitlines()]
            for k in ('task2_curated','task2_large','task3_curated','task3_large')}
-    t1=json.loads((root/'evidence/historical/task1_recorded_summary.json').read_text())['values']
+    lookup=task1(root)
+    t1=dict(lookup['aggregate'], per_mode=lookup['per_mode'])
     task1_values=[[1-t1['abstain_rate'],t1['avg_grounded_token_ratio']]]
     task1_labels=[f"T1 all ({t1['samples']:,})"]
     for mode,label in [('coordinates','Coord.'),('function','Function'),('qtl','QTL')]:
@@ -65,13 +67,13 @@ def render(root, out):
     for ext in ('pdf','svg','png'):
         fig.savefig(out/f'figure2_overall_results_combined.{ext}',dpi=300,facecolor='white')
     plt.close(fig)
-    payload=dict(renderer_provenance='New reconstruction of retained numeric panels, not recovered original combined-layout code.',
-                 task1_scope='Recorded historical aggregate only; original answer logs unavailable.',
+    payload=dict(renderer_provenance='Numeric reconstruction of reported panels; exact original layout is not claimed.',
+                 task1_scope='Aggregates calculated from all logged structured-lookup verification records; not original-output-log recovery.',
                  task1_labels=task1_labels,task1_values=task1_values,synthesis_labels=labels,
                  synthesis_metrics=list(metrics),synthesis_values=values,scatter=scatter)
     (out/'figure_data.json').write_text(json.dumps(payload,indent=2)+'\n',encoding='utf-8')
     return dict(rendered='figure2_overall_results_combined.pdf',scatter_points=sum(map(len,scatter.values())),
-                source='retained numeric rows and Task 1 recorded summary',pixel_identity_claimed=False)
+                source='retained synthesis rows and 1200 structured-lookup verification records',pixel_identity_claimed=False)
 
 
 if __name__=='__main__':

@@ -1,0 +1,2288 @@
+{
+  "rows": [
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_00",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_01",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_02",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_03",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "clinical_features",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_04",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_05",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_06",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_07",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_08",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_09",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_10",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_11",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_12",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_13",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_14",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_15",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_16",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_17",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_18",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_19",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "clinical_features",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_20",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_21",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_22",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_23",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_24",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "clinical_features",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_25",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "epidemiology_population",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_26",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "risk_pathogenesis",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "baseline",
+      "example_id": "baseline_27",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_00",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_01",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_02",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_03",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "clinical_features",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_04",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_05",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_06",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_07",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_08",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_09",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_10",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_11",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_12",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_13",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_14",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_15",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_16",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_17",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_18",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_19",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "clinical_features",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_20",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_21",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_22",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_23",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_24",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "clinical_features",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_25",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "epidemiology_population",
+        "diagnosis_screening",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_26",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "risk_pathogenesis",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "selfroute1",
+      "example_id": "selfroute1_27",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_00",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_01",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_02",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_03",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_04",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_05",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_06",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_07",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_08",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_09",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_10",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_11",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_12",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_13",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_14",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_15",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_16",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_17",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_18",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_19",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "clinical_features",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_20",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_21",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_22",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_23",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_24",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_25",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_26",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1",
+      "example_id": "generalroute1_27",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_00",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_01",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_02",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_03",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_04",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_05",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_06",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_07",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_08",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_09",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_10",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_11",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_12",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_13",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_14",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_15",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_16",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "general_autism",
+        "methods_study_design",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_17",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_18",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_19",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_20",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_21",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_22",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_23",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_24",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_25",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_26",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "example_id": "generalroute1_graphrag1_27",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_00",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_01",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_02",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_03",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_04",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_05",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_06",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_07",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_08",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_09",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_10",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_11",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_12",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_13",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_14",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_15",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_16",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_17",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_18",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_19",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "clinical_features",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_20",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_21",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_22",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_23",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_24",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_25",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_26",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "example_id": "generalroute1_iter1_27",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_00",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_01",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_02",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_03",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_04",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_05",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_06",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_07",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_08",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_09",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_10",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_11",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_12",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_13",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_14",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_15",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_16",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "general_autism",
+        "methods_study_design",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_17",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_18",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_19",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "clinical_features",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_20",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_21",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_22",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_23",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_24",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_25",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_26",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "fullstack1",
+      "example_id": "fullstack1_27",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_00",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_01",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_02",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_03",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_04",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_05",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_06",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_07",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_08",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_09",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_10",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_11",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_12",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_13",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_14",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_15",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_16",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_17",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_18",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_19",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "clinical_features",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_20",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_21",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_22",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_23",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_24",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_25",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_26",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "example_id": "generalroute1_dynamic1_27",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_00",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_01",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_02",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "clinical_features",
+        "clinical_features",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_03",
+      "expected_topic": "clinical_features",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_04",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_05",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_06",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_07",
+      "expected_topic": "diagnosis_screening",
+      "top_three_topics": [
+        "diagnosis_screening",
+        "diagnosis_screening",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_08",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_09",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_10",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "biomarkers"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_11",
+      "expected_topic": "biomarkers",
+      "top_three_topics": [
+        "biomarkers",
+        "biomarkers",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_12",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "clinical_features",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_13",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_14",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_15",
+      "expected_topic": "epidemiology_population",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "epidemiology_population"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_16",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "general_autism",
+        "methods_study_design",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_17",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "epidemiology_population",
+        "epidemiology_population",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_18",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "methods_study_design",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_19",
+      "expected_topic": "methods_study_design",
+      "top_three_topics": [
+        "methods_study_design",
+        "clinical_features",
+        "diagnosis_screening"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_20",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_21",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_22",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_23",
+      "expected_topic": "risk_pathogenesis",
+      "top_three_topics": [
+        "risk_pathogenesis",
+        "risk_pathogenesis",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_24",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "clinical_features"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_25",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "risk_pathogenesis"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_26",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "example_id": "fullstack1_dynamic1_27",
+      "expected_topic": "general_autism",
+      "top_three_topics": [
+        "general_autism",
+        "general_autism",
+        "methods_study_design"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "configuration": "baseline",
+      "predictions_sha256": "b4518bfc4b296e932566aee7a981cf7937bf8ea634bf1b34bad7e2556d3d8457",
+      "bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+    },
+    {
+      "configuration": "selfroute1",
+      "predictions_sha256": "5d236705b896a884454b478c7dae8ccd3e1b9a3fb3ef110b6a14c7ec7406240e",
+      "bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+    },
+    {
+      "configuration": "generalroute1",
+      "predictions_sha256": "bb0032bf2419cd1f4239c4c786434b9ed21447c3de96e0fdec457024d7b78dbb",
+      "bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+    },
+    {
+      "configuration": "generalroute1_graphrag1",
+      "predictions_sha256": "abfc736cba9efa667cfad925270013b96ccedeb10863f4f53f75127a3b2dfe4c",
+      "bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+    },
+    {
+      "configuration": "generalroute1_iter1",
+      "predictions_sha256": "b40e7552f53e392a07f198fec19bfc904502a5ba71c41d3df2d3645ee3486ba9",
+      "bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+    },
+    {
+      "configuration": "fullstack1",
+      "predictions_sha256": "a094053715b24ae9fcdb85bc83da44886bf230246dc072ccd7623125581a89a6",
+      "bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+    },
+    {
+      "configuration": "generalroute1_dynamic1",
+      "predictions_sha256": "5f98fbb2a4aa122422679f3f852ff55ab282eb468cb5192eb8acc39db103d5ff",
+      "bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+    },
+    {
+      "configuration": "fullstack1_dynamic1",
+      "predictions_sha256": "fd964988e40546dcf9f34c1cd9bd1daa8607a80105e280dcb34d7d81b2d68796",
+      "bank_sha256": "da4d013ac8e8095439815496c7dd1510c5d7a6fc4fd546b0dc721222884a490d"
+    }
+  ],
+  "rule": "Expected topic appears among metadata topics of the first three recorded retrieval hits.",
+  "scope": "Saved retrieval-topic decisions; no answer or source text."
+}
