@@ -1,0 +1,159 @@
+{
+  "sources": [
+    {
+      "role": "router_train",
+      "basename": "router_train.jsonl",
+      "source_sha256": "577a827c215482b79c7bcd8492a6881a9a622d119f01d908d6803c960e592adc"
+    },
+    {
+      "role": "router_eval",
+      "basename": "router_eval.jsonl",
+      "source_sha256": "c95552279fc821de4112d963adaded2109983247416663e0150aa64a2619b997"
+    },
+    {
+      "role": "structured_query_bank",
+      "basename": "task1_paper_aligned_query_bank.json",
+      "source_sha256": "4f11ef9d3721c1f53b4b774024f202c73198f261e13de7aca57ff16080fafd13"
+    },
+    {
+      "role": "matched_predictions",
+      "basename": "predictions.jsonl",
+      "source_sha256": "adf3da63474e237eec966e4e8583036973443007545de9beff70fc03cdb1799e"
+    },
+    {
+      "role": "synthetic_outputs",
+      "basename": "OUTPUTS.jsonl",
+      "source_sha256": "55ec5fcebd48527468805b84158770601d59ea0ce824bf98c5d8cf6aa8359dd2"
+    },
+    {
+      "role": "small_question_history",
+      "basename": "HISTORICAL_QUERIES.json",
+      "source_sha256": "39f5b0c992e913140c1808baffe2ea767d1131cff0b3d7f7f839ca9b3a6d9e30"
+    },
+    {
+      "role": "source_bound_question_history",
+      "basename": "HISTORICAL_QUERIES.json",
+      "source_sha256": "92ce48a601c6df030c71c99cc9b46e249c2fa9a7584d8c12748ebaf0980208d4"
+    },
+    {
+      "role": "small_candidate_questions",
+      "basename": "CANDIDATE_QUESTIONS.json",
+      "source_sha256": "0911e1f938838322b38be7a6c697c3a139205aa437ff812ae8716518a6bc712c"
+    },
+    {
+      "role": "source_bound_source_screen",
+      "basename": "SCREEN.json",
+      "source_sha256": "5e0ab79b89105fde7134f92d877e8aa211cc3509e3e67b6b3acf4db903262f04"
+    },
+    {
+      "role": "small_task1_metadata",
+      "basename": "task1_meta.jsonl",
+      "source_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "role": "small_task2_metadata",
+      "basename": "task2_meta.jsonl",
+      "source_sha256": "35f7fe4c17e21bf3dcccfe1505a1a59db4518fed867beb0313387f8d74cf1e1b"
+    },
+    {
+      "role": "small_task3_metadata",
+      "basename": "task3_meta.jsonl",
+      "source_sha256": "91dca2ca9f71ddf07732fe249b18d7773a394b5d145ae145436a87a3f2ac25a1"
+    },
+    {
+      "role": "source_bound_task1_metadata",
+      "basename": "task1_meta.jsonl",
+      "source_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "role": "source_bound_task2_metadata",
+      "basename": "task2_meta.jsonl",
+      "source_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "role": "source_bound_task3_metadata",
+      "basename": "task3_meta.jsonl",
+      "source_sha256": "6255cac7dcbc5c2b0d142e2031d5deea2b12b21389eb157b5aa44ca2c9d1cb41"
+    },
+    {
+      "role": "small_before_extension_task1_metadata",
+      "basename": "task1_meta.jsonl",
+      "source_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "role": "small_before_extension_task2_metadata",
+      "basename": "task2_meta.jsonl",
+      "source_sha256": "eb3759d283b1210ea9aaef4ec5e0ff0184b5b1b5b9c17006af3e04b44380b7bd"
+    },
+    {
+      "role": "small_before_extension_task3_metadata",
+      "basename": "task3_meta.jsonl",
+      "source_sha256": "91dca2ca9f71ddf07732fe249b18d7773a394b5d145ae145436a87a3f2ac25a1"
+    },
+    {
+      "role": "common_citation_audit",
+      "basename": "per_answer.csv",
+      "source_sha256": "9ee31f63838ab0c1eb1575e5c15d2cdd6a83ea59f78132bbbc2f2ba4fd965ae6"
+    },
+    {
+      "role": "external_score_join",
+      "basename": "per_query_scores.csv",
+      "source_sha256": "dd098b6790527af63196e474c540f17a50e28465ee33d81136ddff8aec4d0eb6"
+    },
+    {
+      "role": "external_source_0",
+      "basename": "raw_predictions.jsonl",
+      "source_sha256": "5eca0cf3d149bfbf8d2cf7820498bdebd1df159baab902d7569c9e4d50d38452"
+    },
+    {
+      "role": "external_source_1",
+      "basename": "raw_predictions.jsonl",
+      "source_sha256": "3f8c8e329b29a3843317f6d5c598e426b2e4dda326bf2c150b4355ce70d82b65"
+    },
+    {
+      "role": "external_source_2",
+      "basename": "raw_predictions.jsonl",
+      "source_sha256": "0e88a66326df9494705d5f9eb37ae9580dfab174d1fc5469b4bbfcff9d868e65"
+    },
+    {
+      "role": "external_source_3",
+      "basename": "raw_predictions.jsonl",
+      "source_sha256": "97ade1fb308a63ba2a1bcf1c73f71e89b2a922310bf1f23846aa12432f0e4d1f"
+    },
+    {
+      "role": "external_source_4",
+      "basename": "raw_predictions.jsonl",
+      "source_sha256": "f0059d662fb3de727e3e87d57f35e0cec75ed26595b23ed0ecc8814a49bb3962"
+    },
+    {
+      "role": "external_source_5",
+      "basename": "raw_predictions.jsonl",
+      "source_sha256": "14a64c6ed3271c03173ffbf31d071c8a080d41ec2a86f0accafe8cfcfd063356"
+    },
+    {
+      "role": "external_source_6",
+      "basename": "task2_predictions.jsonl",
+      "source_sha256": "9f577813a7db381d5093a4492637a19bf55ce980e4f5c7e91ee8ce2c19b76990"
+    },
+    {
+      "role": "external_source_7",
+      "basename": "task3_predictions.jsonl",
+      "source_sha256": "a7db6748b2636758d91e8936f6ed2bde3a76c1eee320ab550075d7dba79a01d7"
+    }
+  ],
+  "files": [
+    "citation_review",
+    "corpora",
+    "external_coverage",
+    "matched_identities",
+    "question_histories",
+    "router",
+    "small_query_identities",
+    "source_screen",
+    "structured_sources",
+    "synthetic_flags"
+  ],
+  "scope": "Hashes, identifiers, decisions and sufficient counts only; no question, answer or evidence text.",
+  "normalization": "Question histories and router strings use ASCII-alphanumeric lowercase canonicalization; output hashes preserve exact strings.",
+  "corpus_rows": "Row hashes cover canonical JSON; document ID hashes permit membership/count checks without source text."
+}

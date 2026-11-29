@@ -7,6 +7,7 @@ from pathlib import Path
 
 from replay_paper_inputs import read, records, require
 from replay_matched_bootstrap import interval, validate_rows
+from replay_new_question_diagnostic import verify as verify_small
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -48,6 +49,7 @@ def verify(root, source_results, lookup_results):
     check('source-bound.empty_outcomes',sum(not r['answer_nonempty'] for r in rows),1,location+':16')
     check('source-bound.empty_claude_task2',sum(not r['answer_nonempty'] and r['arm']=='anthropic' and r['task']=='task2' for r in rows),1,location+':16')
     bank=read(root/'prospective_20261126/data/query_index.json')
+    check('abstract.source_bound_questions',len(bank),147,'sections/abstract.tex:5')
     for task,n,routed,fallback,cap in [('task2',47,34,37,47),('task3',100,75,94,97)]:
         check(task+'.questions',sum(r['task']==task for r in bank),n,location+':6')
         check(task+'.withheld_questions',sum(r['task']==task and r['paired_withheld_condition'] for r in bank),20,location+':14')
@@ -90,6 +92,8 @@ def verify(root, source_results, lookup_results):
         check(task+'.external_faithfulness_min',min(means),low,resultloc+':64',4)
         check(task+'.external_faithfulness_max',max(means),high,resultloc+':64',4)
     lookup=read(lookup_results/'RESULTS.json')['task1']['aggregate']
+    check('abstract.structured_lookup_route_accuracy',lookup['accepted']/lookup['samples'],
+          .9658,'sections/abstract.tex:5',4)
     for field,expected in [('samples',1200),('accepted',1159),('abstained',41)]:
         check('task1.'+field,lookup[field],expected,resultloc+':36; sections/implementation_details.tex:104')
     for field in ('exact_match','avg_token_f1'):
@@ -101,9 +105,10 @@ def verify(root, source_results, lookup_results):
     for name,f,ar,line in [('task2_curated',.8633,.9680,39),('task2_large',.8646,.9628,39),('task3_large',.9423,.9785,41)]:
         for metric,expected in [('faithfulness',f),('ar',ar)]:
             check(name+'.'+metric,statistics.mean(r[metric] for r in banks[name]),expected,resultloc+':'+str(line),4)
-    for prefix,expected in [('what',.9430),('how',.9425),('summarize',.9380)]:
+    for prefix,expected,count in [('what',.9430,50),('how',.9425,38),('summarize',.9380,10)]:
         values=[r['faithfulness'] for r in banks['task3_large'] if r['query'].strip().lower().startswith(prefix)]
         check('task3.prompt_family.'+prefix,statistics.mean(values),expected,resultloc+':136',4)
+        check('task3.prompt_family.'+prefix+'.n',len(values),count,resultloc+':131')
     matched=records(root/'evidence/matched/outputs.jsonl')
     protocol=read(root/'documentation/bootstrap_protocol.json')
     groups=validate_rows(matched,protocol)
@@ -141,6 +146,25 @@ def verify(root, source_results, lookup_results):
     for task,metric,wanted in [('task2','faithfulness',.7067),('task3','ar_without_question_lead',.7367)]:
         selected=[r for r in small if (r['intended_task'],r['configuration'],r['condition'])==(task,'task_conditioned','source_withheld')]
         check('small.'+task+'.withheld.'+metric,statistics.mean(r['scores'][metric] for r in selected),wanted,'sections/new_question_diagnostic.tex:14',4)
+    pairs=verify_small(root)['paired_results']
+    for task,metric,wanted in [
+        ('task2','faithfulness',[.0496,-.0565,.1514]),
+        ('task3','faithfulness',[-.0476,-.1163,-.0054]),
+        ('task2','ar_without_question_lead',[-.0066,-.0450,.0276]),
+        ('task3','ar_without_question_lead',[-.0612,-.0863,-.0357])]:
+        selected=[r for r in pairs if r['task']==task and r['metric']==metric and
+                  r['a']==['task_conditioned','source_available'] and
+                  r['b']==['shared_pool_plain_topk','source_available']]
+        require(len(selected)==1,'Small diagnostic paired contrast')
+        r=selected[0]
+        for name,actual,expected in zip(('mean','lower','upper'),[r['mean_difference'],*r['ci95']],wanted):
+            check('small.'+task+'.paired.'+metric+'.'+name,actual,expected,'sections/new_question_diagnostic.tex:12',4)
+    for condition in ('source_available','source_withheld'):
+        selected=[r for r in small if r['example_id']=='FC3-01' and
+                  r['configuration']=='task_conditioned' and r['condition']==condition]
+        require(len(selected)==1,'Small diagnostic example coverage')
+        check('small.FC3-01.'+condition+'.ar',selected[0]['scores']['ar'],.9730,
+              'sections/new_question_diagnostic.tex:14',4)
     synthetic=read(root/'evidence/historical/evidence_change_hashes.json')
     check('evidence_change.outcomes',len(synthetic),96,'sections/evidence_change_diagnostic.tex:4')
     check('evidence_change.cases',len({r['case_id'] for r in synthetic}),48,'sections/evidence_change_diagnostic.tex:4')

@@ -89,7 +89,7 @@ def unresolved(inventory, checked, rendered):
             gaps.append({'item':item['id'],'reason':'Rendering was not requested in this run.'})
     if not inventory.get('numerical_prose_fully_verified'):
         gaps.append({'item':'numerical_prose','reason':'Not every numeric statement has an executable claim-to-input mapping.'})
-    gaps.append({'item':'end_to_end','reason':'Distribution omits answer/context text, model/index assets and some original execution records. Numeric replay is not complete rescoring or fresh model execution.'})
+    gaps.append({'item':'end_to_end','reason':'Not all answer/context, model/index and original execution assets are publicly supplied. Numeric replay and the reviewed text subset are not whole-paper rescoring or fresh model execution.'})
     return gaps
 
 
@@ -108,7 +108,12 @@ def run(root, out, render=False, tests=True):
                 ('structured_lookup_and_evidence_settings',[str(root/'scripts/replay_paper_inputs.py'),'--out',str(out/'paper_inputs')]),
                 ('overlap_and_configuration',[str(root/'scripts/replay_overlap_and_configuration.py'),'--out',str(out/'overlap_and_configuration')]),
                 ('numerical_prose',[str(root/'scripts/replay_result_claims.py'),'--source-results',str(out/'source_bound'),
-                    '--lookup-results',str(out/'paper_inputs'),'--out',str(out/'numerical_prose')])]
+                    '--lookup-results',str(out/'paper_inputs'),'--out',str(out/'numerical_prose')]),
+                ('narrative_records',[str(root/'scripts/replay_narrative_records.py'),'--out',str(out/'narrative_records')]),
+                ('method_records',[str(root/'scripts/replay_method_records.py'),'--out',str(out/'method_records')]),
+                ('prose_coverage',[str(root/'scripts/verify_prose_coverage.py'),'--results',str(out/'numerical_prose'),
+                    '--records',str(out/'narrative_records'),'--methods',str(out/'method_records'),'--out',str(out/'prose_coverage')]),
+                ('text_distribution',[str(root/'scripts/verify_text_release.py')])]
     if tests:
         commands.extend([
             ('source_bound_tests',['-m','unittest','discover','-s',str(root/'prospective_20261126/tests'),'-v']),
@@ -137,12 +142,20 @@ def run(root, out, render=False, tests=True):
     checked += metadata['tables_verified']
     prose = read(out/'numerical_prose/RESULTS.json')
     require(prose['passed'], 'Prose assertion failed')
+    narrative = read(out/'narrative_records/RESULTS.json')
+    methods = read(out/'method_records/RESULTS.json')
+    prose_coverage = read(out/'prose_coverage/RESULTS.json')
+    require(narrative['passed'] and methods['passed'] and prose_coverage['passed'], 'Narrative record/coverage checks failed')
     gaps = unresolved(inventory, checked, render)
     report = {'available_checks_passed':True,'full_paper_complete':not gaps,'manifest_files':count,
               'indexed_items':37,'table_assertions_passed':sorted(set(checked)),
               'task1_rows':extras['task1']['records'],'evidence_settings_configurations':len(extras['evidence_settings']),
               'source_bound_check':read(out/'source_bound/VERIFICATION.json'),
               'prose_assertions_passed':prose['count'],
+              'narrative_record_assertions_passed':narrative['count'],
+              'method_record_assertions_passed':methods['count'],
+              'all_narrative_assertions_passed':prose['count']+narrative['count']+methods['count'],
+              'prose_coverage':prose_coverage,
               'configuration_record_tables':['supplement_table_4','supplement_table_5'],
               'commands':executed,'gaps':gaps,'raw_text_rescoring':False,'fresh_model_execution':False,
               'paid_calls':0,'network_calls_in_replay':0,'figure_pixel_identity_claimed':False}

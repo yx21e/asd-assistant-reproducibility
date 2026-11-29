@@ -1,0 +1,32 @@
+{
+  "passed_for_executed_scope": true,
+  "primary_text_rescoring_complete": true,
+  "expected_records": 1416,
+  "rescored_records": 1416,
+  "metric_comparisons": 11328,
+  "missing_records": 0,
+  "mismatches": [],
+  "max_abs_difference": {
+    "raw.faithfulness": 5.364418032005602e-08,
+    "raw.ar": 2.384185791015625e-07,
+    "raw.ar_without_question_lead": 2.384185791015625e-07,
+    "raw.equal_unit_faithfulness": 4.470348358154297e-08,
+    "final.faithfulness": 5.364418032005602e-08,
+    "final.ar": 2.384185791015625e-07,
+    "final.ar_without_question_lead": 2.384185791015625e-07,
+    "final.equal_unit_faithfulness": 4.470348358154297e-08
+  },
+  "tolerance": 1e-06,
+  "metrics": [
+    "faithfulness",
+    "ar",
+    "ar_without_question_lead",
+    "equal_unit_faithfulness"
+  ],
+  "device": "cuda",
+  "fresh_answer_generation": false,
+  "training_executed": false,
+  "paid_api_calls": 0,
+  "whole_paper_rescoring_claimed": false,
+  "scope_note": "Complete local primary-comparison text replay. Public text availability is separately reported in DISTRIBUTION.json."
+}

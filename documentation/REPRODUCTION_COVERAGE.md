@@ -55,6 +55,8 @@ query-level values/counts; a successful subset is not a full-paper pass.
 - Supplement Table 4: saved trainer-summary fields and input limits are checked, not a training rerun.
 - Supplement Table 5: six metadata inventories are recounted from line digests; this is not a vector-index rebuild.
 - Main Figure 3: the exact conceptual vector PDF is restored and checksum-verified; it is not a numerical plot.
+- Numerical prose: 126 result checks, 50 identity/count checks and 39 parameter/source checks are executed; the paragraph index does not yet certify every sentence.
+- Primary text scoring: all 1,416 local response records passed 11,328 raw/final metric comparisons at tolerance 1e-6. Public text availability is separately rights-gated.
 
 The 1,200-row structured-lookup trace and eight evidence-setting record sets
 are included under paper_results/data. Query-bank sizes and curated-gene

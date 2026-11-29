@@ -1,13 +1,19 @@
 # Rights and distribution scope
 
-The public distribution provides code inspection and numeric replay access.
+The public distribution provides code inspection, numeric replay access and
+the explicitly reviewed text subset described below.
 No open-source license has been selected for this release. Public visibility
 does not by itself grant a general license to reuse or redistribute the code.
 No rights are asserted over cited research, third-party dependencies, model
 weights or underlying databases. Their applicable terms remain separate.
 
-To avoid distributing unreviewed source excerpts, the public replay data omit
-article passages, retrieved contexts, generated answer text and full traces.
+The project owner authorized generated answers and redistribution-reviewed
+evidence excerpts. The primary text subset includes source-cleared excerpts
+under the article-specific licenses and attribution in each record. Output
+fields with long exact overlap against unreviewed supplied evidence are held
+by a conservative automatic screen. See text_inputs/primary/DISTRIBUTION.json.
+No permission is inferred for unreviewed passages, restricted database
+contents, full traces or text copied from sources outside the checked inputs.
 The original retained artifacts are not overwritten. Field projections are
 documented in PROVENANCE.json and do not change numeric scores or remove cases.
 

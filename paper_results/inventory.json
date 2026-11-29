@@ -2405,5 +2405,6 @@
     }
   ],
   "numerical_prose_fully_verified": false,
-  "scope": "Expected table cells are assertions only, never generation inputs. Configurations and narrative claims need separate verification."
+  "scope": "Expected table cells are assertions only, never generation inputs. Configurations and narrative claims need separate verification.",
+  "numerical_prose_ledger": "paper_results/prose_coverage.json"
 }

@@ -77,6 +77,7 @@ def verify(root):
     namespace = {'np': np}
     exec(compile(ast.Module(body=[function], type_ignores=[]), str(source_path), 'exec'), namespace)
     total_intervals = 0
+    paired_results = []
     for contrast in result['paired_comparisons']:
         task_rows = [r for r in rows if r['intended_task'] == contrast['task']]
         if contrast['contrast'] == 'task_conditioned_minus_shared_pool':
@@ -91,9 +92,12 @@ def verify(root):
             for i in range(2):
                 near('interval ' + str(i) + label, replayed['ci95'][i], saved['ci95'][i])
             total_intervals += 1
+            paired_results.append({'task': contrast['task'], 'a': list(a), 'b': list(b),
+                                   'metric': metric, **replayed})
     return {'passed': True, 'check_count': len(checks), 'questions': len(bank), 'condition_records': len(rows),
             'table_rows': len(result['cells']), 'paired_intervals': total_intervals,
-            'resamples_per_interval': 2000, 'scope': 'Saved scores and paired-statistic replay; no new metric scoring or scientific validation.'}
+            'resamples_per_interval': 2000, 'paired_results': paired_results,
+            'scope': 'Saved scores and paired-statistic replay; no new metric scoring or scientific validation.'}
 
 
 if __name__ == '__main__':

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "exact_answer_strings": 2832,
+  "exact_queries": 147,
+  "all_retained_contexts_required_for_this_test": true,
+  "public_answers_or_source_offset_recipes_roundtrip_exactly": true,
+  "public_context_completeness_claimed": false
+}

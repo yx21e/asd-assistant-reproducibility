@@ -42,6 +42,10 @@ current coverage: 32 tables and five figures, including nonexperimental items.
 | Configuration records | paper_results/data/configuration/ contains trainer-summary projections and metadata-line digests |
 | Paired output identity | paper_results/data/output_identities.json contains exact-string fingerprints, not answer text |
 | Numerical prose checks | scripts/replay_result_claims.py checks named statements against computed results |
+| Narrative records | scripts/replay_narrative_records.py recounts corpus, routing, output-identity and prompt-retention records |
+| Parameter checks | scripts/replay_method_records.py checks recorded settings, 748 actual API requests and evaluator expressions |
+| Assertion locations | paper_results/prose_coverage.json links paper locations and paragraph hashes to executed checks |
+| Text rescoring | scripts/rescore_primary_text.py uses exact retained answers/evidence and the pinned embedding assets |
 | Plot calculations | scripts/derive_plot_values.py computes plotted scores, threshold rates and topic-hit rates from query records |
 | Runtime inspection | code_inspection/ contains the retained generation, retrieval and evaluator code |
 | Paper assertions | paper_results/inventory.json maps each compiled table/figure to its inputs and expected cells |
@@ -69,7 +73,9 @@ are checked against per-row digests. Configuration verification is not training
 or index reconstruction. A complete executable mapping of numerical prose is
 also unfinished, although named result assertions now cover source-bound means,
 paired intervals, output-identity comparisons, cap diagnostics, development means,
-routing and source-withholding diagnostics (107 explicit assertions).
+routing and source-withholding diagnostics (126 result assertions, 50 record
+assertions and 39 parameter/source assertions). The paragraph ledger is an
+explicit mapping aid, not a claim that every sentence is fully verified.
 These gaps remain
 visible and keep the full-paper gate closed. Unavailable data are not replaced
 with fabricated rows or reconstructed requests presented as originals.
@@ -83,3 +89,16 @@ and private configuration are not included.
 The system diagram is a retained vector asset, copied with exact checksum
 verification rather than presented as a newly generated experimental result.
 The original editable drawing script is not supplied.
+
+## Recompute metrics from text
+
+See documentation/TEXT_RESCORING.md. The complete local primary-comparison
+bundle has passed 11,328 metric comparisons across 1,416 raw/final answer
+records with maximum absolute difference below 0.00000024. This validates
+saved-answer scoring, not fresh training or answer generation.
+
+Public text availability is a separate question. text_inputs/primary/ contains
+only source-reviewed excerpts and authorized model outputs that pass the
+documented copied-text screen. Its DISTRIBUTION.json states exact availability.
+Other evidence is represented by identifiers, hashes and a local acquisition
+tool. No absent answer or changed source is silently replaced to force a pass.

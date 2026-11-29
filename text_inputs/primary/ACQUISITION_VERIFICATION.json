@@ -1,0 +1,982 @@
+{
+  "scope": "Public reviewed inputs plus locally fetched PubMed abstracts; no private context imports.",
+  "exact_contexts": 537,
+  "required_contexts": 651,
+  "unresolved_contexts": [
+    {
+      "context_sha256": "c13787d7da0b5f7659bc675c6063e4ee2c61a92b8a37fce3e66539587e985c0b",
+      "pmids": [
+        "39448799"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "340c54e97233599e0166daebe99670b73eb06609f32e7645c4fb7f48caff07ec",
+      "pmids": [
+        "39187446"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "338754df340a51a4e1a58be2b1f3762e686ff72317a06dc75e15b06aa321ea6f",
+      "pmids": [
+        "35754711"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "09e5bfa32f7805a9f0a84ced7cf022cc52c1bd10a26e4d6a48da6c73cc0ec9ab",
+      "pmids": [
+        "36334883"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "8afe37477f2003fad536217855afed948716327faeb4a4e874068233069d8b7e",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "e3df59b96ab7e8bd3cd52bb797d1faa7f7d8a6f8ac816504f81336e3c558b2da",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "bbd12ef63ac0410635528724a587f1b8066000b08aeba8bb9fa84344f30dabec",
+      "pmids": [
+        "40855003"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "987fd64d68a28721d906a848d06e24bed691d0321e818608b11b1faa75d5a005",
+      "pmids": [
+        "35856171"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "cfeb389c5558551c1026410278c09d7527b0da702fa1908ce7527ad8f292a466",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "92365f77f76377273fda1cc8274f401315f45f1149492e5c720ccf7617bf10f0",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "5e173b1fb9bfe4a30f92bf6a33447ea667e81ee8665734a54479e29a78bea0c7",
+      "pmids": [
+        "34983360"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "2a3347bb55209069ca356a8ac9f846e7d69255ac43d669902a38132c3cb52ff6",
+      "pmids": [
+        "24136242"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "5dd5b81f4aa9ebf8d4af80f1da6e8e73cd328671641731fd766c36f797418f10",
+      "pmids": [
+        "31307976"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "31307976"
+    },
+    {
+      "context_sha256": "d20a0e478122cae98d6a84fa42ac08da71e7c33b9b2373fd9e3cab8ce99362b6",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "8ac83581f05e1bb7360731e1d610c14ac3e1920e8c2c32df0a186a5f7f4eca43",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "7a28cd25a21c9527acd6f9ee920238577dd6e417a5e6187becae294884d5e40f",
+      "pmids": [
+        "27102723"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "d9b7786176aba3bbff656969787c3f2021f4a4786cda13c2e9445f8a1137bb6a",
+      "pmids": [
+        "41831151"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "3384ab64cdb0e139581a22bd851f52f324852838bf69da9ca941e68b7412eadf",
+      "pmids": [
+        "37628570"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "37628570"
+    },
+    {
+      "context_sha256": "1c272a42717cc5ded2a370642f722cc1ec9f23f130e0b2a93e8338ac3ecc60b0",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "9c6381e602df13b91a6ae22755c9eefd58d7d1538c6fb2fac193126cb31d4f7c",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "f28f1e9e7321be3f57c649db1b92ecc1a9e7dabc3d26f15eab811c46517c6f19",
+      "pmids": [
+        "25735478"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "926c4a7f0ad50aa0cb5618b19de2eb1375c673ba866cd88cd7e93435627e16a1",
+      "pmids": [
+        "26566276"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "8726abefccbbc0f7facc13dbe1b4b06a856ff358f453cf67c47c039d281556d5",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "79f76351c1851fff8d8b2acb4f260db63835d087f5edb1e3ab2f608bad29c6f8",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "8db0e72b39cdec56a108cb83ff089467407b5ccdae6d8e6a12b1b7cd6663bada",
+      "pmids": [
+        "38297387"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "a5bb59361cb2cdf587193c3aedd3fdb3a476f8f0eb61a1e48ec11fb0ddd35b97",
+      "pmids": [
+        "39468684"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "c23343d6c51d86156842bb6ae7fabe8af4c507cff345c8c2c391941f6b61c09c",
+      "pmids": [
+        "30023428"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "30023428"
+    },
+    {
+      "context_sha256": "78d165cc162893dd16cff3128bb129585bef7429cdc45ed8f80b4b2c345d83a7",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "58787128a8ffbb617b100d2b6da82031db55059c3070c52167ef7f492e0b1870",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "5b85c87e27f70514f6727ba48ef98f34830c588e86bda72a44aa9a800438c0ef",
+      "pmids": [
+        "38018232"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "ba7c062ceacd31cae234a66ba80279bfad9b81b20ed7ff1dbd203039a949ad4c",
+      "pmids": [
+        "27087320"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "6a5b018c67af031cbe6828515c1ac4eeb5564503958b6241c07b4d9ffe952fec",
+      "pmids": [
+        "41809613"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "41809613"
+    },
+    {
+      "context_sha256": "209558f16764dc84cc71054a51097060962239bc761459bb185f17c67d764209",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "f306d0d9369e28307ebaaf5201d848d53553c27f4b64dd6e741d2a8e53ff52e6",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "d3a2c6832355560b54f0d07ce4b56abe3a6c135794374653a2e4cc472c254200",
+      "pmids": [
+        "38248358"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "b4c1417007c0048552dc03a68467facce26768ab5725c2c7b140491076b2561d",
+      "pmids": [
+        "31114479"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "7dca4233f96d43fb5384a409ee8556a83ed2d9994cc1c52d784d6f9aae4475bf",
+      "pmids": [
+        "28608249"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "28608249"
+    },
+    {
+      "context_sha256": "54e384390410dbbd0d6f63df2ff886103fead2a00e209d19f8e280d06fb2daf7",
+      "pmids": [
+        "35384780"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "35384780"
+    },
+    {
+      "context_sha256": "4102634261d54f266144dd90ff0ae84c73d19579ef78ee45a90252669bd2cdfd",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "f893ab6c02647351a80cf28380155fce87fac3e391be779da77962550331eeba",
+      "pmids": [
+        "37203578"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "37203578"
+    },
+    {
+      "context_sha256": "4df9c45f0c0a53b1439b40845b27ecbbd4257ea73a7243b0ab79441b6beeb771",
+      "pmids": [
+        "40440280"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "40440280"
+    },
+    {
+      "context_sha256": "d3d7457b2ec8277cd482aad9eabf42e4d5595898a270e2b4b007f47764130f2d",
+      "pmids": [
+        "40628340"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "f723b1a3b98f56993b1805fb1e432e990acba8664a8b7671cd68b8bd7f6c67a8",
+      "pmids": [
+        "40325288"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "40325288"
+    },
+    {
+      "context_sha256": "31680fdd6444c1134d596d955b6f3a43f6f1cd52b1b64d66e7f0363745778efc",
+      "pmids": [
+        "38981573"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "38981573"
+    },
+    {
+      "context_sha256": "0df0b4c1df174a3fc3cfb428a90d521db9276279f059af0190df7bd2ff776958",
+      "pmids": [
+        "26052099"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "26052099"
+    },
+    {
+      "context_sha256": "441fd488270ca866aa150909d2bd682f30615bfc923f450ef6bee076215c4fc8",
+      "pmids": [
+        "39243986"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "39243986"
+    },
+    {
+      "context_sha256": "65503b92504995352bc55039af52b14cfc2caf88bc1b4c070b16ed4ae72e962b",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "f3e23b305327cb1cc0b16ab80326cac92e5f34eda142a1d1038bb17fb9ae648b",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "42507dbacb95b0191d319f119dcb7ebbbd20251fe06cf0a99ea6b301990ef4eb",
+      "pmids": [
+        "39633007"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "f535a82468e7ecc7d225c011dc80cd30fd00753d2a1aecd5e19312efb99a374a",
+      "pmids": [
+        "40182141"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "165b270a9ac0a1e71a1a305da1e954e73389b31bf36d868c42771299db1314da",
+      "pmids": [
+        "26733790"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "8e92f160adc70f0b2a5756c27d48fc9d4ec2048a0665377357cd04055cef4674",
+      "pmids": [
+        "38438524"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "38438524"
+    },
+    {
+      "context_sha256": "2470c33531121942662bfe99e92babeb4d22923fb8789e81d4ea1267dd904ff7",
+      "pmids": [
+        "35711692"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "35711692"
+    },
+    {
+      "context_sha256": "afc8ae01080a92dd20cbc6d8e623692868f4e3fc2d8d9d164deb88d791b6c310",
+      "pmids": [
+        "33350388"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "33350388"
+    },
+    {
+      "context_sha256": "ea61348fa527ca165e005d09d221c499de06fe9b3fccb536bffc1c96424847df",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "92bb68c0344ebbeed40c9814a9b454e31f6d1cef282d70b46cfe64ef21565250",
+      "pmids": [
+        "36415971"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "36415971"
+    },
+    {
+      "context_sha256": "498a371a5ab4b13769f5557f34fce6554991154c595230eedda9767abe8690e3",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "9506e05d9f2e40304ab0ffc3cff489722d90d4f725ce9384af5d099a377f1f2e",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "83f029bf9631411f593d6d6faab308ac269897034cf8d06ba0ae36ff8dec5115",
+      "pmids": [
+        "41421536"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "158bd2549f6f9db361a98e6c6b16c595669cacd80bc5168100396b68228cf19d",
+      "pmids": [
+        "30149092"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "a849ec4be730ba108b8cb1305937cda81b1b42c18d5c3b431f3c127e985d24a7",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "df7928afd99457a5404442b392eaa5f575a3e403ee9a053cdf7833f6747ac695",
+      "pmids": [
+        "36531959"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "36531959"
+    },
+    {
+      "context_sha256": "4e0752a2f2b333a7945cb54dff3d14b26defe1be395b1110e7e160366194c821",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "32f4a6128624592eb182c2e4906453570d6b496227188a831644c3bacdfe63ff",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "14b401adf6b76a06cf5a9e954e79b94ab97d10470f02551e8a2e0ccd6ccbe5e5",
+      "pmids": [
+        "29423604"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "153b5e26f2dc160036a8b091b2a01a31bee2586566ac06b569ede4433811f887",
+      "pmids": [
+        "28392281"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "7d7d10a0892902171465dc23876a9dab122c74642dac1f2bc9a90394fa37ed11",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "8c77e1ec8dc4d5ee23a5b337f73ac3980e7bcf71472939c4b25aafa9bd617f66",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "8b86a106e658518b0602c6caaaff0170b5f1778dfb4cef8c251493f05d7cfa2a",
+      "pmids": [
+        "29484850"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "0fb8e98ad651cfc075c325a8a7a9be4cd0d6778b1a3a8e4e1f48e74d488edb1c",
+      "pmids": [
+        "30655503"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "e41b5982cc2cc61c155cfe8c319362a34279bf50fd65c2e257a7918bb1ffcd2a",
+      "pmids": [
+        "30343132"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "30343132"
+    },
+    {
+      "context_sha256": "4e4a168d9993c6984bfa29a59b69a8fbe4140f81b23038d2d7fbbca792f04e88",
+      "pmids": [
+        "41500968"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "41500968"
+    },
+    {
+      "context_sha256": "98f7c0c77bd3b3abcf13e34e70672f9d709023ec203f4a3881f8a433870fabb9",
+      "pmids": [
+        "41520112"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "41520112"
+    },
+    {
+      "context_sha256": "ebf4f80902df7fff842bc92755d04cfedf6939c3e193da479f1aef4ed35d5d1a",
+      "pmids": [
+        "39269677"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "39269677"
+    },
+    {
+      "context_sha256": "b422296675ce27160339fc5477decf7ccbc98f3cc0e16d12a2575914cf50bf43",
+      "pmids": [
+        "40551827"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "40551827"
+    },
+    {
+      "context_sha256": "a974a72e50af3db2a573dd6b58877c6cfbc0b845f8512289876dfbb7418665d8",
+      "pmids": [
+        "35627244"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "35627244"
+    },
+    {
+      "context_sha256": "7aee5da96de275b0d451380381a5f40230cc3ab7e87dcfb47aa2b1d2c0658190",
+      "pmids": [
+        "39499998"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "39499998"
+    },
+    {
+      "context_sha256": "2bf347c37f47aba5ad62d8a54f43bca6def8bfd7c626138784980f6de2f50103",
+      "pmids": [
+        "35501678"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "35501678"
+    },
+    {
+      "context_sha256": "9623bc30fb6aa009d9247bbb02252f3213630d72344d3706b7904cbe8a372904",
+      "pmids": [
+        "40348275"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "40348275"
+    },
+    {
+      "context_sha256": "220f1ff7406072db67f14f68f6aa18c05be7df84cd4d3b1f8c282d434b4497ed",
+      "pmids": [
+        "40913757"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "40913757"
+    },
+    {
+      "context_sha256": "c3ce8535a74820ed183bf8a86c19774ff5754dc156938cf772916df9c5b70add",
+      "pmids": [
+        "41878799"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "41878799"
+    },
+    {
+      "context_sha256": "0ecf729ad51ca5a9c690e2a0596644dccd9d4411580c492da65efb8c4994bcd3",
+      "pmids": [
+        "36941856"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "36941856"
+    },
+    {
+      "context_sha256": "fb6e85a042e35486f7abdc2dac540e272e95a2ae57e4bad1478f7963a1319067",
+      "pmids": [
+        "31139876"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "31139876"
+    },
+    {
+      "context_sha256": "18e4c4e29e5faf5e13f472675b7d26425ba9c32ab25c6cb3b74d818dba4cb052",
+      "pmids": [
+        "40824145"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "40824145"
+    },
+    {
+      "context_sha256": "f34d8b687cec541fc7bbd60b7330d240dba8f44a318f026132f0be41005a278a",
+      "pmids": [
+        "40897863"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "40897863"
+    },
+    {
+      "context_sha256": "f5c55ac0f6933db1057d06124f61a315e29e9ef67568844939d2ed9cd4bff75e",
+      "pmids": [
+        "40043470"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "40043470"
+    },
+    {
+      "context_sha256": "43e6864d69f18be5fc6e517f5b3f543bfc14343efa3d9c4a7096b4ca079f61b6",
+      "pmids": [
+        "38626184"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "38626184"
+    },
+    {
+      "context_sha256": "4c1b8b39054c41cebeccfb63031744981ca4671e9dd7b49023274470e7574145",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "ff88ee82a7c5929f3d57e142d72afbc81dafa464765b94cda57b29e1b41bc851",
+      "pmids": [
+        "28674760"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "28674760"
+    },
+    {
+      "context_sha256": "526f332a09f6b01a216e91ce64b5ba7387c63bb87b21cb4176792dffd6e2f179",
+      "pmids": [
+        "39788456"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "39788456"
+    },
+    {
+      "context_sha256": "1de960d6f0472ccc4eade85efdc93be1c6ad1fd749a76e3e6f32ca48c08a58a2",
+      "pmids": [
+        "39176861"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "39176861"
+    },
+    {
+      "context_sha256": "d5fb2881856b6448d9bdfc6c6a92693900e651ee268e50c706bbbd2b64ea9313",
+      "pmids": [
+        "36709700"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "36709700"
+    },
+    {
+      "context_sha256": "f1eb9225b52c5dd0e197fdfbfb3def512e5affd26478ff345f989ed7ec6f6532",
+      "pmids": [
+        "41869731"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "41869731"
+    },
+    {
+      "context_sha256": "b20cee94411e02bf78773d29a41c0fc976a452d6628605dd81f3d248cd2f52d1",
+      "pmids": [
+        "35678890"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "35678890"
+    },
+    {
+      "context_sha256": "3809d65e0d1042a3401a4e1a77c1ffbaefee22f6bc347e009743ef989105717b",
+      "pmids": [
+        "30406913"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "30406913"
+    },
+    {
+      "context_sha256": "4957e25c5312d2b3b07d79828dd5b53c4b978a528161fd65508b3628cf44885d",
+      "pmids": [
+        "28116669"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "28116669"
+    },
+    {
+      "context_sha256": "a9ddf5a24e45573eddbfe0485a2d1b7558ccfd9f1742fb2b461c080649e2c287",
+      "pmids": [
+        "40826925"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "40826925"
+    },
+    {
+      "context_sha256": "4ba97c1f3f5fd02bf55a07e494bc788650e8794d1cae9c598d9faa29bb06c3a4",
+      "pmids": [
+        "24315837"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "24315837"
+    },
+    {
+      "context_sha256": "d51602383b2e9f11243a453525d045e87e7dce0ed9b0ef2a4854f2e97b6d5387",
+      "pmids": [
+        "39390224"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "39390224"
+    },
+    {
+      "context_sha256": "bb5853079cc203657d58803c3d09176311a1a14d7e31a352c4c031b9181ef6f1",
+      "pmids": [
+        "36803966"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "36803966"
+    },
+    {
+      "context_sha256": "a928d9b30615df18fe24fb076eb9cfea30257c7aa1264325faf1d1380b97bf69",
+      "pmids": [],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "d103c7bb0c08a4fd60b0aa01f015a1fe0b3f3b48916ed1396b88cdb600b7e7cc",
+      "pmids": [
+        "28302071"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "28302071"
+    },
+    {
+      "context_sha256": "d4ea43c7e2517b08fedd65398a03a41242f3647a4904ee95e19326382ddfea45",
+      "pmids": [
+        "36777373"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "36777373"
+    },
+    {
+      "context_sha256": "0e6a02ce6d0fad1ab5a80c97972dce46adb802f72a7cbd7ef49276cc3066f6b9",
+      "pmids": [
+        "31336388"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "31336388"
+    },
+    {
+      "context_sha256": "8784776a3dbafd9c85becfb401151a7be6f7dbe0aa03eaafc06cb58176a06571",
+      "pmids": [
+        "41609988"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "41609988"
+    },
+    {
+      "context_sha256": "969fcae20277f86c73409bb0f7034202a31e9de35b5927b17dc6bf9221151444",
+      "pmids": [
+        "36548990"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "36548990"
+    },
+    {
+      "context_sha256": "586b5783dcc364e2d353506ac2cb1a13acc6622c5d16a2832d5fb04b2deeed2d",
+      "pmids": [
+        "34482753"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "34482753"
+    },
+    {
+      "context_sha256": "8733e3b35e92a81ecb9ec2484ac2c33dfdf9e41faa4b3e416c82741f65a1d9b5",
+      "pmids": [
+        "30580189"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "30580189"
+    },
+    {
+      "context_sha256": "171b0bf91467b26b97d37dd0437ab90c33ed9b84f545a10496fc5d1ada74739f",
+      "pmids": [
+        "41383128"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "41383128"
+    },
+    {
+      "context_sha256": "8dff259e3abf9250bd90fce3132b01781b195a97a1cee99c902ad1e009a5e8fa",
+      "pmids": [
+        "40739030"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "40739030"
+    },
+    {
+      "context_sha256": "aa7963d0722dbfe0508a76c0699def127ef3dae3eb162563e930b26e1c188be0",
+      "pmids": [
+        "39954678"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "39954678"
+    },
+    {
+      "context_sha256": "9daf5f92ac69cac0314f28556759489b48e30b4b7918109538c7eeb47ba7daa3",
+      "pmids": [
+        "39706197"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "source_mapping_required"
+    },
+    {
+      "context_sha256": "fb05fa7c2c219b5a639a903543f9c4071e79f3b42d001a7ffd73a1935484d71e",
+      "pmids": [
+        "39028710"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "39028710"
+    },
+    {
+      "context_sha256": "2e24fbc16614d3f843a90d7bffa1d04cbea7f645c99bd77bacc21dc9a824745d",
+      "pmids": [
+        "38514487"
+      ],
+      "redistributed": false,
+      "acquisition_recipe": "pubmed_title_abstract",
+      "primary_pmid": "38514487"
+    }
+  ],
+  "acquisition_requests": [
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=10619284%2C10638459%2C11569587%2C12399956%2C14606692%2C1483978%2C15705609%2C15707614%2C15857858%2C16147953%2C16554123%2C16675393%2C16754686%2C16765022%2C17097142%2C17097158%2C17137558%2C17201531%2C17211639%2C17478579%2C17547689%2C18156158%2C18300165%2C18327636%2C18440079%2C18533764%2C18569254%2C18775367%2C19160128%2C19218893%2C19284641%2C19368416%2C19649702%2C19948250%2C20004180%2C20178033%2C20440638%2C20506000%2C20591959%2C20618639%2C20630993%2C20672254%2C20804366%2C20806998%2C21179543%2C21285033%2C21442597%2C21689015%2C21734873%2C21935445%2C21947663%2C22006979%2C22095694%2C22124580%2C22203876%2C22268901%2C22396224%2C22477408%2C22609764%2C22664040%2C22726859%2C22782649%2C22892527%2C22967355%2C23205844%2C23253014%2C23319907%2C23326662%2C23425893%2C23537488%2C23754339%2C23899082%2C23909586%2C23968217%2C24008202%2C24082856%2C24104594%2C24124122%2C24133425%2C24151458%2C24179854%2C24310317%2C24315837%2C24582005%2C24670961%2C24788961%2C24845879%2C24999380%2C25007057%2C25018866%2C25071926%2C25085653%2C25193141%2C25227333%2C25243989%2C25294649%2C25385656%2C25388972%2C25439061%2C25445995&retmode=xml&tool=ASDAssistantEvidenceReplay",
+      "sha256": "4f96e6f4f146d3a54d2e52b3070a3d4230de2d2f3524802d798a56bcf4717469"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25620733%2C25707398%2C25722512%2C25813603%2C25820662%2C25846779%2C25882392%2C25908538%2C25963613%2C26031384%2C26052099%2C26056561%2C2606880%2C26177069%2C26248302%2C26334872%2C26483618%2C26490164%2C26538449%2C26559786%2C26666502%2C26669759%2C26733790%2C26740047%2C26834615%2C26918231%2C27040318%2C27125303%2C27313505%2C27315287%2C27375393%2C27407039%2C27409070%2C27438846%2C27501933%2C27567353%2C27606239%2C27708715%2C28101064%2C28116669%2C28167836%2C28255463%2C28302071%2C28484738%2C28509388%2C28592997%2C28600643%2C28608249%2C28635121%2C28674760%2C28681538%2C28971687%2C29036188%2C29076255%2C29188586%2C29286984%2C29309384%2C29426380%2C29484850%2C29520737%2C29616755%2C29770430%2C29871444%2C30023428%2C30074174%2C30089781%2C30102079%2C30136114%2C30153278%2C30157484%2C30343132%2C30406913%2C30522820%2C30580189%2C30582581%2C30655503%2C30664629%2C30676283%2C30705254%2C30846796%2C30868621%2C30878549%2C30953731%2C31139876%2C31156546%2C31177578%2C31207234%2C31269800%2C31284783%2C31297816%2C31303030%2C31307976%2C31323176%2C31336388%2C31354805%2C31378932%2C31379529%2C31437211%2C31489833%2C31593362&retmode=xml&tool=ASDAssistantEvidenceReplay",
+      "sha256": "301e137f80389865e63c31cb3fdf22bf677bd4d79f7645ffc0361cff93d88e8c"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=31602784%2C31891524%2C32003252%2C32155636%2C32164788%2C32193406%2C32231965%2C32272227%2C32346363%2C32355335%2C32359473%2C32399470%2C32443974%2C32519210%2C32524419%2C32586432%2C32636784%2C32661394%2C32677446%2C33262688%2C33300494%2C33350388%2C33395970%2C33412243%2C33417375%2C33447895%2C33472386%2C33503967%2C33547648%2C33570815%2C33590429%2C33597769%2C33691695%2C33792139%2C33962352%2C33967843%2C33993884%2C34045985%2C34060003%2C34085373%2C34111509%2C34150198%2C34177661%2C34276441%2C34305658%2C34314979%2C34415117%2C34447328%2C34482747%2C34482753%2C34582574%2C34738359%2C34803599%2C34834471%2C34848383%2C34948805%2C34961350%2C34987421%2C35002808%2C35043482%2C35105226%2C35212358%2C35285132%2C35306338%2C35384780%2C35488976%2C35501678%2C35561944%2C35562389%2C35573336%2C35627244%2C35678890%2C35693977%2C35709250%2C35711692%2C35801288%2C35856171%2C35857210%2C35916246%2C35970914%2C36182950%2C36225712%2C36244056%2C36249174%2C36293418%2C36325726%2C36334883%2C36377765%2C36385326%2C36415971%2C36531959%2C36532191%2C36548990%2C36601322%2C36626001%2C36646776%2C36670104%2C36709700%2C36768401%2C36777373&retmode=xml&tool=ASDAssistantEvidenceReplay",
+      "sha256": "e4d0a318075fafe93aeb9b040f3ac7c0d1d1878e29e73c56af84ae6650743da8"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36803966%2C36811367%2C36824478%2C36937710%2C36941856%2C36952288%2C36993672%2C37009120%2C37098352%2C37142903%2C37157821%2C37182592%2C37203578%2C37239153%2C37362238%2C37392163%2C37533891%2C37547557%2C37555286%2C37628570%2C37645075%2C37692552%2C37757565%2C37820223%2C37851712%2C37867485%2C38018232%2C38110192%2C38113884%2C38145177%2C38173978%2C38182567%2C38188048%2C38202286%2C38248358%2C38405288%2C38438524%2C38468061%2C38476695%2C38512040%2C38514487%2C38607469%2C38626184%2C38691155%2C38701392%2C38721139%2C38758762%2C38904768%2C38981573%2C39028710%2C39108515%2C39147358%2C39176861%2C39187446%2C39243986%2C39269677%2C39342543%2C39366279%2C39390224%2C39395555%2C39401991%2C39448799%2C39468522%2C39499998%2C39546169%2C39562457%2C39575084%2C39587862%2C39608127%2C39622390%2C39673256%2C39687175%2C39696839%2C39727800%2C39767928%2C39788456%2C39831504%2C39866085%2C39954678%2C39994155%2C40043470%2C40059353%2C40091547%2C40092342%2C40096197%2C40106320%2C40138183%2C40145647%2C40193508%2C40265250%2C40288772%2C40317349%2C40325288%2C40338512%2C40348275%2C40351246%2C40380139%2C40395630%2C40399135%2C40440280&retmode=xml&tool=ASDAssistantEvidenceReplay",
+      "sha256": "701eea9ef0307d1d1947fc4f073139a1c70908527622eebfb428027c5b456a21"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40520601%2C40536996%2C40551827%2C40611564%2C40620086%2C40679749%2C40739030%2C40810048%2C40824145%2C40826925%2C40897863%2C40913757%2C40935239%2C40943215%2C40984926%2C41015339%2C41078532%2C41099982%2C41106259%2C41106624%2C41108515%2C41121187%2C41122306%2C41151342%2C41180425%2C41222138%2C41266875%2C41330257%2C41340677%2C41383128%2C41420751%2C41492897%2C41500968%2C41506515%2C41520112%2C41543762%2C41568980%2C41609988%2C41665692%2C41673270%2C41718909%2C41724236%2C41748807%2C41749471%2C41761636%2C41763521%2C41793610%2C41803374%2C41809613%2C41869731%2C41878799%2C41926671%2C41927508%2C41934558%2C41944640%2C41952182%2C41979161%2C41992357%2C41993341%2C41993368%2C41995757%2C42004682%2C42010365%2C42012231%2C42040389%2C42046183%2C42047756%2C42051280%2C42096032%2C42101159%2C42102652%2C42145590%2C42145640%2C42158647%2C42175278%2C42182414%2C42184043%2C42208149%2C42234299%2C42242209%2C42244456%2C42259652%2C42313120%2C42319573%2C42333580%2C42337135%2C42357809%2C42360620%2C42362175%2C42394496%2C42405393%2C42420199%2C42425084%2C42429223%2C42461879%2C42469481%2C42476717%2C42490140%2C42492721%2C42498471&retmode=xml&tool=ASDAssistantEvidenceReplay",
+      "sha256": "d23e3d87aed3d2d951fdbd48a51d5d0e82763a3858906e565f080c9f15c56e03"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42501491%2C42503460%2C42521637%2C42522954%2C42531791%2C42541981%2C42556336%2C42572352%2C42595244%2C42597350%2C42606785%2C42610167%2C42627543%2C42627722%2C42629572%2C42633971%2C42638908%2C42639911%2C42663559%2C42663882%2C42670014%2C42684076%2C42692373%2C42702753%2C42728317%2C42728861%2C42732694%2C42740454%2C42865690%2C42885161%2C42939713%2C43034050%2C43044686%2C43051729%2C43080639%2C43085361%2C9340848&retmode=xml&tool=ASDAssistantEvidenceReplay",
+      "sha256": "7c2664b41a9bb094cb494f50b445dd6866eb7dcb4b02e95b3c64f25cccd92e75"
+    }
+  ],
+  "rescoring": {
+    "passed_for_executed_scope": true,
+    "primary_text_rescoring_complete": false,
+    "expected_records": 1416,
+    "rescored_records": 1060,
+    "metric_comparisons": 8480,
+    "missing_records": 356,
+    "mismatches": [],
+    "max_abs_difference": {
+      "raw.faithfulness": 5.364418020903372e-08,
+      "raw.ar": 2.384185791015625e-07,
+      "raw.ar_without_question_lead": 2.384185791015625e-07,
+      "raw.equal_unit_faithfulness": 4.470348358154297e-08,
+      "final.faithfulness": 7.035302340696603e-08,
+      "final.ar": 2.384185791015625e-07,
+      "final.ar_without_question_lead": 2.384185791015625e-07,
+      "final.equal_unit_faithfulness": 4.470348358154297e-08
+    },
+    "tolerance": 1e-06,
+    "metrics": [
+      "faithfulness",
+      "ar",
+      "ar_without_question_lead",
+      "equal_unit_faithfulness"
+    ],
+    "device": "cuda",
+    "fresh_answer_generation": false,
+    "training_executed": false,
+    "paid_api_calls": 0,
+    "whole_paper_rescoring_claimed": false
+  },
+  "complete_primary_reproduction": false,
+  "downloaded_abstracts_distributed": false
+}

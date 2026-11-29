@@ -2413,9 +2413,10 @@
   ],
   "blockers": [
     "Not every numerical prose claim has an executable mapping.",
-    "All-answer text rescoring and fresh model execution are not supplied; some original execution records are unavailable."
+    "Not all answer/context assets are publicly supplied for whole-paper rescoring or fresh execution; some original execution records are unavailable."
   ],
   "current_paper_index": "paper_results/inventory.json",
   "public_configuration_table_count": 2,
-  "verified_table_count": 31
+  "verified_table_count": 31,
+  "primary_text_distribution": "text_inputs/primary/DISTRIBUTION.json"
 }
