@@ -1,0 +1,14 @@
+{
+  "retained_context_sha256": "6d7bb84725e72057c23da303b7d404fbeac6f67b5b38f83a83a526989fcdd460",
+  "acquisition_root_sha256": "8af017cafb050c91a5e448aabbbc7ddf0ef439ecbe77b2d4a174a00267fc563c",
+  "source_doi": "10.64898/2026.10.19.26365670",
+  "source_version": "1",
+  "pmcid": "PMC13738843",
+  "preprint_api_sha256": "26b243de40ae6f181bf41f34a747307506c72cc0f15ad18bd73645d514545bd8",
+  "pmc_xml_sha256": "1b79bd1402807d61cc4da30dff3746907e432e0ba821f39f8da19cc9e4c49c3d",
+  "source_words_inserted": false,
+  "literal_changes_punctuation_or_whitespace_only": true,
+  "exact_original_text_recovered": true,
+  "source_text_redistributed": false,
+  "keywords_basis": "Linked PMC article keyword metadata; exact source hashes required."
+}

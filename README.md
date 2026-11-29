@@ -146,3 +146,9 @@ scope restores 252 responses and checks all 504 Faithfulness/AR values and
 22 printed metric cells from acquired text. It preserves the separate main
 development scope and uses configuration-bound scoring functions, not current
 defaults. This diagnostic set is not a new independent benchmark.
+
+For Supplement Table 24, documentation/NEW_QUESTION_TEXT_RESCORING.md provides
+the public acquisition and scoring commands for 32 questions across four
+conditions (128 responses). Original selected-context logs bind every answer
+to its evidence. The scorer retains misroutes, recomputes six metric fields
+per response, and verifies all eight table rows and 24 paired intervals.

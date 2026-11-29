@@ -254,10 +254,10 @@
     {
       "id": "supplement_table_24",
       "label": "tab:new-question-diagnostic",
-      "verification_level": "numeric_aggregation",
+      "verification_level": "text_scoring_and_statistics",
       "input_scope": "new_question_diagnostic",
-      "detail": "Retained diagnostic counts and numerical cells are verified.",
-      "remaining": "Independent public text-scoring coverage needs its own source audit."
+      "detail": "128 condition responses over 32 questions; 768 metric comparisons, eight table rows and 24 paired intervals verified from exact text.",
+      "remaining": ""
     },
     {
       "id": "supplement_table_25",

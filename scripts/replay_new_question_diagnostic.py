@@ -15,10 +15,18 @@ def read(path):
     return json.loads(path.read_text(encoding='utf-8'))
 
 
-def verify(root):
+def verify(root, *, rescored_rows=None, abs_tol=1e-12):
     folder = root / 'evidence/new_question'
     bank, result = read(folder / 'bank.json'), read(folder / 'result.json')
-    rows = [json.loads(line) for line in (folder / 'outputs.jsonl').read_text(encoding='utf-8').splitlines() if line.strip()]
+    retained = [json.loads(line) for line in (folder / 'outputs.jsonl').read_text(encoding='utf-8').splitlines() if line.strip()]
+    rows = retained if rescored_rows is None else rescored_rows
+    if rescored_rows is not None:
+        identity = lambda r: (r['example_id'], r['configuration'], r['condition'])
+        originals = {identity(r): r for r in retained}
+        for row in rows:
+            original = originals[identity(row)]
+            if {k: v for k, v in row.items() if k != 'scores'} != {k: v for k, v in original.items() if k != 'scores'}:
+                raise AssertionError('Retained diagnostic metadata changed')
     checks = []
 
     def check(label, value):
@@ -27,7 +35,7 @@ def verify(root):
         checks.append(label)
 
     def near(label, x, y):
-        check(label, math.isclose(float(x), float(y), abs_tol=1e-12, rel_tol=0))
+        check(label, math.isclose(float(x), float(y), abs_tol=abs_tol, rel_tol=0))
 
     check('32 questions', len(bank) == 32)
     check('distinct designated sources', len({q['source_group'] for q in bank}) == 32)
@@ -97,7 +105,9 @@ def verify(root):
     return {'passed': True, 'check_count': len(checks), 'questions': len(bank), 'condition_records': len(rows),
             'table_rows': len(result['cells']), 'paired_intervals': total_intervals,
             'resamples_per_interval': 2000, 'paired_results': paired_results,
-            'scope': 'Saved scores and paired-statistic replay; no new metric scoring or scientific validation.'}
+            'scope': ('Recomputed text metrics and paired statistics; retained route/source diagnostics, no fresh inference.'
+                      if rescored_rows is not None else
+                      'Saved scores and paired-statistic replay; no new metric scoring or scientific validation.')}
 
 
 if __name__ == '__main__':

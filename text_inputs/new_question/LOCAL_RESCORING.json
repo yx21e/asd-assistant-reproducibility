@@ -1,0 +1,37 @@
+{
+  "new_question_text_replay_complete": true,
+  "available_checks_passed": true,
+  "records": 128,
+  "questions": 32,
+  "conditions_per_question": 4,
+  "original_context_logs": true,
+  "selected_contexts": 209,
+  "metric_comparisons": 768,
+  "max_abs_difference": {
+    "faithfulness": 5.364418032005602e-08,
+    "ar": 1.7881393432617188e-07,
+    "ar_without_question_lead": 2.384185791015625e-07,
+    "equal_unit_faithfulness": 5.960464477539063e-08,
+    "G": 0.0,
+    "S": 1.1920928955078125e-07
+  },
+  "metrics": [
+    "faithfulness",
+    "ar",
+    "ar_without_question_lead",
+    "equal_unit_faithfulness",
+    "G",
+    "S"
+  ],
+  "tolerance": 1e-06,
+  "failures": [],
+  "device": "cuda",
+  "table_rows": 8,
+  "printed_metric_cells_verified": 16,
+  "paired_intervals": 24,
+  "statistic_checks": 305,
+  "route_mismatch_records_retained": 48,
+  "fresh_inference": false,
+  "paid_api_calls": 0,
+  "full_paper_complete": false
+}

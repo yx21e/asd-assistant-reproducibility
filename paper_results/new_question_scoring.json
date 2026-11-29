@@ -1,0 +1,49 @@
+{
+  "records": 128,
+  "questions": 32,
+  "configurations": 8,
+  "original_selected_context_logs": true,
+  "scorer_bindings": [
+    {
+      "file": "code_inspection/evaluate_paper_style.py",
+      "sha256": "f3f1c0c683ba9b22489cb360c510a4d6c4a82009df3fb0dcdfcac5f7ae8c248c"
+    },
+    {
+      "file": "code_inspection/autism_gpt_mvp.py",
+      "sha256": "95547021d7989deb9f8c7ddf2476e635ee7340d65d8bba4b7445b8b58794b083"
+    },
+    {
+      "file": "code_inspection/evaluate_autism_gpt.py",
+      "sha256": "a854e2a74a2516d7bbe6b599c9e36764fd05fd58af8f768ab4ceb733fb2dc800"
+    },
+    {
+      "file": "code_inspection/evaluate_task3_realistic.py",
+      "sha256": "a1a6b65a0e748b3d00e1902487aa4273ce50971e3c5f5332217c98b7ffa27242"
+    },
+    {
+      "file": "code_inspection/gene_registry.py",
+      "sha256": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc"
+    },
+    {
+      "file": "code_inspection/task3_topic_rules.py",
+      "sha256": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+    },
+    {
+      "file": "code_inspection/retained_score_answer.py",
+      "sha256": "cc61f2804aadc60487e6f683cb030e76d572b9a9584b2d1a8340af6be698a3dc",
+      "original_source_sha256": "c1eeb4755f432b1c9fa842ffe1b071c24a52edf640c415d98d809717e242f271",
+      "function_ast_identical": true
+    }
+  ],
+  "model_manifest": "paper_results/text_scoring_model.json",
+  "metrics": [
+    "faithfulness",
+    "ar",
+    "ar_without_question_lead",
+    "equal_unit_faithfulness",
+    "G",
+    "S"
+  ],
+  "score_task": "intended_task_including_misroutes",
+  "full_paper_complete": false
+}

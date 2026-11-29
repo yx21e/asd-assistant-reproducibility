@@ -103,6 +103,27 @@ def candidates(article):
     return suffixes
 
 
+def preprint_with_pmc_keywords(record, versions_raw, pmc_raw):
+    """Render an explicitly versioned preprint with its linked keyword metadata."""
+    data = json.loads(versions_raw)
+    matches = [r for r in data.get('collection', [])
+               if r.get('doi') == record['source_doi'] and str(r.get('version')) == str(record['source_version'])]
+    require(len(matches) == 1, 'Missing or ambiguous preprint version')
+    root = ET.fromstring(pmc_raw)
+    article = root if root.tag == 'article' else root.find('article')
+    require(article is not None, 'Missing linked PMC article')
+    identifiers = article.findall('./front/article-meta/article-id')
+    require(record['primary_pmid'] in [n.text for n in identifiers if n.get('pub-id-type') == 'pmid'],
+            'Preprint PMID linkage mismatch')
+    require(record['source_doi'] in [n.text for n in identifiers if n.get('pub-id-type') == 'doi'],
+            'Preprint DOI linkage mismatch')
+    keywords = [''.join(n.itertext()) for n in article.findall('./front/article-meta/kwd-group/kwd')]
+    require(keywords and all(isinstance(matches[0].get(k), str) for k in ('title', 'abstract')),
+            'Missing preprint text or keyword metadata')
+    return ('{PMID: ' + record['primary_pmid'] + '} Title: ' + matches[0]['title'] +
+            '. Abstract: ' + matches[0]['abstract'] + ' Keywords: ' + ', '.join(keywords) + '.')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--inputs', type=Path, required=True)
@@ -209,6 +230,39 @@ def main():
                 if hash_text(text) == identifier:
                     contexts[identifier] = {'context_sha256': identifier, 'text': text,
                                             'local_acquisition_only': True, 'pmid': pmid, 'pmcid': pmcid}
+    for identifier, row in expected.items():
+        if identifier in contexts or row['acquisition_recipe'] != 'medrxiv_pmc_title_abstract':
+            continue
+        doi, pmcid = row['source_doi'], row['pmcid']
+        require(re.fullmatch(r'10\.[0-9]{4,9}/[A-Za-z0-9._/-]+', doi) is not None, 'Invalid source DOI')
+        require(re.fullmatch(r'PMC[0-9]+', pmcid) is not None, 'Invalid linked PMC identifier')
+        downloads = [
+            ('medrxiv_' + hashlib.sha256(doi.encode()).hexdigest()[:16] + '.json',
+             'https://api.medrxiv.org/details/medrxiv/' + urllib.parse.quote(doi, safe='/')),
+            (pmcid + '.xml', 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=' + pmcid[3:])]
+        payloads = []
+        for filename, url in downloads:
+            cached = args.xml_cache / filename if args.xml_cache else None
+            if cached and cached.is_file():
+                raw = cached.read_bytes()
+                requests.append({'cached_file': filename, 'sha256': hashlib.sha256(raw).hexdigest()})
+            elif args.allow_network:
+                request = urllib.request.Request(url, headers={'User-Agent': 'ASD-Assistant-evidence-replay/1.0'})
+                with urllib.request.urlopen(request, timeout=90) as response:
+                    raw = response.read()
+                (cache / filename).write_bytes(raw)
+                requests.append({'url': url, 'sha256': hashlib.sha256(raw).hexdigest()})
+                time.sleep(.4)
+            else:
+                payloads = []
+                break
+            payloads.append(raw)
+        if len(payloads) == 2:
+            text = preprint_with_pmc_keywords(row, *payloads)
+            if hash_text(text) == identifier:
+                contexts[identifier] = {'context_sha256': identifier, 'text': text,
+                                        'local_acquisition_only': True, 'pmid': row['primary_pmid'],
+                                        'source_doi': doi, 'source_version': row['source_version']}
     for name in ('answers.json.gz', 'queries.json.gz'):
         (args.out / name).write_bytes((args.inputs / name).read_bytes())
     for optional in ('query_recipes.json.gz', 'context_recipes.json.gz', 'bibliography.json.gz'):
