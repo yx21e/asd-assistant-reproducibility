@@ -1,0 +1,29 @@
+{
+  "external_synthesis_text_replay_complete": true,
+  "available_checks_passed": true,
+  "responses": 650,
+  "questions": 130,
+  "selected_contexts": 405,
+  "metric_comparisons": 2600,
+  "diagnostic_comparisons": 1300,
+  "max_abs_difference": {
+    "reference_support_proxy": 0.0,
+    "ar_frozen_question_lead": 0.0,
+    "ar_without_question_lead": 0.0,
+    "equal_unit_support_proxy": 0.0
+  },
+  "tolerance": 1e-06,
+  "failures": [],
+  "table_rows": 10,
+  "printed_metric_cells_verified": 30,
+  "paired_contrasts": 32,
+  "bootstrap_intervals": 64,
+  "statistical_checks": 262,
+  "device": "cuda",
+  "structured_external_text_replay_complete": false,
+  "original_external_request_recovery_complete": false,
+  "missing_original_prompt_pairs": 398,
+  "new_answers": 0,
+  "paid_api_calls": 0,
+  "full_paper_complete": false
+}

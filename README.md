@@ -152,3 +152,12 @@ the public acquisition and scoring commands for 32 questions across four
 conditions (128 responses). Original selected-context logs bind every answer
 to its evidence. The scorer retains misroutes, recomputes six metric fields
 per response, and verifies all eight table rows and 24 paired intervals.
+
+For Supplement Table 29, documentation/EXTERNAL_DIRECT_TEXT_RESCORING.md
+provides text rescoring of 650 synthesis responses over 130 questions. The
+four diagnostics generate all ten table rows and 64 paired intervals from
+computed scores. External answers are scored against retrospective local
+reference contexts, not contexts supplied to those providers during generation.
+The separate request index preserves 362 saved system/user prompt pairs and
+explicitly identifies 398 missing pairs. It does not claim complete original
+HTTP payloads, external Task 1 text replay or fresh inference.

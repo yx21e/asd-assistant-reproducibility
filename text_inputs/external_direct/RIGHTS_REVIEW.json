@@ -1,0 +1,8 @@
+{
+  "new_source_prose_distributed": false,
+  "new_numeric_sources_distributed": false,
+  "reused_permissions": "Exact unchanged reviewed matched sources and acquisition-only source-offset recipes.",
+  "answer_quote_screen": "12-token overlap across all acquired matched evidence; not a guarantee against unknown sources.",
+  "request_review": "Recorded project-authored biomedical task instructions and queries; no local retrieval evidence included.",
+  "missing_requests_filled": false
+}

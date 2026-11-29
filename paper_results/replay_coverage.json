@@ -161,7 +161,7 @@
       "verification_level": "record_identity_counts",
       "input_scope": "external_direct_answer",
       "detail": "Coverage/denominator counts are checked from retained records.",
-      "remaining": "398 original direct-answer requests remain unavailable."
+      "remaining": "398 saved system/user prompt pairs remain unavailable; available pairs do not certify complete HTTP payloads."
     },
     {
       "id": "supplement_table_14",
@@ -294,10 +294,10 @@
     {
       "id": "supplement_table_29",
       "label": "tab:external-baselines-numeric",
-      "verification_level": "numeric_aggregation",
+      "verification_level": "text_scoring_and_statistics",
       "input_scope": "external_direct_answer",
-      "detail": "The numerical external direct-answer comparison is replayed.",
-      "remaining": "Local text rescoring is not yet a complete public input/request-recovery proof."
+      "detail": "650 synthesis responses; 2600 metric and 1300 diagnostic comparisons, 30 printed metric cells and 64 paired intervals verified from exact text.",
+      "remaining": "398 saved system/user prompt pairs remain unavailable across the external record index; text rescoring is not original generation replay."
     }
   ]
 }

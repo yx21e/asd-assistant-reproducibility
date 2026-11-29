@@ -119,7 +119,8 @@ def run(root, out, render=False, tests=True):
                 ('settings_text_distribution',[str(root/'scripts/verify_settings_release.py')]),
                 ('synthesis_bank_distribution',[str(root/'scripts/verify_bank_release.py')]),
                 ('additional_development_distribution',[str(root/'scripts/verify_additional_development_release.py')]),
-                ('new_question_distribution',[str(root/'scripts/verify_new_question_release.py')])]
+                ('new_question_distribution',[str(root/'scripts/verify_new_question_release.py')]),
+                ('external_direct_distribution',[str(root/'scripts/verify_external_direct_release.py')])]
     if tests:
         commands.extend([
             ('source_bound_tests',['-m','unittest','discover','-s',str(root/'prospective_20261126/tests'),'-v']),

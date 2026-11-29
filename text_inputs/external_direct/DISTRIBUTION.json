@@ -1,0 +1,19 @@
+{
+  "responses": 650,
+  "questions": 130,
+  "task_counts": {
+    "task2": 300,
+    "task3": 350
+  },
+  "selected_contexts": 405,
+  "acquisition_roots": 474,
+  "distributed_roots": 120,
+  "source_offset_answers": 149,
+  "direct_answers": 501,
+  "original_requests_present": 362,
+  "original_requests_missing": 398,
+  "all_local_reference_inputs_equal_verified_matched_inputs": true,
+  "full_paper_complete": false,
+  "new_answers": 0,
+  "paid_api_calls": 0
+}
