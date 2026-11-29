@@ -24,8 +24,12 @@ Copied spans instead have exact source-offset reconstruction recipes. These
 recipes contain positions and case transformations, not the source passage.
 Once exact evidence is obtained locally, the scorer reconstructs the original
 answer and checks its hash before scoring. It does not generate another answer.
-contexts.json.gz contains cleared excerpts with article-specific attribution
-and license URLs. evidence_index.json.gz accounts for every required context.
+contexts.json.gz contains 59 cleared excerpts with article-specific attribution
+and license URLs, plus 27 project-generated numerical evidence templates.
+The templates were matched to exact index rows and a fixed numeric grammar;
+they contain no article prose or OMIM entry text. INPUT_REVIEW_EXTENSION.json
+records this separate content/provenance check. evidence_index.json.gz accounts
+for every required context.
 
 Source review requires an explicit CC BY or CC0 article license, matching PMID,
 and title/abstract provenance. Other licenses are not automatically rejected
@@ -44,21 +48,26 @@ is included in the release.
 
     python -B scripts/acquire_primary_evidence.py --inputs text_inputs/primary --out local_inputs --allow-network
 
-The command downloads PubMed abstracts to the chosen local directory, applies
-recorded context-format variants, and accepts a result only when its SHA256
-matches the retained context. It does not distribute those downloaded files.
+The command downloads PubMed records to the chosen local directory and fetches
+PMC XML for one explicitly mapped abstract. It applies recorded context-format
+variants and accepts a result only when its SHA256 matches the retained context.
+It does not distribute those downloaded files. Frozen keyword/category metadata
+for two records is separate from their locally acquired article prose.
 Changed or unavailable abstracts, supplemental passages and composite contexts
 remain listed as missing. Existing legally obtained contexts can instead be
 supplied through --additional-contexts (a JSON gzip list of text/hash records).
 The scorer can reconstruct held quoted spans after their exact source contexts
 have been acquired; any remaining missing context still prevents that row.
 
-The acquisition check restored 537 of 651 exact contexts and successfully
-rescored 1,060 of 1,416 records (8,480 metric comparisons). The 114 unresolved
-contexts comprise 56 composite/source-mapping cases and 58 PubMed-formatted
-contexts not exactly recovered by the current acquisition recipes. These
-affect 356 response records. This is an access/reconstruction gap, not a
-score mismatch. ACQUISITION_VERIFICATION.json contains the exact identifiers.
+The acquisition check restored all 651 exact contexts without a private context
+import. All 147 questions and 2,832 raw/final answer strings match the retained
+inputs exactly. Disjoint text-scoring checks cover all 1,416 response records
+and 11,328 metric comparisons with no mismatch at tolerance 1e-6. The evaluator,
+encoder revision and expected numerical results are unchanged.
+ACQUISITION_VERIFICATION.json records the source requests and verification scope.
+This completes primary saved-answer Faithfulness/AR rescoring access, not every
+experiment's raw-text scoring or fresh model execution. Future source changes
+remain detectable: a similar or edited source never substitutes for an exact one.
 
 ## Run exact scoring
 

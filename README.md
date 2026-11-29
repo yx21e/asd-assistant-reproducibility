@@ -102,3 +102,9 @@ only source-reviewed excerpts and authorized model outputs that pass the
 documented copied-text screen. Its DISTRIBUTION.json states exact availability.
 Other evidence is represented by identifiers, hashes and a local acquisition
 tool. No absent answer or changed source is silently replaced to force a pass.
+
+The verified acquisition run restores all 651 primary contexts. Together with
+the released answer/query recipes, this enables exact text rescoring of all
+1,416 primary response records without importing private evidence. All 11,328
+metric comparisons passed. Other experiment text scopes, citation-metric raw
+inputs and fresh execution remain separate completion requirements.

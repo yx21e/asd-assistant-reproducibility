@@ -1,0 +1,253 @@
+{
+  "project_template_contexts": [
+    {
+      "context_sha256": "8afe37477f2003fad536217855afed948716327faeb4a4e874068233069d8b7e",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_BCL11A",
+      "index": "task2",
+      "row_sha256": "e795bb45e45c020dca4ceed85d9242d7b2e8ada57a47ed0ae22ad3a368e554df",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "e3df59b96ab7e8bd3cd52bb797d1faa7f7d8a6f8ac816504f81336e3c558b2da",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_BCL11A",
+      "index": "task1",
+      "row_sha256": "7eea442d8313ef485a77b55900d8d1572b5a6e77daf8be64cb77beaa06a4365e",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "cfeb389c5558551c1026410278c09d7527b0da702fa1908ce7527ad8f292a466",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_PTEN",
+      "index": "task1",
+      "row_sha256": "174d2d90cd17cba485e2f73e376154fb61707017c39ead5ac478cb6eed7eaa3f",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "92365f77f76377273fda1cc8274f401315f45f1149492e5c720ccf7617bf10f0",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_PTEN",
+      "index": "task2",
+      "row_sha256": "00167ccbff592558ddf159bc6dfaa253c9a26f1056fdf544d16add9bbd48ed8a",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "d20a0e478122cae98d6a84fa42ac08da71e7c33b9b2373fd9e3cab8ce99362b6",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_FMR1",
+      "index": "task2",
+      "row_sha256": "1ed56884ffff7839fddfa1d81ceb211d0f912934bcf7e1c8ba9cb2ec40958b81",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "8ac83581f05e1bb7360731e1d610c14ac3e1920e8c2c32df0a186a5f7f4eca43",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_FMR1",
+      "index": "task1",
+      "row_sha256": "9cb6728342839a96ae66a5779cba41d13db151ae2c4631a475bad631d07b9532",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "1c272a42717cc5ded2a370642f722cc1ec9f23f130e0b2a93e8338ac3ecc60b0",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_CACNA1A",
+      "index": "task2",
+      "row_sha256": "000d1ea6640bf14372d0869bd18d86beb7911cabcdda7d85bedc6378dd4e4598",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "9c6381e602df13b91a6ae22755c9eefd58d7d1538c6fb2fac193126cb31d4f7c",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_CACNA1A",
+      "index": "task1",
+      "row_sha256": "dc3d9d12ac07aa271255f241402345166d56800d180ce5011289e739f07f0297",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "8726abefccbbc0f7facc13dbe1b4b06a856ff358f453cf67c47c039d281556d5",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_SHANK3",
+      "index": "task2",
+      "row_sha256": "10b12b11f54881a3925d59aba460aae50200704cce95f62868139af59a009534",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "79f76351c1851fff8d8b2acb4f260db63835d087f5edb1e3ab2f608bad29c6f8",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_SHANK3",
+      "index": "task1",
+      "row_sha256": "74b2a9c91ae95c6537478cb6b0275ea348d8e3837f92177db653e68221a6695b",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "78d165cc162893dd16cff3128bb129585bef7429cdc45ed8f80b4b2c345d83a7",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_RERE",
+      "index": "task2",
+      "row_sha256": "86ce4ad1b077ad8d577ef28ff7bb403dd7692086ec12b8fe3da34f4ea918444b",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "58787128a8ffbb617b100d2b6da82031db55059c3070c52167ef7f492e0b1870",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_RERE",
+      "index": "task1",
+      "row_sha256": "1be05d5e27b1aa8141390c583ebb09b26d11dd8fd7125c7b2f45aa0ae18b9a8a",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "209558f16764dc84cc71054a51097060962239bc761459bb185f17c67d764209",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_UBE3A",
+      "index": "task2",
+      "row_sha256": "f454e9a3a556f96e73484033cd3ed3ad4075ea779b6585b130839e117adddec2",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "f306d0d9369e28307ebaaf5201d848d53553c27f4b64dd6e741d2a8e53ff52e6",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_UBE3A",
+      "index": "task1",
+      "row_sha256": "281fc8b20d62cdd2268e8eda0a56352efe115dc6c74d9b2948838d59573981d1",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "4102634261d54f266144dd90ff0ae84c73d19579ef78ee45a90252669bd2cdfd",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_TTN",
+      "index": "task1",
+      "row_sha256": "64cb6b0063d4887b0dbd95d51d114228fdc52e7ff98172e4b55ffcfa3b31f58a",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "65503b92504995352bc55039af52b14cfc2caf88bc1b4c070b16ed4ae72e962b",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_DYRK1A",
+      "index": "task2",
+      "row_sha256": "2484c3a525f719a84feeb2d370e603ba9781005a5550fd8704b6082bee2d157f",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "f3e23b305327cb1cc0b16ab80326cac92e5f34eda142a1d1038bb17fb9ae648b",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_DYRK1A",
+      "index": "task1",
+      "row_sha256": "9bf7b940b5a5992dce576eed0c3c6c10c9ce82c7e388bf460997405fd05dd38c",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "ea61348fa527ca165e005d09d221c499de06fe9b3fccb536bffc1c96424847df",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_KAT6A",
+      "index": "task1",
+      "row_sha256": "3b7cec162b4d164e49cf3596fe10f4f8e12d2ab858912e41c2f2e183a79eade0",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "498a371a5ab4b13769f5557f34fce6554991154c595230eedda9767abe8690e3",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_ARID1B",
+      "index": "task2",
+      "row_sha256": "ff6ee1e229fd2bb9994e0d23453596f5aeb3e5cb52c85a2b26ed9b1401467c10",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "9506e05d9f2e40304ab0ffc3cff489722d90d4f725ce9384af5d099a377f1f2e",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_ARID1B",
+      "index": "task1",
+      "row_sha256": "82050070895eeb64130d4b0511ace295fe6c49e95e297686950184be007259d0",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "a849ec4be730ba108b8cb1305937cda81b1b42c18d5c3b431f3c127e985d24a7",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_CHD3",
+      "index": "task1",
+      "row_sha256": "a65baf788b251394fc12d0421bca2bff4c37080730809582fe79998363567cd0",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "4e0752a2f2b333a7945cb54dff3d14b26defe1be395b1110e7e160366194c821",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_NF1",
+      "index": "task2",
+      "row_sha256": "ccf28eafe52043ddf18b33908f44a7098c667a88be7daec7fb2ed8d8da7e221f",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "32f4a6128624592eb182c2e4906453570d6b496227188a831644c3bacdfe63ff",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_NF1",
+      "index": "task1",
+      "row_sha256": "1a880995a06b2080f2e29cbd7f4ab62c8e3906ce65cb9e119266e143bdb6af59",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "7d7d10a0892902171465dc23876a9dab122c74642dac1f2bc9a90394fa37ed11",
+      "source_kind": "association_numeric_template",
+      "doc_id": "task2_summary_SETD5",
+      "index": "task2",
+      "row_sha256": "f269943a8452c3bc398167aad77d1be016c0e4d59a2a653ea5313562d6d8b93c",
+      "file_sha256": "190d4813e1b9b25711d02965da2e62dd37aa928af648e7a72f412bf9aa1503a1"
+    },
+    {
+      "context_sha256": "8c77e1ec8dc4d5ee23a5b337f73ac3980e7bcf71472939c4b25aafa9bd617f66",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_SETD5",
+      "index": "task1",
+      "row_sha256": "326011ba04ea530db227bbcad3a6a19a26d02f1fc87fe0a706484116c53f7382",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "4c1b8b39054c41cebeccfb63031744981ca4671e9dd7b49023274470e7574145",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_MBD5",
+      "index": "task1",
+      "row_sha256": "89db90db4f7df860361934e24357b93b1f01e2c5ca62146caa4d16b86117e653",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    },
+    {
+      "context_sha256": "a928d9b30615df18fe24fb076eb9cfea30257c7aa1264325faf1d1380b97bf69",
+      "source_kind": "gene_numeric_template",
+      "doc_id": "task1_PCCB",
+      "index": "task1",
+      "row_sha256": "f485a676973546679074620abe207430fb3dc350fd559190fb2bcd47e4f1178e",
+      "file_sha256": "d563238b3515a60922d10135ba108454563e624674b3b6d23ec9eb3639eb4d66"
+    }
+  ],
+  "licensed_excerpt_added": {
+    "pmid": "39633007",
+    "context_sha256": "42507dbacb95b0191d319f119dcb7ebbbd20251fe06cf0a99ea6b301990ef4eb",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "source_xml_sha256": "88f4851479d678b9301160ed8a78642db9f40e63deed1fb1163bbea441eaf885"
+  },
+  "local_acquisition_metadata": [
+    {
+      "pmid": "41809613",
+      "context_sha256": "6a5b018c67af031cbe6828515c1ac4eeb5564503958b6241c07b4d9ffe952fec",
+      "published": "Frozen keyword/indexing category labels only, not title/abstract prose.",
+      "source_text_redistributed": false,
+      "metadata_sha256": "f9a046cdb8ba1357ed2abd03308f7cf403c6f6d463896e5c8a0f4318b65d3f8f",
+      "license": [
+        "https://creativecommons.org/licenses/by-nd/4.0/"
+      ]
+    },
+    {
+      "pmid": "41520112",
+      "context_sha256": "98f7c0c77bd3b3abcf13e34e70672f9d709023ec203f4a3881f8a433870fabb9",
+      "published": "Frozen keyword/indexing category labels only, not title/abstract prose.",
+      "source_text_redistributed": false,
+      "metadata_sha256": "38e507d2e9ae37756a74ab212d3ce12adc9f09966d9826a807a48b172893eca0",
+      "license": [
+        "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      ]
+    }
+  ],
+  "new_redistributed_contexts": 28,
+  "restrictive_license_prose_redistributed": false,
+  "restricted_database_text_included": false,
+  "review_scope": "Exact index-origin and fixed numeric grammar for project templates; article identity, title/abstract match and CC BY attribution for the excerpt; source acquisition only for ND/NC-ND articles."
+}

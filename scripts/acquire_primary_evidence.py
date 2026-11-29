@@ -1,12 +1,14 @@
-"""Acquire abstracts locally and accept only exact retained context hashes.
+"""Acquire evidence locally and accept only exact retained context hashes.
 
-No article full text is downloaded. Retrieved abstracts are never committed by
-this tool. Source terms remain applicable; retrieval is not redistribution
-permission. Missing and changed sources remain missing, never substituted.
+PubMed records and, for an explicitly identified context, PMC article XML are
+downloaded locally. Downloaded source files are not distributed by this tool.
+Source terms remain applicable; retrieval is not redistribution permission.
+Missing and changed sources remain missing, never substituted.
 """
 import argparse
 import gzip
 import hashlib
+import itertools
 import json
 import re
 import time
@@ -26,6 +28,22 @@ def hash_text(text):
     return hashlib.sha256(text.encode('utf-8')).hexdigest()
 
 
+def pmc_abstracts(raw, pmid):
+    root = ET.fromstring(raw)
+    article = root if root.tag == 'article' else root.find('article')
+    if article is None:
+        return set()
+    identifiers = [n.text for n in article.findall('./front/article-meta/article-id')
+                   if n.get('pub-id-type') == 'pmid']
+    require(pmid in identifiers, 'PMC article PMID mismatch')
+    result = set()
+    for abstract in article.findall('./front/article-meta/abstract'):
+        for separator in ('', ' '):
+            parts = [separator.join(n.itertext()) for n in abstract.findall('.//p')]
+            result.add(re.sub(r'\s+', ' ', ' '.join(parts)).strip())
+    return result - {''}
+
+
 def candidates(article):
     title = article.find('./MedlineCitation/Article/ArticleTitle')
     abstracts = article.findall('./MedlineCitation/Article/Abstract/AbstractText')
@@ -34,18 +52,36 @@ def candidates(article):
     def norm(text):
         return re.sub(r'\s+', ' ', text).strip()
     titles = {norm(separator.join(title.itertext())) for separator in ('', ' ')}
+    # Exact replay also supports direct-node text used by source renderers.
+    # The expected SHA256, not semantic similarity, determines acceptance.
+    titles.add(norm(title.text or ''))
     bodies = set()
-    for separator in ('', ' '):
-        pieces = [norm(separator.join(part.itertext())) for part in abstracts]
-        for delimiter in (' ', '\n'):
-            bodies.add(norm(delimiter.join(pieces)))
-            bodies.add(norm(delimiter.join((part.get('Label') + ': ' if part.get('Label') else '') + text
-                                          for part, text in zip(abstracts, pieces))))
+    for parts in (abstracts, article.findall('.//AbstractText')):
+        for separator in ('', ' '):
+            pieces = [norm(separator.join(part.itertext())) for part in parts]
+            for delimiter in (' ', '\n'):
+                bodies.add(norm(delimiter.join(pieces)))
+                bodies.add(norm(delimiter.join((part.get('Label') + ': ' if part.get('Label') else '') + text
+                                              for part, text in zip(parts, pieces))))
     author_keywords = [norm(''.join(n.itertext())) for n in article.findall('./MedlineCitation/KeywordList/Keyword')]
     mesh = [norm(''.join(n.itertext())) for n in article.findall('./MedlineCitation/MeshHeadingList/MeshHeading/DescriptorName')]
     publication_types = [norm(''.join(n.itertext())) for n in article.findall('./MedlineCitation/Article/PublicationTypeList/PublicationType')]
+    # PubMed may append indexing classifications after the evidence collection.
+    # Only a byte-identical retained context can select a classification subset.
+    type_variants = {'; '.join(publication_types)}
+    if len(publication_types) <= 8:
+        type_variants.update('; '.join(items) for size in range(1, len(publication_types) + 1)
+                             for items in itertools.combinations(publication_types, size))
     keyword_variants = {'; '.join(author_keywords + mesh), '; '.join(author_keywords), '; '.join(mesh),
                         ', '.join((author_keywords + mesh)[:20]), ''}
+    for words in (author_keywords + mesh, author_keywords, mesh):
+        keyword_variants.add('; '.join(dict.fromkeys(words)))
+        seen, deduplicated = set(), []
+        for word in words:
+            if word.casefold() not in seen:
+                seen.add(word.casefold())
+                deduplicated.append(word)
+        keyword_variants.add('; '.join(deduplicated))
     suffixes = set()
     for title_text in titles:
         for abstract in bodies:
@@ -61,8 +97,9 @@ def candidates(article):
                         if include_mesh and mesh:
                             extended += ' MeSH terms: ' + '; '.join(mesh) + '.'
                         suffixes.add(extended)
-                        if publication_types:
-                            suffixes.add(extended + ' Publication types: ' + '; '.join(publication_types) + '.')
+                        for types in type_variants:
+                            if types:
+                                suffixes.add(extended + ' Publication types: ' + types + '.')
     return suffixes
 
 
@@ -72,6 +109,7 @@ def main():
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--allow-network', action='store_true')
     parser.add_argument('--additional-contexts', type=Path)
+    parser.add_argument('--xml-cache', type=Path, help='Reuse locally acquired PubMed XML; exact hashes are still required')
     args = parser.parse_args()
     require(not args.out.exists(), 'Use a new output directory')
     index = load(args.inputs / 'evidence_index.json.gz')
@@ -90,6 +128,44 @@ def main():
     missing = [r for key, r in expected.items() if key not in contexts and r['acquisition_recipe'] == 'pubmed_title_abstract']
     pmids = sorted({r['primary_pmid'] for r in missing})
     requests = []
+    prefixes = {}
+    articles = {}
+    for row in expected.values():
+        if row.get('primary_pmid'):
+            pmid = row['primary_pmid']
+            prefix = row.get('context_prefix', '{PMID: ' + pmid + '} ')
+            require(prefix.startswith('{PMID: ' + pmid + '}'), 'Context prefix PMID mismatch')
+            prefixes.setdefault(pmid, set()).add(prefix)
+
+    def consume(raw):
+        for article in ET.fromstring(raw).findall('PubmedArticle'):
+            pmid = article.findtext('./MedlineCitation/PMID')
+            if pmid not in prefixes:
+                continue
+            articles[pmid] = article
+            suffixes = candidates(article)
+            for row in expected.values():
+                if row.get('primary_pmid') == pmid and row.get('metadata_suffix'):
+                    metadata = row['metadata_suffix']
+                    require(metadata.startswith('. Keywords: ') and 'Abstract:' not in metadata,
+                            'Invalid frozen indexing metadata')
+                    suffixes.update(s.split('. Keywords: ', 1)[0] + metadata
+                                    for s in tuple(suffixes) if '. Keywords: ' in s)
+            for suffix in suffixes:
+                for prefix in prefixes[pmid]:
+                    text = prefix + 'Title: ' + suffix
+                    identifier = hash_text(text)
+                    if identifier in expected and expected[identifier].get('primary_pmid') == pmid:
+                        contexts[identifier] = {'context_sha256': identifier, 'text': text,
+                                                'local_acquisition_only': True, 'pmid': pmid}
+
+    if args.xml_cache:
+        for path in sorted(args.xml_cache.glob('*.xml')):
+            raw = path.read_bytes()
+            consume(raw)
+            requests.append({'cached_file': path.name, 'sha256': hashlib.sha256(raw).hexdigest()})
+    missing = [r for key, r in expected.items() if key not in contexts and r['acquisition_recipe'] == 'pubmed_title_abstract']
+    pmids = sorted({r['primary_pmid'] for r in missing})
     if args.allow_network:
         for offset in range(0, len(pmids), 100):
             batch = pmids[offset:offset+100]
@@ -100,15 +176,39 @@ def main():
                 raw = response.read()
             (cache / (str(offset) + '.xml')).write_bytes(raw)
             requests.append({'url': url, 'sha256': hashlib.sha256(raw).hexdigest()})
-            for article in ET.fromstring(raw).findall('PubmedArticle'):
-                pmid = article.findtext('./MedlineCitation/PMID')
-                for suffix in candidates(article):
-                    text = '{PMID: ' + pmid + '} Title: ' + suffix
-                    identifier = hash_text(text)
-                    if identifier in expected and expected[identifier].get('primary_pmid') == pmid:
-                        contexts[identifier] = {'context_sha256': identifier, 'text': text,
-                                                'local_acquisition_only': True, 'pmid': pmid}
+            consume(raw)
             time.sleep(.4)
+    for identifier, row in expected.items():
+        if identifier in contexts or not row.get('pmc_abstract_id'):
+            continue
+        pmcid, pmid = row['pmc_abstract_id'], row['primary_pmid']
+        require(re.fullmatch(r'PMC\d+', pmcid) is not None, 'Invalid PMC identifier')
+        raw = None
+        cached = args.xml_cache / (pmcid + '.xml') if args.xml_cache else None
+        if cached and cached.exists():
+            raw = cached.read_bytes()
+            requests.append({'cached_file': cached.name, 'sha256': hashlib.sha256(raw).hexdigest()})
+        elif args.allow_network:
+            url = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=' + pmcid[3:]
+            request = urllib.request.Request(url, headers={'User-Agent': 'ASD-Assistant-evidence-replay/1.0'})
+            with urllib.request.urlopen(request, timeout=90) as response:
+                raw = response.read()
+            (cache / (pmcid + '.xml')).write_bytes(raw)
+            requests.append({'url': url, 'sha256': hashlib.sha256(raw).hexdigest()})
+            time.sleep(.4)
+        if raw is None or pmid not in articles:
+            continue
+        title_node = articles[pmid].find('./MedlineCitation/Article/ArticleTitle')
+        require(title_node is not None, 'Missing source title')
+        titles = {re.sub(r'\s+', ' ', ''.join(title_node.itertext())).strip(),
+                  re.sub(r'\s+', ' ', title_node.text or '').strip()}
+        for body in pmc_abstracts(raw, pmid):
+            for title in titles:
+                text = (row.get('context_prefix', '{PMID: ' + pmid + '} ') + 'Title: ' + title +
+                        '. Abstract: ' + body + row['metadata_suffix'])
+                if hash_text(text) == identifier:
+                    contexts[identifier] = {'context_sha256': identifier, 'text': text,
+                                            'local_acquisition_only': True, 'pmid': pmid, 'pmcid': pmcid}
     for name in ('answers.json.gz', 'queries.json.gz'):
         (args.out / name).write_bytes((args.inputs / name).read_bytes())
     if (args.inputs / 'query_recipes.json.gz').exists():

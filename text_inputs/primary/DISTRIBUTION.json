@@ -3,9 +3,9 @@
   "published_raw_answers": 770,
   "published_final_answers": 703,
   "published_queries": 146,
-  "published_contexts": 58,
+  "published_contexts": 86,
   "total_contexts": 651,
-  "complete_two_stage_records_without_acquisition": 39,
+  "complete_two_stage_records_without_acquisition": 47,
   "held_query_ids": [
     "task3_42865690"
   ],
@@ -14,5 +14,11 @@
   "screening_limit": "A screen of known supplied evidence is not a guarantee against copying from other sources.",
   "withheld_materials_unchanged_locally": true,
   "answer_fields_with_exact_reconstruction": 2832,
-  "query_fields_with_exact_reconstruction": 147
+  "query_fields_with_exact_reconstruction": 147,
+  "project_generated_template_contexts": 27,
+  "article_licensed_contexts": 59,
+  "exact_contexts_verified_after_public_acquisition": 651,
+  "complete_two_stage_records_after_public_acquisition": 1416,
+  "review_extension": "INPUT_REVIEW_EXTENSION.json",
+  "availability_note": "Local acquisition restores all primary text inputs in the recorded verification; source changes are rejected by SHA256."
 }

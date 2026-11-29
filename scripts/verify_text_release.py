@@ -30,6 +30,16 @@ def verify(root):
         require(sum(stage + '_answer' in r for r in answers) == distribution['published_' + stage + '_answers'],
                 'Published answer-field count')
     for r in load('contexts'):
+        if r.get('source_kind') in ('association_numeric_template', 'gene_numeric_template'):
+            review = read(directory / 'INPUT_REVIEW_EXTENSION.json')
+            approved = {item['context_sha256']: item for item in review['project_template_contexts']}
+            require(r['context_sha256'] in approved and approved[r['context_sha256']]['source_kind'] == r['source_kind'],
+                    'Unreviewed project template')
+            require(r.get('third_party_prose_included') is False and r.get('omim_text_included') is False,
+                    'Unreviewed source prose in project template')
+            require(r['text'].endswith(('OMIM note: N/A.', 'OMIM function: N/A.')) and r.get('provenance'),
+                    'Missing template provenance or nonempty OMIM field')
+            continue
         require(bool(re.fullmatch(r'https?://creativecommons\.org/(?:licenses/by/(?:2\.0|2\.5|3\.0|4\.0)|publicdomain/zero/1\.0)/?', r['license_url'])),
                 'Unapproved excerpt license')
         require(all(r.get(k) for k in ('title', 'article_url', 'source_xml_sha256', 'license_checked_utc')), 'Missing attribution')

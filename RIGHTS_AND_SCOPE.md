@@ -12,6 +12,12 @@ evidence excerpts. The primary text subset includes source-cleared excerpts
 under the article-specific licenses and attribution in each record. Output
 fields with long exact overlap against unreviewed supplied evidence are held
 by a conservative automatic screen. See text_inputs/primary/DISTRIBUTION.json.
+The reviewed extension also includes 27 project-generated numerical templates
+verified against exact index rows, with no article prose or OMIM entry text.
+One additional CC BY excerpt includes its source identity and attribution.
+Two more restrictive article licenses remain acquisition-only: their article
+prose is not redistributed. Frozen keyword/category metadata and the content
+review are recorded in text_inputs/primary/INPUT_REVIEW_EXTENSION.json.
 No permission is inferred for unreviewed passages, restricted database
 contents, full traces or text copied from sources outside the checked inputs.
 The original retained artifacts are not overwritten. Field projections are
