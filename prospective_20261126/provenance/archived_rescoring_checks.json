@@ -1,0 +1,27 @@
+[
+  {
+    "scope_id": "initial",
+    "archived_report_sha256": "320498fb3048a7ec37dcc88a9be968ec10dd755d989d91f39ee55afdb051b31a",
+    "passed": true,
+    "scope": "Full fresh-encoder scoring from saved answers and evidence, plus aggregate replay; not hosted API regeneration",
+    "completed_utc": "2026-11-27T04:14:27.181433+00:00",
+    "per_example_sha256": "1959a0c169e82830d30ddf47884dcd0f20ae40debffee360d12878e265ebf1e8",
+    "summary_sha256": "31748a2e8a418b1ca113061b9e376e592bf073c2385a9886f42f0e622658fc6d"
+  },
+  {
+    "scope_id": "openai_recovery",
+    "archived_report_sha256": "91a69688645a4f3665ee527a03e2ae0ee705501f171963285416da083c0252e8",
+    "passed": true,
+    "max_absolute_difference": 0.0,
+    "scope": "Fresh-encoder rescoring from saved text and evidence; unchanged source formulas",
+    "completed_utc": "2026-11-28T01:27:48.223839+00:00"
+  },
+  {
+    "scope_id": "diagnostic",
+    "archived_report_sha256": "36799a3ce26bbd0d9ee18b84eb57cb8c82d6251536d6ba94252713775bf15967",
+    "passed": true,
+    "max_absolute_difference": 0.0,
+    "scope": "Fresh-encoder rescoring from saved text and evidence; unchanged source formulas",
+    "completed_utc": "2026-11-28T01:26:57.790166+00:00"
+  }
+]

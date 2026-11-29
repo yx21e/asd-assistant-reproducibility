@@ -1,0 +1,25 @@
+{
+  "artifact": "prospective_20261126",
+  "scope": "Saved numerical outcome replay, not new inference or metric recomputation",
+  "manuscript_round": "round_0023",
+  "files_sha256": {
+    "data/budget_scores.jsonl": "3c2a296235add2d6ef6f7ce47e5e6f166821898bf15c7cf3ab0b57e8b6773ecd",
+    "data/primary_scores.jsonl": "dfe68234f94f3927f39b24db13bc3b657390e41ac7a08514536607a143844b86",
+    "data/query_index.json": "cd7f6c0b66d47c7f5fca40ffb935746a1fb9e1a695f214e83213feb99ae18081",
+    "documentation/COVERAGE.md": "07cda054ccbae36670d349d974461ade00cfc1a1db7db1ac4e5aac6c5ed64ace",
+    "provenance/aggregation_lineage.json": "b6977d6662caf47e12a8cc209a9f9194fbcbac71ca905f41efb342a419614035",
+    "provenance/archived_rescoring_checks.json": "665190db9ad774148838ee6bc645d584b1c0b8f9b23304408cbcf7c44e51cfe5",
+    "provenance/export_scope.json": "93cfc0c4239e16c6f7e07d00e3d336755bcb89d7dc33a6838b30fb8a326cc05d",
+    "provenance/source_checksums.json": "52e641989c70cbf6a4798f1a62ec9e573f539fe4e34a97291779b531064e811d",
+    "provenance/task2_archived_training_parity.json": "aa9792f5a3ea60ea53a3406b6cac1e2b2b0d521f5a9a71f287253d370c7c1376",
+    "provenance/task3_archived_training_parity.json": "f2334e2d5e8c31b0857cf1c2add2f577f969993cbbeae76561e3b5646756c523",
+    "README.md": "6166397c7be0027336d5d9b3d71e1aa58e8e2e74e27373b48d3faadc76ba2266",
+    "reference/budget_summary.json": "889b5db7250a9624635ef291c16a0120f611c05ff932e7da4474621406fd54bf",
+    "reference/primary_summary.json": "2beb3d827c9b056fe139bbb20eac1d17d5b8acc0002635aabdc8b3fd4a406e38",
+    "reference/table_rows.json": "5aa8d056c2fd5beeb2e2c198b93d61be88ee50eb472a8e72c285570d878a2a4f",
+    "requirements.txt": "922bda33668b532b1f38c3212a5f3cf7f0618296eaa35ef1388793e0c3cd5845",
+    "scripts/reproduce.py": "66a8fd7570872a66ee61b5dbcc2f39f7599521e97a0e9f7fc3bbb155f6cb0dd8",
+    "src/retained_aggregation.py": "4ca3cd395cb05ea25e222e8e8f341a81c672ef4b4bd84e9e998ac5d01173777a",
+    "tests/test_replay.py": "cc6531007b4b862bd3a22b44802d9183be9defd8539ba19fe11fdfb2f65d0c88"
+  }
+}

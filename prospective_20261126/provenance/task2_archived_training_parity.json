@@ -1,0 +1,26 @@
+{
+  "first": {
+    "run": "task2_primary",
+    "complete": true,
+    "artifact_files": 43,
+    "unique_consumed_train_rows": 464,
+    "total_train_exposures": 464,
+    "retained_train_rows": 464,
+    "smoke": false,
+    "adapter_sha256": "a608b085350d2f5465ac8a6dc000a96e938518fc9cd60c97981fc1301cde3eb2"
+  },
+  "second": {
+    "run": "task2_replay",
+    "complete": true,
+    "artifact_files": 43,
+    "unique_consumed_train_rows": 464,
+    "total_train_exposures": 464,
+    "retained_train_rows": 464,
+    "smoke": false,
+    "adapter_sha256": "a608b085350d2f5465ac8a6dc000a96e938518fc9cd60c97981fc1301cde3eb2"
+  },
+  "adapter_tensors_bit_identical": true,
+  "adapter_files_byte_identical": true,
+  "consumed_input_trace_identical": true,
+  "independent_from_scratch_runs": true
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "function": "stats",
+    "source_artifact": "prospective_revision_20261126/execution_20261127/score_results.py",
+    "source_sha256": "92ed7b75d638c6a5f0e462c2855bebcb2ca47a7f8638be9429aeb1d9c67a55c2",
+    "exact_function_sha256": "d7a5b0004d40f2280a6b6b99bbfcc7100a07c91b3dd6bd578b215318d265a9b6"
+  },
+  {
+    "function": "aggregate",
+    "source_artifact": "prospective_revision_20261126/execution_20261127/score_results.py",
+    "source_sha256": "92ed7b75d638c6a5f0e462c2855bebcb2ca47a7f8638be9429aeb1d9c67a55c2",
+    "exact_function_sha256": "d4b91161a3806155021f2b79ad30da1f46873a24344f57ebc4b479cf1f474ec0"
+  },
+  {
+    "function": "budget_summary",
+    "source_artifact": "prospective_revision_20261126/analysis_20261128/score_followup.py",
+    "source_sha256": "718e77d32f13aebe859f13bc70d9978ebb4e22bf58c6fe3ba1c63d0281d6c178",
+    "exact_function_sha256": "8d8a89432afed2d035b3ac7fe7a6e61475070edafca955bf7f9dcb8f974da26b"
+  }
+]

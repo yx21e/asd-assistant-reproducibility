@@ -1,0 +1,1031 @@
+[
+  {
+    "query_id": "task2_41665692",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:41665692",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42420199",
+    "task": "task2",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42420199",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42564028",
+    "task": "task2",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42564028",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42653242",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42653242",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_41718909",
+    "task": "task2",
+    "stratum": "insufficient",
+    "source_group": "pmid:41718909",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42702753",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42702753",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42362175",
+    "task": "task2",
+    "stratum": "insufficient",
+    "source_group": "pmid:42362175",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42699641",
+    "task": "task2",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42699641",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_41993341",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:41993341",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42742375",
+    "task": "task2",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42742375",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42728317",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42728317",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42541981",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42541981",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_41370235",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:41370235",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42496474",
+    "task": "task2",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42496474",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42293335",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42293335",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42038079",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42038079",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42338965",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42338965",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_41988794",
+    "task": "task2",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:41988794",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_41266875",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:41266875",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42471311",
+    "task": "task2",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42471311",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42577454",
+    "task": "task2",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42577454",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42606785",
+    "task": "task2",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42606785",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42051280",
+    "task": "task2",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42051280",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42434338",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42434338",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42556336",
+    "task": "task2",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42556336",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42692373",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42692373",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42255468",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42255468",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42425084",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42425084",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42738861",
+    "task": "task2",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42738861",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42175278",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42175278",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42939713",
+    "task": "task2",
+    "stratum": "insufficient",
+    "source_group": "pmid:42939713",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_39976812",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:39976812",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_41803374",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:41803374",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_41995757",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:41995757",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42405393",
+    "task": "task2",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42405393",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_41952182",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:41952182",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42160407",
+    "task": "task2",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42160407",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42657396",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42657396",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42394496",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42394496",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42145640",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42145640",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42158647",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42158647",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_43085361",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:43085361",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42630699",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42630699",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42337135",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42337135",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task2_42509937",
+    "task": "task2",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42509937",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_42367861",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:42367861",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task2_41993368",
+    "task": "task2",
+    "stratum": "direct",
+    "source_group": "pmid:41993368",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42323050",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42323050",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42469481",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42469481",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42770310",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42770310",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41926671",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:41926671",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42404126",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42404126",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_43071620",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:43071620",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42004682",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42004682",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42490140",
+    "task": "task3",
+    "stratum": "insufficient",
+    "source_group": "pmid:42490140",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42096032",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42096032",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42393738",
+    "task": "task3",
+    "stratum": "insufficient",
+    "source_group": "pmid:42393738",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42732390",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42732390",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42595244",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42595244",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41749471",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:41749471",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42242209",
+    "task": "task3",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42242209",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_43080639",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:43080639",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42852593",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42852593",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42857435",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42857435",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42597440",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42597440",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42801579",
+    "task": "task3",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42801579",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42102315",
+    "task": "task3",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42102315",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42643411",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42643411",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42010365",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42010365",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42322045",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42322045",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42935565",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42935565",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42244456",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42244456",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42517115",
+    "task": "task3",
+    "stratum": "insufficient",
+    "source_group": "pmid:42517115",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42597350",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42597350",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42102652",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42102652",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_39546169",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:39546169",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_39331246",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:39331246",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42247163",
+    "task": "task3",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42247163",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42313120",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42313120",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42101159",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42101159",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41934558",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:41934558",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_43051729",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:43051729",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_41751622",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:41751622",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42983829",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42983829",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_41330257",
+    "task": "task3",
+    "stratum": "insufficient",
+    "source_group": "pmid:41330257",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42088678",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42088678",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42162800",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42162800",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41673270",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:41673270",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42282527",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42282527",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42103872",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42103872",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42629572",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42629572",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42461879",
+    "task": "task3",
+    "stratum": "insufficient",
+    "source_group": "pmid:42461879",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41793610",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:41793610",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42663882",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42663882",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42651261",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42651261",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42498471",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42498471",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42523674",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42523674",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42610167",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42610167",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42709718",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42709718",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42885161",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42885161",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42860767",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42860767",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_39342543",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:39342543",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42503460",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42503460",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42670014",
+    "task": "task3",
+    "stratum": "insufficient",
+    "source_group": "pmid:42670014",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_39994155",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:39994155",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42429223",
+    "task": "task3",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42429223",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42040389",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42040389",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42740454",
+    "task": "task3",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42740454",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42492721",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42492721",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42521637",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42521637",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41927508",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:41927508",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_41944640",
+    "task": "task3",
+    "stratum": "insufficient",
+    "source_group": "pmid:41944640",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42522954",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42522954",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42865690",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42865690",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42236229",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42236229",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42627722",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42627722",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42684076",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42684076",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42333816",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42333816",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_41872583",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:41872583",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42572352",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42572352",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41506515",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:41506515",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42360620",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42360620",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42333580",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42333580",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42728861",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42728861",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42182414",
+    "task": "task3",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42182414",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42531791",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42531791",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42259652",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42259652",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41736062",
+    "task": "task3",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:41736062",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41975932",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:41975932",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42234299",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42234299",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42732694",
+    "task": "task3",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:42732694",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42476717",
+    "task": "task3",
+    "stratum": "insufficient",
+    "source_group": "pmid:42476717",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_40536996",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:40536996",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_43073471",
+    "task": "task3",
+    "stratum": "ambiguous_scope",
+    "source_group": "pmid:43073471",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42639911",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42639911",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42516762",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42516762",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41761636",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:41761636",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42424309",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42424309",
+    "paired_withheld_condition": true
+  },
+  {
+    "query_id": "task3_42145590",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42145590",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42663559",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42663559",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42644032",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42644032",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42501491",
+    "task": "task3",
+    "stratum": "indirect_scope",
+    "source_group": "pmid:42501491",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41714775",
+    "task": "task3",
+    "stratum": "insufficient",
+    "source_group": "pmid:41714775",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_42638908",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:42638908",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_43044686",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:43044686",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_41748807",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:41748807",
+    "paired_withheld_condition": false
+  },
+  {
+    "query_id": "task3_43034050",
+    "task": "task3",
+    "stratum": "direct",
+    "source_group": "pmid:43034050",
+    "paired_withheld_condition": true
+  }
+]

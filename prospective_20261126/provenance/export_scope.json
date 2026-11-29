@@ -1,0 +1,18 @@
+{
+  "manuscript_round": "round_0023",
+  "response_version": "v011",
+  "query_text_and_answer_text_included": false,
+  "source_passages_included": false,
+  "models_or_credentials_included": false,
+  "new_inference_or_scoring": false,
+  "recorded_response_model_identifiers": [
+    "claude-sonnet-4-5-20250929",
+    "deepseek-flash",
+    "gemini-2.5-pro",
+    "gpt-5.5-2026-04-23"
+  ],
+  "recovered_openai_rows": 187,
+  "primary_rows": 1416,
+  "diagnostic_rows": 80,
+  "archived_training_reports_are_not_new_training_runs": true
+}
