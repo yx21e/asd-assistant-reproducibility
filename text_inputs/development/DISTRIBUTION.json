@@ -1,0 +1,13 @@
+{
+  "records": 308,
+  "verified_context_records": 306,
+  "deferred_context_records": 2,
+  "unique_selected_contexts": 272,
+  "acquisition_roots": 264,
+  "distributed_roots": 40,
+  "source_offset_answers": 307,
+  "direct_answers": 1,
+  "queries": 68,
+  "recipe_roundtrip_passed": true,
+  "full_paper_complete": false
+}

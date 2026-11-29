@@ -115,3 +115,10 @@ provides the acquisition, text-scoring and bootstrap commands. They cover all
 594 responses for 198 queries, including exact task-scoped citation records.
 The recomputed metrics generate Table 1 and feed its paired intervals and
 weight-sensitivity summaries without substituting stored scores.
+
+For Table 3 development configurations, see
+documentation/DEVELOPMENT_TEXT_RESCORING.md. Exact acquired inputs support
+308 AR and 306 Faithfulness calculations across 13 configurations. Two
+Faithfulness inputs still lack original retrieval-judge records; the scorer
+reports them explicitly rather than inserting saved scores. All 13 AR means
+and 11 complete Faithfulness means are checked against the printed table.

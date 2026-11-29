@@ -1,0 +1,1275 @@
+{
+  "configurations": [
+    {
+      "id": "task2_c01",
+      "task": "task2",
+      "configuration": "Shared evidence source",
+      "n": 20,
+      "scorer_file": "code_inspection/development_scoring/task2_c01.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "334fb90c60f10731f4df81ec9db1c7ce93288f848438503f553dd08ad1d49ecf",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "d2f66a638bbf4c652741c76a3c0a3bc14f7e9228d8e74bb3290f26f40ac34383",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 141,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 128,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      }
+    },
+    {
+      "id": "task2_c02",
+      "task": "task2",
+      "configuration": "Gene-prioritized evidence",
+      "n": 20,
+      "scorer_file": "code_inspection/development_scoring/task2_c02.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "060b7c8494ef21db9a26496fb99ef7be7421c2515f663dce96000a3da972ea9b",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "3f4d579706bff9fcbb4079cbf08b4b2fcf4046cf4f969eb7fbf06f902950ef8a",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 141,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 128,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      }
+    },
+    {
+      "id": "task2_c03",
+      "task": "task2",
+      "configuration": "Supporting excerpt lead",
+      "n": 20,
+      "scorer_file": "code_inspection/development_scoring/task2_c03.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "c6f82f3bb00a83736c175377f6a463be0c3b85eab7bfdb4175defc7766fec4cd",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "bce64ff82d5df45826c715239c1860261f6a1d0b9d2d65387236ad28b98ec806",
+        "evaluate_autism_gpt.py": "626e729497d6e02ca28c413b8f94e9052a64e1815a25a54b69245d52eda32224",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 141,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 128,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      }
+    },
+    {
+      "id": "task2_c04",
+      "task": "task2",
+      "configuration": "Answer lead with excerpt",
+      "n": 20,
+      "scorer_file": "code_inspection/development_scoring/task2_c04.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "f814b9c799c6f87ef6b49e5c96ed5de1c70660d7663889124ba031fbe90a1194",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "ce569b4c53d180ed9593e14ee71b5d4309e90cccf918e4593ffe3ccd0e0acb85",
+        "evaluate_autism_gpt.py": "626e729497d6e02ca28c413b8f94e9052a64e1815a25a54b69245d52eda32224",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 141,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 128,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      }
+    },
+    {
+      "id": "task2_c05",
+      "task": "task2",
+      "configuration": "Reference consistency check",
+      "n": 20,
+      "scorer_file": "code_inspection/development_scoring/task2_c05.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "52dab1f1334763b4c33cf03648e4d081b2964ae1a037dcd9aeaf96bcb0be309f",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "e8d762cb53035576ea6f3d618bf3590f07a41dbd1822fef6a04bec177f5a8fd4",
+        "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",
+        "evaluate_paper_style.py": "7ae033ba5b17a319ff0681254d6cb3de52cfef96ba5a3be613cc015ba429155f",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 143,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 130,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 141,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 364,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 152,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 358,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 351,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 134,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 372,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 157,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 165,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      }
+    },
+    {
+      "id": "task2_c06",
+      "task": "task2",
+      "configuration": "Concise biomedical prompt",
+      "n": 20,
+      "scorer_file": "code_inspection/development_scoring/task2_c06.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "6442fd7d63c55da5416874caf86d0a1d14b124dc3d69cf7eff6edc156a6fc69b",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "82be974f535d47f8de1ebbf90c0ce6545e924c66da3989371c2167adea758cd2",
+        "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",
+        "evaluate_paper_style.py": "7ae033ba5b17a319ff0681254d6cb3de52cfef96ba5a3be613cc015ba429155f",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 143,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 130,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 141,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 364,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 152,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 358,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 351,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 134,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 372,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 157,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 165,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      }
+    },
+    {
+      "id": "task2_c07",
+      "task": "task2",
+      "configuration": "Primary outcome scoring",
+      "n": 20,
+      "scorer_file": "code_inspection/development_scoring/task2_c07.py",
+      "scorer_sha256": "6cee2dda5813dc84f87fea30aecf5a0da764634810c5dc130075baa6502ec0fa",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "task2_question_lead",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "a308e1e9ca8ba1672221a25a3a46d3faed9db4cd06e9d81bc7bf7c9d6af2c548",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "95547021d7989deb9f8c7ddf2476e635ee7340d65d8bba4b7445b8b58794b083",
+        "evaluate_autism_gpt.py": "a854e2a74a2516d7bbe6b599c9e36764fd05fd58af8f768ab4ceb733fb2dc800",
+        "evaluate_paper_style.py": "f3f1c0c683ba9b22489cb360c510a4d6c4a82009df3fb0dcdfcac5f7ae8c248c",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 143,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 130,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 141,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 418,
+          "ast_sha256": "14d0f3a5deb461697e43268c8fe3b38c2f7c547d829758156eb11780697829db"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 152,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 385,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 378,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_question_lead": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 399,
+          "ast_sha256": "84170a685658b2ea4469002b4367dd06f47a3226f2c3e482817e9369aa338dd0"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 134,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 432,
+          "ast_sha256": "fa2503447b7a8d1bf37ed18f19ca85736a9611e707da7b24f05182e114a982f8"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 157,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 165,
+          "ast_sha256": "48b7af1c520c54e6b28274b503c5ebb30da1f48b6f9f7ffa51d65776724115fb"
+        },
+        "strip_reference_noise": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 391,
+          "ast_sha256": "42e5780f079c342572bc57f707d7d34e3e6f6026cecafd745bd75dafdbcbb718"
+        },
+        "task2_unit_weight": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 465,
+          "ast_sha256": "a7fc43e9f5c42c0129caacf7ed524956ceeba078e67bb71a9a797dbc3e82113c"
+        },
+        "task3_unit_weight": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 490,
+          "ast_sha256": "ca93ea023619b8f89d5aafd7647d766f121840053ffac96d232bbbb5580a85b9"
+        }
+      }
+    },
+    {
+      "id": "task3_c01",
+      "task": "task3",
+      "configuration": "Initial synthesis",
+      "n": 28,
+      "scorer_file": "code_inspection/development_scoring/task3_c01.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "4d044b6474084b3a9ab2494c53c1c58870061149310b62e1dec3baa80ff7f4bf",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "b23d8e2df66ef1b4c1a395d7912845cc3145e3d137f741669576aba9a75a3389",
+        "evaluate_autism_gpt.py": "f3db151c6c5599082dc824dcb4e39e0eae3dc090726da83be89da94399c5a002",
+        "evaluate_paper_style.py": "350ebacafe9212c84603ee002a83e3439e29e19831897ba6b8dc909412290df6",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "38a03272ada1cc5cfe2e0e1e5857f8105bf5bb3726d6d8760d37c87bfd9d91b9"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 64,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 96,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 83,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 117,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 257,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 128,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 251,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 244,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 110,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 265,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 133,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 102,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 106,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 141,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      }
+    },
+    {
+      "id": "task3_c02",
+      "task": "task3",
+      "configuration": "Topic-filtered evidence",
+      "n": 28,
+      "scorer_file": "code_inspection/development_scoring/task3_c02.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "9ccac5de9a8639add95d0617bc725ab7e6ae94f49f0cf86b18d119dfc482613c",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "8905c72f5a7d8da41de4c8f7d168fa02ccf2b2901d3c12cfbd36e57559b2c506",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "738abe6c26c5b41bb36c49f38b651d6e31474a95a02e04a9f86be90b8f2a1797",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 96,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 83,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 120,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 266,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 131,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 260,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 253,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 113,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 274,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 136,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 105,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 109,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 144,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      }
+    },
+    {
+      "id": "task3_c03",
+      "task": "task3",
+      "configuration": "Selected topic sentences",
+      "n": 28,
+      "scorer_file": "code_inspection/development_scoring/task3_c03.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "76b9b16ac7550852a07131fe320d6a91a0cb0c814e95fd3308dae8c0d76b6505",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "ddf3f5275f139a1a768bd6f56401bc8fda4fc073781416893a1a742cf59675e8",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 104,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 91,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 137,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 360,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 148,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 354,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 347,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 368,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 153,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 122,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 161,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      }
+    },
+    {
+      "id": "task3_c04",
+      "task": "task3",
+      "configuration": "Reference consistency check",
+      "n": 28,
+      "scorer_file": "code_inspection/development_scoring/task3_c04.py",
+      "scorer_sha256": "98308f67507264c883b0dfb79521dad0d642f4e5556c452a03cc7fb7464969e2",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "27797c5d48608c8060700d7636cc0deff94a1b94ff98d11cca874a7da5393131",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "e8d762cb53035576ea6f3d618bf3590f07a41dbd1822fef6a04bec177f5a8fd4",
+        "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",
+        "evaluate_paper_style.py": "7ae033ba5b17a319ff0681254d6cb3de52cfef96ba5a3be613cc015ba429155f",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 143,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 130,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 141,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 364,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 152,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 358,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 351,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 134,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 372,
+          "ast_sha256": "3db058888dca73cadcde14af7ae647de101b8f1cd43731f03bc7cc3df7996dbf"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 157,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 165,
+          "ast_sha256": "2c197fce48ce82391c2222f70d91e2f6d15c5984b372ebcddbd557c3eb3f04c9"
+        }
+      }
+    },
+    {
+      "id": "task3_c05",
+      "task": "task3",
+      "configuration": "Concise evidence summary A",
+      "n": 28,
+      "scorer_file": "code_inspection/development_scoring/task3_c05.py",
+      "scorer_sha256": "2b35a70949f934bd1f7f307b1af9ef016919eff480753eeba519289189477c92",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "full",
+      "faithfulness_mode": "default",
+      "prediction_sha256": "3a0f2ebe1b0507c6c5724bb98d5f2c0a92bc2b4ce1416aeb6b2d6d1b75a661b5",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "3e0246da42badd8e14c849ba91caacd7264842488f1e475285d71dbd26ea880c",
+        "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",
+        "evaluate_paper_style.py": "5e5e42fd5fa3aee5e67546f4e99e73afe0e7e28d25b0a59b03dc10bd36f56dc9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 143,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 130,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 141,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 385,
+          "ast_sha256": "8fab8762543ab0d3c7aff06eb29d951a3e4323e9a6b29cfd3ed484f9f20bee14"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 152,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 379,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 372,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 134,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 393,
+          "ast_sha256": "3162cd80d25043b05a562ac7cd6f36b30353a5176dd54469f4033be33d55941d"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 157,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 165,
+          "ast_sha256": "20375de32e86ea38019534019983170c2352c87ab5d194a3bbd3476fcd7e1e86"
+        },
+        "task2_unit_weight": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 417,
+          "ast_sha256": "a7fc43e9f5c42c0129caacf7ed524956ceeba078e67bb71a9a797dbc3e82113c"
+        }
+      }
+    },
+    {
+      "id": "task3_c06",
+      "task": "task3",
+      "configuration": "Primary outcome scoring",
+      "n": 28,
+      "scorer_file": "code_inspection/development_scoring/task3_c06.py",
+      "scorer_sha256": "ae8aeef17b16c806629de720e3a9e10f5259223b2c70a98988b71788056a42b0",
+      "model": "BAAI/bge-base-en-v1.5",
+      "ar_mode": "task3_question_lead",
+      "faithfulness_mode": "task3_evidence_weighted",
+      "prediction_sha256": "d274a2f95ce35c3b61329543600cb5cb474ea633bb503a8acbb3d37b389fd38c",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "1c0696d47d1b2d6a56b6842e56a87fd7d9ab077d9284e9f6e003f2c9779403f7",
+        "evaluate_autism_gpt.py": "a854e2a74a2516d7bbe6b599c9e36764fd05fd58af8f768ab4ceb733fb2dc800",
+        "evaluate_paper_style.py": "6682f717b27ce2f2b9d88c477e845f3d5ae6bb982a19427399d60d205c3e9873",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      },
+      "function_provenance": {
+        "STOPWORDS": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 67,
+          "ast_sha256": "ebdc36ebf134e312cc0ea9b768547e2df28a123b56d7f272a1318c05ac7c3090"
+        },
+        "_norm_space": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 143,
+          "ast_sha256": "c35cbfbff8aaea197ec2c6d3757ffa4d046fc95aa0185df321dadf95dfa5975a"
+        },
+        "_repair_mojibake": {
+          "source_file": "autism_gpt_mvp.py",
+          "source_line": 130,
+          "ast_sha256": "219f60f7cf4e673562df0aa5732d81af778d3f0bf909d1fe661458a34df52922"
+        },
+        "answer_body_for_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 141,
+          "ast_sha256": "0dc4b980ff252a0f61acc9553e2c59ee6943c8bbc5cb707ec3871264fbd7fd2c"
+        },
+        "answer_relevance": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 409,
+          "ast_sha256": "8783ecacedf493703cdab5cff9892ad3a692e1d8eadc78269a1f638ea707a1ef"
+        },
+        "content_tokens": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 152,
+          "ast_sha256": "377a418d374ab8e4a98fdf14992205488d102b069322348aa6e00e23008afbb4"
+        },
+        "cosine": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 379,
+          "ast_sha256": "2efe3d4d753d5064c8cf55c177c4a301db9011e8c54b9b9e181b7e2141686403"
+        },
+        "encode_texts": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 372,
+          "ast_sha256": "c19b1275080a72c44b0053d8d3aa005c491952d5820207a6d34b81a1a5283608"
+        },
+        "extract_tagged_section": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 134,
+          "ast_sha256": "2e17c51f665da024c5fb30452b0f51ff99fcec6cb5f51eb8ecec9e47aceb8007"
+        },
+        "extract_task3_question_lead": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 393,
+          "ast_sha256": "1a974068317e05b2ebab6c40f1a7fd54763c73ed1195a66668402dceb0c8021b"
+        },
+        "faithfulness_score": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 421,
+          "ast_sha256": "fa2503447b7a8d1bf37ed18f19ca85736a9611e707da7b24f05182e114a982f8"
+        },
+        "grounded_token_ratio": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 157,
+          "ast_sha256": "cc5e8fa7f0780113b4c0e0419c7aa1bed324c0d9b52104499cdcd84a5e8466b7"
+        },
+        "normalize_text": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 126,
+          "ast_sha256": "637dcd882f5cd7a1db1d645070f52374fe14f2d10ddc28c4bc68fd4868e1f9b3"
+        },
+        "safe_mean": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 130,
+          "ast_sha256": "1091939cf772fa1b1af604bc63c0bf4628cbd16f25d195c30389b62b24104a62"
+        },
+        "split_task_units": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 165,
+          "ast_sha256": "20375de32e86ea38019534019983170c2352c87ab5d194a3bbd3476fcd7e1e86"
+        },
+        "strip_reference_noise": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 385,
+          "ast_sha256": "42e5780f079c342572bc57f707d7d34e3e6f6026cecafd745bd75dafdbcbb718"
+        },
+        "task2_unit_weight": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 454,
+          "ast_sha256": "a7fc43e9f5c42c0129caacf7ed524956ceeba078e67bb71a9a797dbc3e82113c"
+        },
+        "task3_unit_weight": {
+          "source_file": "evaluate_paper_style.py",
+          "source_line": 479,
+          "ast_sha256": "ca93ea023619b8f89d5aafd7647d766f121840053ffac96d232bbbb5580a85b9"
+        }
+      }
+    }
+  ],
+  "models": {
+    "BAAI/bge-base-en-v1.5": {
+      "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+      "files_sha256": {
+        "config.json": "bc00af31a4a31b74040d73370aa83b62da34c90b75eb77bfa7db039d90abd591",
+        "config_sentence_transformers.json": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56",
+        "model.safetensors": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+        "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "README.md": "fd29e6117a8c2bc83f8eafb73f261d35341702dcd95c9cc0b34f5be75afa8231",
+        "sentence_bert_config.json": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+        "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+        "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "1_Pooling/config.json": "c9bef85e8bbf4b2eab4941b3fb62bd33f88686748b478f2e264d256472d9643b"
+      },
+      "original_index_records_family_only": true,
+      "snapshot_checked_against_release_pin": true
+    },
+    "sentence-transformers/all-MiniLM-L6-v2": {
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "files_sha256": {
+        "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+        "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+        "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+        "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+        "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23"
+      },
+      "original_index_records_family_only": true,
+      "snapshot_checked_against_release_pin": false
+    }
+  },
+  "records": 308,
+  "functions_ast_identical_to_retained_sources": true,
+  "source_recovery_verified_by_forward_roundtrip": true,
+  "original_context_logs_available": false,
+  "full_paper_complete": false
+}

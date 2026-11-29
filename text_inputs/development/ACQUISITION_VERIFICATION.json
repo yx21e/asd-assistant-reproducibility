@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "response_records": 308,
+  "questions": 68,
+  "verified_faithfulness_records": 306,
+  "selected_contexts": 272,
+  "acquisition_base_records": 264,
+  "distributed_roots": 40,
+  "acquired_roots": 224,
+  "exact_answer_query_parity": true,
+  "exact_reconstructed_context_parity": true,
+  "private_context_imports": false,
+  "paid_api_calls": 0,
+  "new_model_answers": 0,
+  "original_judge_decisions_recovered": false,
+  "table3_text_replay_complete": false,
+  "full_paper_complete": false,
+  "public_request_count": 3,
+  "scoring_max_abs_difference": {
+    "ar": 0.0,
+    "faithfulness": 0.0
+  },
+  "acquisition_report_sha256": "f36814dbcb1990229cc4bcf709dad8ccc6e8e7f860f3edaeb9d9e77ce38f9e5f"
+}
