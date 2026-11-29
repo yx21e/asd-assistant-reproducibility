@@ -1,0 +1,154 @@
+{
+  "configurations": [
+    {
+      "id": "task2_s01",
+      "task": "task2",
+      "configuration": "Shared source, soft route",
+      "prediction_sha256": "d641d656cddabfa6fff91e3ec8c1f532b88d0b1e20a146579921da45f5bafa85",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "d2f66a638bbf4c652741c76a3c0a3bc14f7e9228d8e74bb3290f26f40ac34383",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    },
+    {
+      "id": "task2_s02",
+      "task": "task2",
+      "configuration": "Sparse evidence subset",
+      "prediction_sha256": "8fbad9afb1aeee7353f0829535de76c448d50bfccfce7033749a5af8a63f4492",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "1cd50ee64b4069f106b3f526385bcd5f82966d30d89a1beccda919f1b94df392",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    },
+    {
+      "id": "task2_s03",
+      "task": "task2",
+      "configuration": "Gene-aware evidence",
+      "prediction_sha256": "387baf767bbef61dea04c8b00e34e9fccc37d9b56bb5293721573137547fb9fd",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "7413ce7f8363004ea7dd219283e30eb699eb7a4329daa80727ab781add1d4679",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    },
+    {
+      "id": "task2_s04",
+      "task": "task2",
+      "configuration": "Shorter answer text",
+      "prediction_sha256": "0a791bc294c08fa5a6497d4c1df39f79944610be3ae028fee259835b7629cf27",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "846b25ea7aa074d91563c0f2ce25dc8b53beb6cc138f9e49a70417151828ddad",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    },
+    {
+      "id": "task2_s05",
+      "task": "task2",
+      "configuration": "Evidence-strength filter",
+      "prediction_sha256": "069e4461708e5e8b00d04f3945f317834d3845f2690c71b9c31165c5a961e16c",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "6c0c3ce3bb0e1d8932d9ff003108ab6f4daae2b499ffa9e7680ca4b8ac929803",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "c3ebff3a3958fd710605d5f52064e6a2bae976e09db4f40c6004d38bc7341ca9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    },
+    {
+      "id": "task2_s06",
+      "task": "task2",
+      "configuration": "Evidence-first answer",
+      "prediction_sha256": "5184730fac02037ff66c0f7464d83a6b2797443b2ae63ee1634d37c81ed8a1b8",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "297a88162b3b89b724dc068ba76e3ddefc71379693097957a946f6f9dec6fbf5",
+        "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",
+        "evaluate_paper_style.py": "f2012701ee9b9aa6a950a465451a30c784335f6fed4f0cff27c58fd810850349",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    },
+    {
+      "id": "task2_s07",
+      "task": "task2",
+      "configuration": "Example-guided prompt",
+      "prediction_sha256": "21e69d3e1ad661a6c0cadb48a1bb9b5238f54d19b9d2cce179d2cb2dfd0dab06",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "4f15a2af1a8c5b274aa097574cacddf85dd6836548550565f444b927e8af58f4",
+        "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",
+        "evaluate_paper_style.py": "7ae033ba5b17a319ff0681254d6cb3de52cfef96ba5a3be613cc015ba429155f",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    },
+    {
+      "id": "task3_s01",
+      "task": "task3",
+      "configuration": "Topic-ranked evidence",
+      "prediction_sha256": "9ff0d2ef74cbe75d01ca12e8aa2f8f02024d0528d9209930ff8f3b03d22ebb92",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "6cf98be1d657cd7d998d063993f8168562a5f88907742f23b7b340c3a2ccbd7c",
+        "evaluate_autism_gpt.py": "540771902d4aa584e72e6ddf64173064c1ac33dbf4d0dc97cc7f1d89c199100c",
+        "evaluate_paper_style.py": "738abe6c26c5b41bb36c49f38b651d6e31474a95a02e04a9f86be90b8f2a1797",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    },
+    {
+      "id": "task3_s02",
+      "task": "task3",
+      "configuration": "Concise evidence summary B",
+      "prediction_sha256": "22bb6df335e39b58ad168ac3ee4a6133c6844553af5ee5630f586e94e74d9762",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "e279b1e7b21972eb061e7c83aab0c3281bba9c233b0d57b35425da2136269744",
+        "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",
+        "evaluate_paper_style.py": "5e5e42fd5fa3aee5e67546f4e99e73afe0e7e28d25b0a59b03dc10bd36f56dc9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    },
+    {
+      "id": "task3_s03",
+      "task": "task3",
+      "configuration": "Concise evidence summary C",
+      "prediction_sha256": "bd27a243a8b6a4d9c4a1ae558574755de930e0b820ea5e76a3208f24a0cc01ab",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "4c39e2953dd61f153e3dc2f50fc8ab4862426e2614834e420d14904f6d823bc8",
+        "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",
+        "evaluate_paper_style.py": "5e5e42fd5fa3aee5e67546f4e99e73afe0e7e28d25b0a59b03dc10bd36f56dc9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    },
+    {
+      "id": "task3_s04",
+      "task": "task3",
+      "configuration": "Plain evidence summary",
+      "prediction_sha256": "2f12894229b920406a79525957012547edd26f4314cde88048fdce355527d592",
+      "source_files_sha256": {
+        "autism_gpt_mvp.py": "c02039aa25d408114f982a849a2b81d29c8efcb3b156582c7e6837e0abba2f81",
+        "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",
+        "evaluate_paper_style.py": "5e5e42fd5fa3aee5e67546f4e99e73afe0e7e28d25b0a59b03dc10bd36f56dc9",
+        "gene_registry.py": "d1a2dc734bcf49195cfacded90e92a43d0b40143cfd5117647bd634c69b32cbc",
+        "task3_topic_rules.py": "fa5cf21429c99ab8e457daf208a10bc39f963b9a09c7a50e2b6ef638bb27b112"
+      }
+    }
+  ],
+  "source_state_roundtrip_verified": true,
+  "runtime_patch_transitions": 137,
+  "original_context_logs_available": false,
+  "context_basis": "Run-bound deterministic reconstruction",
+  "unchanged_reviewed_roots": 57,
+  "additional_numeric_templates": 15,
+  "credential_or_private_launch_text_distributed": false
+}

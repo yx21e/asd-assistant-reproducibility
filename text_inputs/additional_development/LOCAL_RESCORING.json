@@ -1,0 +1,32 @@
+{
+  "available_checks_passed": true,
+  "supplement_table10_text_replay_complete": true,
+  "records": 252,
+  "queries": 86,
+  "metric_comparisons": {
+    "ar": 252,
+    "faithfulness": 252
+  },
+  "max_abs_difference": {
+    "ar": 0.0,
+    "faithfulness": 0.0
+  },
+  "mismatches": [],
+  "deferred_faithfulness": [],
+  "complete_table_rows": 11,
+  "printed_metric_cells_verified": 22,
+  "full_paper_complete": false,
+  "context_provenance": "Run-bound deterministic reconstruction; original selected-context hashes were not recorded.",
+  "new_answers": 0,
+  "paid_api_calls": 0,
+  "input_sha256": {
+    "answers.json.gz": "e085e98c4069e180ebb10eccef8ffad6b772949843e877169aee6d84e882038b",
+    "contexts.json.gz": "abf9f5921b40eb979fcd0ca659e78d6e6dc1aa24bb60f54a35a9c74e41a5216b",
+    "context_recipes.json.gz": "4dd0625735254a60936ec5c860ce00d21404457c7e2922906ff854bd2724b19c",
+    "queries.json.gz": "f5a5db751ecac7df61d9be210dd0daf4e5c049d513f9f735a6ac180a3114240e",
+    "query_recipes.json.gz": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368"
+  },
+  "scoring_configuration_sha256": "4e8c45f9033e5faefbb22da778824f7588b53d616ff04ff674ee7e0d61fef6d7",
+  "scope": "supplement",
+  "paper_item": "supplement_table_10"
+}

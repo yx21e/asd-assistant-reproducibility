@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "responses": 252,
+  "queries": 86,
+  "selected_contexts": 292,
+  "acquisition_roots": 255,
+  "answer_query_identity_exact": true,
+  "selected_context_identity_exact": true,
+  "private_context_imports": false,
+  "metrics_verified": 504,
+  "printed_metric_cells": 22,
+  "max_abs_difference": {
+    "ar": 0.0,
+    "faithfulness": 0.0
+  },
+  "supplement_table10_text_replay_complete": true,
+  "full_paper_complete": false,
+  "new_answers": 0,
+  "paid_api_calls": 0,
+  "acquisition_report_sha256": "c5444ae4905f392af787d7e99b2a5b8c78467ec8458efe4364e13db454165c10"
+}

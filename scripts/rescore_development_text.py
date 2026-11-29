@@ -35,10 +35,13 @@ def file_hash(path):
         return hashlib.file_digest(stream,'sha256').hexdigest()
 
 
-def expected_rows():
-    groups = [r for r in read(ROOT/'evidence/historical/development_scores.json') if r['group']=='main']
+def expected_rows(group='main', root=ROOT):
+    require(group in ('main','supplement'),'Unknown development scope')
+    groups = [r for r in read(root/'evidence/historical/development_scores.json') if r['group']==group]
     rows = [dict(r,task=g['task'],configuration=g['configuration']) for g in groups for r in g['scores']]
-    require(len(rows)==308 and len({identity(r) for r in rows})==308,'Development target coverage changed')
+    size = 308 if group=='main' else 252
+    require(len(groups)==(13 if group=='main' else 11),'Development configuration coverage changed')
+    require(len(rows)==size and len({identity(r) for r in rows})==size,'Development target coverage changed')
     return rows
 
 
@@ -101,18 +104,23 @@ def summarize(rows,configurations):
     return table
 
 
-def verify_printed_table(table,printed):
+def verify_printed_table(table,printed,group='main'):
+    require(group in ('main','supplement'),'Unknown development table scope')
     labels = {'Primary outcome scoring':'Retained reporting configuration',
               'Concise evidence summary A':'Concise evidence summary'}
     require(len(table)==len(printed),'Table row count differs')
     cell_checks,complete_rows = 0,0
     for actual,expected in zip(table,printed):
-        label = labels.get(actual['configuration'],actual['configuration'])
-        require(label==expected[0] and str(actual['n'])==expected[2],'Table row identity mismatch')
-        require(format(actual['ar'],'.4f')==expected[4],'Printed AR differs')
+        if group=='main':
+            label = labels.get(actual['configuration'],actual['configuration'])
+            require(label==expected[0] and str(actual['n'])==expected[2],'Table row identity mismatch')
+        else:
+            task_label = 'Task~2' if actual['task']=='task2' else 'Task~3'
+            require(expected[:2]==[task_label,actual['configuration']] and str(actual['n'])==expected[-3],'Supplement table identity mismatch')
+        require(format(actual['ar'],'.4f')==expected[-1],'Printed AR differs')
         cell_checks += 1
         if actual['faithfulness'] is not None:
-            require(format(actual['faithfulness'],'.4f')==expected[3],'Printed Faithfulness differs')
+            require(format(actual['faithfulness'],'.4f')==expected[-2],'Printed Faithfulness differs')
             cell_checks += 1
             complete_rows += 1
     return cell_checks,complete_rows
@@ -122,19 +130,23 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--inputs',type=Path,required=True)
     parser.add_argument('--bge-dir',type=Path,required=True)
-    parser.add_argument('--minilm-dir',type=Path,required=True)
+    parser.add_argument('--minilm-dir',type=Path)
+    parser.add_argument('--scope',choices=('main','supplement'),default='main')
     parser.add_argument('--out',type=Path,required=True)
     parser.add_argument('--device',choices=('cpu','cuda'),default='cpu')
     parser.add_argument('--available-only',action='store_true')
     args = parser.parse_args()
     require(not args.out.exists(),'Choose a new output directory')
-    wanted = expected_rows()
+    wanted = expected_rows(args.scope)
     rows,queries,contexts = load_inputs(args.inputs,wanted)
-    config = read(ROOT/'paper_results/development_scoring.json')
+    config_file = ROOT/'paper_results'/('development_scoring.json' if args.scope=='main' else 'additional_development_scoring.json')
+    config = read(config_file)
     require(config['records']==len(rows),'Configuration record count mismatch')
     targets = {identity(r):r for r in wanted}
-    models = {'BAAI/bge-base-en-v1.5':args.bge_dir,'sentence-transformers/all-MiniLM-L6-v2':args.minilm_dir}
-    require(set(models)==set(config['models']),'Unexpected encoder family')
+    supplied_models = {'BAAI/bge-base-en-v1.5':args.bge_dir,'sentence-transformers/all-MiniLM-L6-v2':args.minilm_dir}
+    require(set(config['models'])<=set(supplied_models),'Unexpected encoder family')
+    models = {name:supplied_models[name] for name in config['models']}
+    require(all(path is not None for path in models.values()),'Supply every encoder required by this scope')
     for name,path in models.items():
         for asset,digest in config['models'][name]['files_sha256'].items():
             resolved = (path/asset).resolve()
@@ -193,19 +205,22 @@ def main():
         print(json.dumps({'configuration':setting['id'],'records':len(computed),'mismatches':len(mismatches)}),flush=True)
     (args.out/'RESCORED.jsonl').write_text(''.join(json.dumps(r,separators=(',',':'))+'\n' for r in computed),encoding='utf-8',newline='\n')
     table = summarize(computed,config['configurations'])
-    printed = next(r['expected_rows'] for r in read(ROOT/'paper_results/inventory.json')['items'] if r['id']=='main_table_3')
-    cell_checks,complete_rows = verify_printed_table(table,printed)
-    (args.out/'TABLE_3.json').write_text(json.dumps(table,indent=2)+'\n',encoding='utf-8')
-    report = {'available_checks_passed':not mismatches,'table3_text_replay_complete':not mismatches and not deferred,
+    table_id = 'main_table_3' if args.scope=='main' else 'supplement_table_10'
+    printed = next(r['expected_rows'] for r in read(ROOT/'paper_results/inventory.json')['items'] if r['id']==table_id)
+    cell_checks,complete_rows = verify_printed_table(table,printed,args.scope)
+    table_file = 'TABLE_3.json' if args.scope=='main' else 'TABLE_S10.json'
+    (args.out/table_file).write_text(json.dumps(table,indent=2)+'\n',encoding='utf-8')
+    complete_key = 'table3_text_replay_complete' if args.scope=='main' else 'supplement_table10_text_replay_complete'
+    report = {'available_checks_passed':not mismatches,complete_key:not mismatches and not deferred,
         'records':len(rows),'queries':len(queries),'metric_comparisons':comparisons,'max_abs_difference':maxima,
         'mismatches':mismatches,'deferred_faithfulness':deferred,'complete_table_rows':complete_rows,
         'printed_metric_cells_verified':cell_checks,'full_paper_complete':False,
         'context_provenance':'Run-bound deterministic reconstruction; original selected-context hashes were not recorded.',
         'new_answers':0,'paid_api_calls':0,
         'input_sha256':{p.name:file_hash(p) for p in args.inputs.glob('*.json.gz')},
-        'scoring_configuration_sha256':file_hash(ROOT/'paper_results/development_scoring.json')}
+        'scoring_configuration_sha256':file_hash(config_file),'scope':args.scope,'paper_item':table_id}
     (args.out/'REPORT.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
-    print(json.dumps({k:report[k] for k in ('available_checks_passed','table3_text_replay_complete','metric_comparisons','complete_table_rows','printed_metric_cells_verified')}))
+    print(json.dumps({k:report[k] for k in ('available_checks_passed',complete_key,'metric_comparisons','complete_table_rows','printed_metric_cells_verified')}))
     return 0 if not mismatches and (args.available_only or not deferred) else 1
 
 

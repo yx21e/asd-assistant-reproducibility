@@ -139,3 +139,10 @@ counts, bootstrap summaries, subgroups, thresholds and error rates.
 paper_results/replay_coverage.json maps all 37 table/figure items to their
 actual verification level; a numeric count check is not labeled as fresh
 model execution.
+
+For Supplement Table 10's eleven additional configurations, see
+documentation/ADDITIONAL_DEVELOPMENT_RESCORING.md. The explicit supplement
+scope restores 252 responses and checks all 504 Faithfulness/AR values and
+22 printed metric cells from acquired text. It preserves the separate main
+development scope and uses configuration-bound scoring functions, not current
+defaults. This diagnostic set is not a new independent benchmark.

@@ -126,10 +126,10 @@
     {
       "id": "supplement_table_10",
       "label": "tab:numeric-ablation",
-      "verification_level": "numeric_aggregation",
+      "verification_level": "text_scoring_and_statistics",
       "input_scope": "additional_development",
-      "detail": "252 scored rows across eleven further configurations reproduce the numerical cells.",
-      "remaining": "Their original context/scoring-input recovery is separate from the 13 main configurations."
+      "detail": "252 responses across eleven further configurations; all 504 metrics and 22 printed cells are text-verified.",
+      "remaining": ""
     },
     {
       "id": "supplement_table_11",
