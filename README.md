@@ -129,3 +129,13 @@ the separate paper and lexical evaluation streams: 224 responses each over
 the same 28 questions. It recomputes Faithfulness/AR, grounding and topic-anchor
 recall, then verifies all 32 table cells and the corresponding plot values.
 These diagnostics are not a new independent test set.
+
+For the four synthesis analysis banks (20/100 Task 2 and 28/98 Task 3), see
+documentation/SYNTHESIS_BANK_RESCORING.md. Exact input links reuse the matched
+and development evidence packages, with 103 source-offset bibliography
+records for the curated sets. The scorer recomputes all four metrics and
+feeds the statistical checks from its own outputs, including citation-unit
+counts, bootstrap summaries, subgroups, thresholds and error rates.
+paper_results/replay_coverage.json maps all 37 table/figure items to their
+actual verification level; a numeric count check is not labeled as fresh
+model execution.

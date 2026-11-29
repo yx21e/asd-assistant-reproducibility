@@ -1,0 +1,303 @@
+{
+  "full_paper_complete": false,
+  "numeric_aggregation_is_not_text_scoring": true,
+  "text_scoring_is_not_fresh_training_or_generation": true,
+  "items": [
+    {
+      "id": "main_figure_1",
+      "label": "fig:overall-results",
+      "verification_level": "mixed_verification_scopes",
+      "input_scope": "banks_and_structured_lookup",
+      "detail": "Synthesis panels derive from 246 rescored responses; Task 1 is checked from 1200 structured-lookup verification records.",
+      "remaining": "Task 1 verification records are not recovered original generated-output logs."
+    },
+    {
+      "id": "main_table_1",
+      "label": "tab:single-pipeline-rag-combined",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "matched",
+      "detail": "594 responses; task-scoped citation scoring and paired-bootstrap/statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "main_table_2",
+      "label": "tab:external-matched-current",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "primary",
+      "detail": "1416 response records; acquired evidence and raw/final answer metrics.",
+      "remaining": ""
+    },
+    {
+      "id": "main_table_3",
+      "label": "tab:evidence-construction-checks",
+      "verification_level": "partial_text_scoring",
+      "input_scope": "development",
+      "detail": "308 AR values and 306 Faithfulness values verified.",
+      "remaining": "Two original external judge/refined-retrieval traces are missing; their Faithfulness values are not filled."
+    },
+    {
+      "id": "main_figure_2",
+      "label": "fig:task3-topic-prompt-heatmap",
+      "verification_level": "text_scoring_and_plot_values",
+      "input_scope": "banks",
+      "detail": "Topic/prompt heatmap and threshold values derive from recomputed bank metrics; exact layout identity is not claimed.",
+      "remaining": ""
+    },
+    {
+      "id": "main_figure_3",
+      "label": "fig:system-overview",
+      "verification_level": "retained_asset_checksum",
+      "input_scope": "system_diagram",
+      "detail": "Exact retained vector diagram; no empirical scoring target.",
+      "remaining": "Original editable drawing source is not supplied."
+    },
+    {
+      "id": "supplement_table_1",
+      "label": "tab:metric-audit",
+      "verification_level": "mixed_verification_scopes",
+      "input_scope": "banks_and_structured_lookup",
+      "detail": "246 synthesis citation-unit records are recomputed; Task 1 counts are a separate recorded-summary check.",
+      "remaining": "No fresh Task 1 model execution is inferred."
+    },
+    {
+      "id": "supplement_table_2",
+      "label": "tab:overlap-audit",
+      "verification_level": "record_identity_counts",
+      "input_scope": "overlap",
+      "detail": "Exact hashed identity intersections are recomputed; no answer-scoring target.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_3",
+      "label": "tab:query-bank-construction",
+      "verification_level": "record_identity_counts",
+      "input_scope": "query_banks",
+      "detail": "Bank sizes, exclusions and topic frequencies are checked from distributed query metadata.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_4",
+      "label": "tab:recorded-adapter-training",
+      "verification_level": "recorded_configuration",
+      "input_scope": "training",
+      "detail": "Recorded training parameters are verified.",
+      "remaining": "This is not fresh training or supplied model weights."
+    },
+    {
+      "id": "supplement_table_5",
+      "label": "tab:index-snapshot-inventory",
+      "verification_level": "recorded_configuration",
+      "input_scope": "index_metadata",
+      "detail": "Six recorded index counts are recounted from per-row digests.",
+      "remaining": "This is not full index reconstruction."
+    },
+    {
+      "id": "supplement_table_6",
+      "label": "tab:routing-diagnostics",
+      "verification_level": "record_identity_counts",
+      "input_scope": "banks",
+      "detail": "Routing totals are recomputed from expected/predicted task labels.",
+      "remaining": "No router inference is rerun by this check."
+    },
+    {
+      "id": "supplement_table_7",
+      "label": "tab:intent-boundary-diagnostic",
+      "verification_level": "record_identity_counts",
+      "input_scope": "boundary_routing",
+      "detail": "Boundary-diagnostic route counts are checked from 140 retained records.",
+      "remaining": "Separate input/execution reproducibility remains unverified."
+    },
+    {
+      "id": "supplement_table_8",
+      "label": "tab:single-pipeline-rag-baseline",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "matched",
+      "detail": "594 responses; task-scoped citation scoring and paired-bootstrap/statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_9",
+      "label": "tab:single-pipeline-rag-ci",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "matched",
+      "detail": "594 responses; task-scoped citation scoring and paired-bootstrap/statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_10",
+      "label": "tab:numeric-ablation",
+      "verification_level": "numeric_aggregation",
+      "input_scope": "additional_development",
+      "detail": "252 scored rows across eleven further configurations reproduce the numerical cells.",
+      "remaining": "Their original context/scoring-input recovery is separate from the 13 main configurations."
+    },
+    {
+      "id": "supplement_table_11",
+      "label": "tab:matched-weight-sensitivity",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "matched",
+      "detail": "594 responses; task-scoped citation scoring and paired-bootstrap/statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_12",
+      "label": "tab:task3-optional-rag-stack",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "settings",
+      "detail": "Eight settings over the same 28 questions; 224 paper and 224 lexical responses kept separate.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_figure_1",
+      "label": "fig:memory-ablation-tradeoff",
+      "verification_level": "partial_text_scoring",
+      "input_scope": "development_and_settings",
+      "detail": "Evidence-settings values are text-verified; development AR is complete and Faithfulness is partial.",
+      "remaining": "The two missing development judge traces also affect this combined figure scope."
+    },
+    {
+      "id": "supplement_table_13",
+      "label": "tab:external-coverage",
+      "verification_level": "record_identity_counts",
+      "input_scope": "external_direct_answer",
+      "detail": "Coverage/denominator counts are checked from retained records.",
+      "remaining": "398 original direct-answer requests remain unavailable."
+    },
+    {
+      "id": "supplement_table_14",
+      "label": "tab:large-sample-robustness",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "banks",
+      "detail": "Recomputed Faithfulness, AR, CSR and CVR for all 246 bank records feed these statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_15",
+      "label": "tab:threshold-sweep",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "banks",
+      "detail": "Recomputed Faithfulness, AR, CSR and CVR for all 246 bank records feed these statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_figure_2",
+      "label": "fig:threshold-sweep",
+      "verification_level": "text_scoring_and_plot_values",
+      "input_scope": "banks",
+      "detail": "Topic/prompt heatmap and threshold values derive from recomputed bank metrics; exact layout identity is not claimed.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_16",
+      "label": "tab:bootstrap-stability",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "banks",
+      "detail": "Recomputed Faithfulness, AR, CSR and CVR for all 246 bank records feed these statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_17",
+      "label": "tab:percentile-diagnostics",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "banks",
+      "detail": "Recomputed Faithfulness, AR, CSR and CVR for all 246 bank records feed these statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_18",
+      "label": "tab:task2-group-robustness",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "banks",
+      "detail": "Recomputed Faithfulness, AR, CSR and CVR for all 246 bank records feed these statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_19",
+      "label": "tab:task2-multifactor-robustness",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "banks",
+      "detail": "Recomputed Faithfulness, AR, CSR and CVR for all 246 bank records feed these statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_20",
+      "label": "tab:task3-topic-robustness",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "banks",
+      "detail": "Recomputed Faithfulness, AR, CSR and CVR for all 246 bank records feed these statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_21",
+      "label": "tab:task3-prompt-topic-matrix",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "banks",
+      "detail": "Recomputed Faithfulness, AR, CSR and CVR for all 246 bank records feed these statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_22",
+      "label": "tab:error-rate-diagnostics",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "banks",
+      "detail": "Recomputed Faithfulness, AR, CSR and CVR for all 246 bank records feed these statistical checks.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_23",
+      "label": "tab:failure-summary",
+      "verification_level": "qualitative_taxonomy",
+      "input_scope": "descriptive",
+      "detail": "Qualitative error categories, not a numerical experiment or expert-labeled gold set.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_24",
+      "label": "tab:new-question-diagnostic",
+      "verification_level": "numeric_aggregation",
+      "input_scope": "new_question_diagnostic",
+      "detail": "Retained diagnostic counts and numerical cells are verified.",
+      "remaining": "Independent public text-scoring coverage needs its own source audit."
+    },
+    {
+      "id": "supplement_table_25",
+      "label": "tab:evidence-change-response",
+      "verification_level": "record_identity_counts",
+      "input_scope": "evidence_change",
+      "detail": "Condition-level output-identity changes are recomputed from 96 exact answer-hash records.",
+      "remaining": "Hash equality checks do not constitute fresh generation of all conditions."
+    },
+    {
+      "id": "supplement_table_26",
+      "label": "tab:prospective-primary",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "primary",
+      "detail": "1416 response records; acquired evidence and raw/final answer metrics.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_27",
+      "label": "tab:prospective-withheld",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "primary",
+      "detail": "1416 response records; acquired evidence and raw/final answer metrics.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_28",
+      "label": "tab:completion-budget",
+      "verification_level": "text_scoring_and_statistics",
+      "input_scope": "primary",
+      "detail": "1416 response records; acquired evidence and raw/final answer metrics.",
+      "remaining": ""
+    },
+    {
+      "id": "supplement_table_29",
+      "label": "tab:external-baselines-numeric",
+      "verification_level": "numeric_aggregation",
+      "input_scope": "external_direct_answer",
+      "detail": "The numerical external direct-answer comparison is replayed.",
+      "remaining": "Local text rescoring is not yet a complete public input/request-recovery proof."
+    }
+  ]
+}

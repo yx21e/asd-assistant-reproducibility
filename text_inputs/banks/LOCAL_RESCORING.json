@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "records": 246,
+  "banks": {
+    "task2_curated": 20,
+    "task2_large": 100,
+    "task3_curated": 28,
+    "task3_large": 98
+  },
+  "metric_and_count_comparisons": 1476,
+  "citation_unit_records_verified": 246,
+  "max_abs_difference": {
+    "faithfulness": 1.7236490712502217e-07,
+    "ar": 3.5762786865234375e-07,
+    "csr": 0.0,
+    "cvr": 0.0,
+    "citation_count": 0.0,
+    "verified_citation_count": 0.0
+  },
+  "statistics_checks": 79,
+  "citation_table_checks": 523,
+  "threshold_plot_values_verified": 64,
+  "heatmap_cells_verified": 21,
+  "scatter_points_verified": 198,
+  "synthesis_bank_text_replay_complete": true,
+  "full_paper_complete": false,
+  "source_context_provenance": {
+    "large": "original_selected_context_log",
+    "curated": "run_bound_reconstruction"
+  },
+  "task1_rescored": false,
+  "additional_development_configurations_rescored": false,
+  "new_answers": 0,
+  "paid_api_calls": 0,
+  "additional_network_requests": 0,
+  "input_sha256": {
+    "matched": {
+      "answers.json.gz": "2fce62b128f6edefe6cd81f840bb5538c6b7a8f6c3c5c5bfe2c0d81d48e75fe1",
+      "bibliography.json.gz": "f016eb071b4b5ae7dcc3ee88aec17db8ddcfb8a54ec61af4f0ccb7ba4a273947",
+      "contexts.json.gz": "40f06b561acfad3d419670e40d9980a08d4e99bcaee257fe4f9487d002bc6035",
+      "context_recipes.json.gz": "fbb790c8ae5846ee3cb8242e9cc0bd5fa850a370b145e546434018a3c3a5b437",
+      "queries.json.gz": "f6cdb9bfe08ad381d04631f35cc4b80d185ec490543057a63060a79c211b1181",
+      "query_recipes.json.gz": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368"
+    },
+    "development": {
+      "answers.json.gz": "d730461ff0c83ee58ea7639fdc93e659f2a1c7ca24d659f788d1678a6dda8340",
+      "contexts.json.gz": "af5e9d4a53ce3cc8330d90d549b56e749ea2aacd9b51a267b375708416e8912b",
+      "context_recipes.json.gz": "f853d546776307b5b0695cc7ebe227ffd7a4ac685174973f47b54f86a9899e4c",
+      "queries.json.gz": "455c53af635fbd8668b3aa94f68265c4de661472fda861f09ae20507b17ebbae",
+      "query_recipes.json.gz": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368"
+    }
+  },
+  "bank_links_sha256": "78bef661083a57510e12a1cee389c9255ee1d54d8af8caf72155e949c66afc46",
+  "rescorer_sha256": "0a719baad18e5cfe991983c87cca7bf22f34b1415513609869ae7a5c0c2694ea",
+  "computed_output_sha256": "05a02fc8c9ab09ff2d71b494d64ceb2e6abcd9008aecd63fb9732ff737b543d2"
+}

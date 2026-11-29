@@ -1,0 +1,46 @@
+{
+  "curated_rows": 48,
+  "citation_records": 103,
+  "new_source_recipes": 0,
+  "additional_acquisition_roots": 0,
+  "source_prose_distributed": false,
+  "bibliography_index_hashes": [
+    {
+      "task": "task2",
+      "file_name": "task2_meta.jsonl",
+      "sha256": "b852ad7cf60cab3a4ecf7d0e90d56f2e82e3816d89933a061530cc2cff2a86d1"
+    },
+    {
+      "task": "task2",
+      "file_name": "task3_meta.jsonl",
+      "sha256": "f5ccb3e4c947bd2e01a20be7e0aa3b6a663cd2670cdd82a64506585e104bb4c8"
+    },
+    {
+      "task": "task3",
+      "file_name": "task2_meta.jsonl",
+      "sha256": "d6797d6f4fcf55156d95dca9a018fabcfda80b6210fd86ab93e6cade4af1336e"
+    },
+    {
+      "task": "task3",
+      "file_name": "task3_meta.jsonl",
+      "sha256": "f5ccb3e4c947bd2e01a20be7e0aa3b6a663cd2670cdd82a64506585e104bb4c8"
+    }
+  ],
+  "metadata_review": [],
+  "original_lookup_absences": [
+    {
+      "task": "task3",
+      "kind": "pmid",
+      "key_sha256": "c81a1d1de17ee7e18d8c0a2cc8a512834ebcfa1b77af691ceb937b19f5a0fb9e"
+    },
+    {
+      "task": "task3",
+      "kind": "pmid",
+      "key_sha256": "a1a7e7ad2c899e0e90eebfa3ec146d61966629d2dbf50b3280c8d7322d9742fa"
+    }
+  ],
+  "dependency_scopes": [
+    "matched",
+    "development"
+  ]
+}

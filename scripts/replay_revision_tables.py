@@ -6,10 +6,10 @@ from pathlib import Path
 from replay_reported_tables import tex_rows
 
 
-def verify(root):
-    banks={k:[json.loads(s) for s in (root/'evidence/historical'/f'{k}.jsonl').read_text().splitlines()]
+def verify(root, banks_override=None, units_override=None):
+    banks=banks_override if banks_override is not None else {k:[json.loads(s) for s in (root/'evidence/historical'/f'{k}.jsonl').read_text().splitlines()]
            for k in ('task2_curated','task2_large','task3_curated','task3_large')}
-    units=json.loads((root/'evidence/historical/citation_unit_counts.json').read_text())
+    units=units_override if units_override is not None else json.loads((root/'evidence/historical/citation_unit_counts.json').read_text())
     table=tex_rows(root/'latex/tables/table_metric_audit.tex')
     lookup={r[0]:r for r in table}
     checks=[]

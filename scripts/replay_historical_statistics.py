@@ -8,8 +8,8 @@ from pathlib import Path
 from replay_reported_tables import tex_rows
 
 
-def verify(root):
-    data = {name: [json.loads(s) for s in (root / 'evidence/historical' / (name+'.jsonl')).read_text(encoding='utf-8').splitlines()]
+def verify(root, banks=None, include_development=True):
+    data = banks if banks is not None else {name: [json.loads(s) for s in (root / 'evidence/historical' / (name+'.jsonl')).read_text(encoding='utf-8').splitlines()]
             for name in ('task2_curated', 'task2_large', 'task3_curated', 'task3_large')}
     checks = []
 
@@ -93,8 +93,9 @@ def verify(root):
         # The current table's CSR/CVR columns are point estimates, not bootstrap summaries.
         check('bootstrap-table citation point estimates '+cells[0], cells[5:] == [fmt(mean(members, k)) for k in ('csr','cvr')])
 
-    development = json.loads((root / 'evidence/historical/development_scores.json').read_text(encoding='utf-8'))
-    for group, file in (('main', 'table_development_diagnostics.tex'), ('supplement', 'table_numeric_ablation.tex')):
+    development = json.loads((root / 'evidence/historical/development_scores.json').read_text(encoding='utf-8')) if include_development else []
+    groups = (('main', 'table_development_diagnostics.tex'), ('supplement', 'table_numeric_ablation.tex')) if include_development else ()
+    for group, file in groups:
         rows = tex_rows(root / 'latex/tables' / file)
         selected = [r for r in development if r['group'] == group]
         check('development rows '+group, len(rows) == len(selected))
@@ -105,7 +106,7 @@ def verify(root):
                 fmt(mean(scores, 'faithfulness')), fmt(mean(scores, 'ar'))])
     return {'passed': True, 'checks': len(checks), 'historical_bank_rows': sum(map(len, data.values())),
             'development_rows': sum(len(r['scores']) for r in development),
-            'scope': 'Saved-score statistics for eleven historical table files, not raw-text rescoring.',
+            'scope': 'Statistics from caller-supplied bank metrics.' if banks is not None else 'Saved-score statistics for eleven historical table files, not raw-text rescoring.',
             'warnings': ['Historical curated and development contexts are not retained in these records.'],
             'corrected_table_checks': 'replay_revision_tables.py verifies the corrected multifactor cells and citation units.'}
 
