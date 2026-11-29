@@ -46,6 +46,7 @@ current coverage: 32 tables and five figures, including nonexperimental items.
 | Parameter checks | scripts/replay_method_records.py checks recorded settings, 748 actual API requests and evaluator expressions |
 | Assertion locations | paper_results/prose_coverage.json links paper locations and paragraph hashes to executed checks |
 | Text rescoring | scripts/rescore_primary_text.py uses exact retained answers/evidence and the pinned embedding assets |
+| Matched text rescoring | scripts/rescore_matched_text.py recomputes Table 1 metrics, including CSR/CVR, from exact acquired inputs |
 | Plot calculations | scripts/derive_plot_values.py computes plotted scores, threshold rates and topic-hit rates from query records |
 | Runtime inspection | code_inspection/ contains the retained generation, retrieval and evaluator code |
 | Paper assertions | paper_results/inventory.json maps each compiled table/figure to its inputs and expected cells |
@@ -108,3 +109,9 @@ the released answer/query recipes, this enables exact text rescoring of all
 1,416 primary response records without importing private evidence. All 11,328
 metric comparisons passed. Other experiment text scopes, citation-metric raw
 inputs and fresh execution remain separate completion requirements.
+
+For the matched retrieval comparison, documentation/MATCHED_TEXT_RESCORING.md
+provides the acquisition, text-scoring and bootstrap commands. They cover all
+594 responses for 198 queries, including exact task-scoped citation records.
+The recomputed metrics generate Table 1 and feed its paired intervals and
+weight-sensitivity summaries without substituting stored scores.

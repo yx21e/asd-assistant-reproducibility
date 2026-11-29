@@ -1,0 +1,21 @@
+{
+  "ast_identical": true,
+  "sources": [
+    {
+      "source_file": "code_inspection/autism_gpt_mvp.py",
+      "sha256": "95547021d7989deb9f8c7ddf2476e635ee7340d65d8bba4b7445b8b58794b083",
+      "functions": [
+        "_repair_mojibake",
+        "_norm_space"
+      ]
+    },
+    {
+      "source_file": "code_inspection/evaluate_paper_style.py",
+      "sha256": "f3f1c0c683ba9b22489cb360c510a4d6c4a82009df3fb0dcdfcac5f7ae8c248c",
+      "functions": [
+        "normalize_text",
+        "normalize_title"
+      ]
+    }
+  ]
+}

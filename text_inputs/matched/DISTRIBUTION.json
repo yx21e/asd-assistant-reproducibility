@@ -1,0 +1,16 @@
+{
+  "records": 594,
+  "queries": 198,
+  "published_queries": 198,
+  "direct_answer_fields": 1,
+  "source_offset_answers": 593,
+  "published_numeric_contexts": 203,
+  "selected_contexts": 1183,
+  "citation_records": 440,
+  "source_roots_requiring_acquisition": 686,
+  "rights_review": "RIGHTS_REVIEW.json",
+  "copied_text_screen": "12-token overlap against selected contexts and verified citation source documents; not a guarantee against unknown sources.",
+  "recipe_roundtrip_passed": true,
+  "source_prose_redistributed": false,
+  "whole_paper_complete": false
+}

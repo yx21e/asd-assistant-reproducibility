@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "table_1": [
+    {
+      "task": "task2",
+      "configuration": "task_conditioned",
+      "n": 100,
+      "faithfulness": 0.8645743331332539,
+      "ar": 0.9628352785110473,
+      "csr": 0.99,
+      "cvr": 1.0,
+      "ar_without_question_lead": 0.8764475178718567
+    },
+    {
+      "task": "task2",
+      "configuration": "shared_pool_retained_selection",
+      "n": 100,
+      "faithfulness": 0.8610219887041363,
+      "ar": 0.9628352785110473,
+      "csr": 0.99,
+      "cvr": 1.0,
+      "ar_without_question_lead": 0.8764475178718567
+    },
+    {
+      "task": "task2",
+      "configuration": "shared_pool_plain_topk",
+      "n": 100,
+      "faithfulness": 0.8515899293237204,
+      "ar": 0.9628352785110473,
+      "csr": 0.3,
+      "cvr": 0.6,
+      "ar_without_question_lead": 0.8869903212785721
+    },
+    {
+      "task": "task3",
+      "configuration": "task_conditioned",
+      "n": 98,
+      "faithfulness": 0.942290895103242,
+      "ar": 0.9784952967750783,
+      "csr": 1.0,
+      "cvr": 0.9889455782312925,
+      "ar_without_question_lead": 0.8102133857960604
+    },
+    {
+      "task": "task3",
+      "configuration": "shared_pool_retained_selection",
+      "n": 98,
+      "faithfulness": 0.9409920165493835,
+      "ar": 0.9784952967750783,
+      "csr": 1.0,
+      "cvr": 0.9695578231292517,
+      "ar_without_question_lead": 0.8150601180232301
+    },
+    {
+      "task": "task3",
+      "configuration": "shared_pool_plain_topk",
+      "n": 98,
+      "faithfulness": 0.9394809000264979,
+      "ar": 0.9773936727825476,
+      "csr": 0.9782312925170068,
+      "cvr": 0.9782312925170068,
+      "ar_without_question_lead": 0.8226966505147972
+    }
+  ],
+  "printed_main_table_rows_verified": 6,
+  "bootstrap": {
+    "passed": true,
+    "numpy_version": "2.1.3",
+    "saved_output_count": 594,
+    "resamples_per_interval": 5000,
+    "seed": 20261112,
+    "rng_restarted_for_each_interval": true,
+    "group_intervals": 48,
+    "paired_query_intervals": 32,
+    "paired_cluster_intervals": 32,
+    "weight_sensitivity_intervals": 36,
+    "total_intervals": 148,
+    "printed_supplement_rows_checked": 7,
+    "numeric_checks": 832,
+    "max_absolute_difference": 2.565979957507014e-08,
+    "absolute_tolerance": 1e-06,
+    "new_model_outputs": 0,
+    "metric_rescoring": false,
+    "scope": "Reproduces the retained matched-study bootstrap numerically; does not establish independence, expert validity or generalization.",
+    "metric_inputs": "Supplied complete text-rescoring output; original grouping and request metadata are preserved.",
+    "text_score_file_sha256": "2d2a35669769d2b96313d21d8fce6d5616d41374f0691653e05a922fa69e3125"
+  },
+  "text_score_file_sha256": "2d2a35669769d2b96313d21d8fce6d5616d41374f0691653e05a922fa69e3125",
+  "metric_inputs": "Actual per-answer text rescoring; no aggregate score substitution."
+}

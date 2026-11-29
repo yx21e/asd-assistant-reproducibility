@@ -37,6 +37,16 @@ class AcquisitionTests(unittest.TestCase):
     def test_direct_node_title_supported(self):
         self.assertTrue(any(s.startswith('Test. Abstract:') for s in self.rendered))
 
+    def test_observed_absent_abstract_preserves_empty_body(self):
+        article = ET.fromstring(XML).find('PubmedArticle')
+        parent = article.find('./MedlineCitation/Article')
+        parent.remove(parent.find('Abstract'))
+        citation = article.find('MedlineCitation')
+        citation.remove(citation.find('OtherAbstract'))
+        rendered = candidates(article)
+        self.assertIn('Test gene study.. Abstract: ',rendered)
+        self.assertNotIn('Test gene study.. Abstract: Invented evidence.',rendered)
+
     def test_other_abstract_supported(self):
         self.assertTrue(any('Abstract: First evidence. Second evidence.' in s for s in self.rendered))
 

@@ -113,7 +113,8 @@ def run(root, out, render=False, tests=True):
                 ('method_records',[str(root/'scripts/replay_method_records.py'),'--out',str(out/'method_records')]),
                 ('prose_coverage',[str(root/'scripts/verify_prose_coverage.py'),'--results',str(out/'numerical_prose'),
                     '--records',str(out/'narrative_records'),'--methods',str(out/'method_records'),'--out',str(out/'prose_coverage')]),
-                ('text_distribution',[str(root/'scripts/verify_text_release.py')])]
+                ('text_distribution',[str(root/'scripts/verify_text_release.py')]),
+                ('matched_text_distribution',[str(root/'scripts/verify_matched_release.py')])]
     if tests:
         commands.extend([
             ('source_bound_tests',['-m','unittest','discover','-s',str(root/'prospective_20261126/tests'),'-v']),

@@ -67,3 +67,11 @@ Use scripts/reproduce_paper.py as the entry point. It always records the
 remaining gates in REPORT.json and fails by default when any remain.
 The explicit --available-only option is for inspecting the supported subset.
 No missing observation is imputed and no evaluator or paper result is changed.
+
+## Matched-comparison text replay
+
+The separate command chain in MATCHED_TEXT_RESCORING.md now recomputes all
+594 matched responses, including CSR/CVR, from acquired exact text inputs.
+It generates Main Table 1 and feeds the related paired intervals and weight
+sensitivity summaries. This availability is separate from the offline
+statistical replay above; other experiment text scopes remain unfinished.

@@ -96,7 +96,10 @@
           "0.8227"
         ]
       ],
-      "retained_table": "latex/tables/table_single_pipeline_rag_combined.tex"
+      "retained_table": "latex/tables/table_single_pipeline_rag_combined.tex",
+      "text_replay_documentation": "documentation/MATCHED_TEXT_RESCORING.md",
+      "text_replay_response_count": 594,
+      "text_replay_scope": "Retained answer/evidence and task-scoped citation rescoring; recomputed metrics feed the matched bootstrap and sensitivity summaries."
     },
     {
       "id": "main_table_2",
@@ -772,7 +775,10 @@
           "48/98"
         ]
       ],
-      "retained_table": "latex/tables/table_single_pipeline_rag_baseline.tex"
+      "retained_table": "latex/tables/table_single_pipeline_rag_baseline.tex",
+      "text_replay_documentation": "documentation/MATCHED_TEXT_RESCORING.md",
+      "text_replay_response_count": 594,
+      "text_replay_scope": "Retained answer/evidence and task-scoped citation rescoring; recomputed metrics feed the matched bootstrap and sensitivity summaries."
     },
     {
       "id": "supplement_table_9",
@@ -836,7 +842,10 @@
           "[-0.0159, -0.0052]"
         ]
       ],
-      "retained_table": "latex/tables/table_single_pipeline_rag_ci.tex"
+      "retained_table": "latex/tables/table_single_pipeline_rag_ci.tex",
+      "text_replay_documentation": "documentation/MATCHED_TEXT_RESCORING.md",
+      "text_replay_response_count": 594,
+      "text_replay_scope": "Retained answer/evidence and task-scoped citation rescoring; recomputed metrics feed the matched bootstrap and sensitivity summaries."
     },
     {
       "id": "supplement_table_10",
@@ -974,7 +983,10 @@
           "0.9739"
         ]
       ],
-      "retained_table": "latex/tables/table_matched_weight_sensitivity.tex"
+      "retained_table": "latex/tables/table_matched_weight_sensitivity.tex",
+      "text_replay_documentation": "documentation/MATCHED_TEXT_RESCORING.md",
+      "text_replay_response_count": 594,
+      "text_replay_scope": "Retained answer/evidence and task-scoped citation rescoring; recomputed metrics feed the matched bootstrap and sensitivity summaries."
     },
     {
       "id": "supplement_table_12",

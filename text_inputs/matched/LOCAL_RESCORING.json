@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "records": 594,
+  "metric_and_count_comparisons": 5940,
+  "citation_diagnostic_comparisons": 594,
+  "metrics": [
+    "faithfulness",
+    "ar",
+    "ar_without_question_lead",
+    "equal_unit_faithfulness",
+    "G",
+    "S",
+    "csr",
+    "cvr"
+  ],
+  "max_abs_difference": {
+    "faithfulness": 7.035302340696603e-08,
+    "ar": 0.0,
+    "ar_without_question_lead": 2.980232238769531e-07,
+    "equal_unit_faithfulness": 8.195638656616211e-08,
+    "G": 0.0,
+    "S": 1.7783680905658628e-07,
+    "csr": 0.0,
+    "cvr": 0.0
+  },
+  "mismatches": [],
+  "tolerance": 1e-06,
+  "citation_mode": "paper_proxy",
+  "scope": "Matched retrieval Table 1 saved-answer scoring, including task-scoped CSR/CVR.",
+  "fresh_training_or_generation": false,
+  "paid_api_calls": 0,
+  "whole_paper_complete": false
+}

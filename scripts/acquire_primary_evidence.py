@@ -47,7 +47,7 @@ def pmc_abstracts(raw, pmid):
 def candidates(article):
     title = article.find('./MedlineCitation/Article/ArticleTitle')
     abstracts = article.findall('./MedlineCitation/Article/Abstract/AbstractText')
-    if title is None or not abstracts:
+    if title is None:
         return set()
     def norm(text):
         return re.sub(r'\s+', ' ', text).strip()
@@ -211,8 +211,9 @@ def main():
                                             'local_acquisition_only': True, 'pmid': pmid, 'pmcid': pmcid}
     for name in ('answers.json.gz', 'queries.json.gz'):
         (args.out / name).write_bytes((args.inputs / name).read_bytes())
-    if (args.inputs / 'query_recipes.json.gz').exists():
-        (args.out / 'query_recipes.json.gz').write_bytes((args.inputs / 'query_recipes.json.gz').read_bytes())
+    for optional in ('query_recipes.json.gz', 'context_recipes.json.gz', 'bibliography.json.gz'):
+        if (args.inputs / optional).exists():
+            (args.out / optional).write_bytes((args.inputs / optional).read_bytes())
     (args.out / 'contexts.json.gz').write_bytes(gzip.compress(json.dumps(list(contexts.values()),
         ensure_ascii=False, separators=(',', ':')).encode('utf-8'), mtime=0))
     report = {'context_count': len(contexts), 'expected_contexts': len(expected),

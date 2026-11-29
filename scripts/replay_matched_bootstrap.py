@@ -1,4 +1,4 @@
-"""Reproduce retained matched-study intervals, not model outputs or metric scores."""
+"""Reproduce matched-study intervals from recorded or text-rescored metrics."""
 import argparse
 import csv
 import hashlib
@@ -115,12 +115,30 @@ def check_printed_table(path, paired):
     return len(rows)
 
 
-def replay(root):
+def apply_text_scores(rows, rescored):
+    key = lambda r: (r['task'],r['example_id'],r['configuration'])
+    indexed = {key(r):r for r in rescored}
+    if len(indexed)!=len(rescored) or set(indexed)!={key(r) for r in rows}:
+        raise ValueError('Text rescoring must cover each matched identity exactly once')
+    result=[]
+    for original in rows:
+        scored=indexed[key(original)]
+        if any(isinstance(scored.get(m),bool) or not isinstance(scored.get(m),(int,float))
+               or not math.isfinite(scored[m]) for m in METRICS):
+            raise ValueError('Missing or nonfinite recomputed metric')
+        result.append(dict(original,**{m:scored[m] for m in METRICS}))
+    return result
+
+
+def replay(root, text_scores=None):
     protocol = json.loads((root/"documentation/bootstrap_protocol.json").read_text(encoding="utf-8"))
     if (protocol["seed"], protocol["resamples"], protocol["quantile_method"]) != (20261112, 5000, "linear"):
         raise ValueError("Protocol differs from the inspected retained analysis; no tuning overrides are accepted")
     with (root/"evidence/matched/outputs.jsonl").open(encoding="utf-8") as stream:
         rows = [json.loads(line) for line in stream if line.strip()]
+    if text_scores is not None:
+        with text_scores.open(encoding='utf-8') as stream:
+            rows = apply_text_scores(rows,[json.loads(line) for line in stream if line.strip()])
     groups = validate_rows(rows, protocol)
     aggregate, paired, sensitivity = [], [], []
     for (task,arm),group in groups.items():
@@ -155,10 +173,12 @@ def replay(root):
                 sensitivity.append({"task":task,"configuration":arm,"G_weight":weight,
                     "n_with_units":len(group),"mean":mean,"CI_low":low,"CI_high":high})
     base = root/"evidence/matched"
+    # Float32 embedding reruns use the same declared tolerance as text scoring.
+    tolerance = 1e-6 if text_scores is not None else protocol['absolute_tolerance']
     comparisons = {
-        "aggregate":compare_rows(read_csv(base/"results.csv"),aggregate,("task","configuration","metric"),"aggregate",protocol["absolute_tolerance"]),
-        "paired":compare_rows(read_csv(base/"paired_comparisons.csv"),paired,("task","contrast","metric"),"paired",protocol["absolute_tolerance"]),
-        "weight_sensitivity":compare_rows(read_csv(base/"weight_sensitivity.csv"),sensitivity,("task","configuration","G_weight"),"weight",protocol["absolute_tolerance"])}
+        "aggregate":compare_rows(read_csv(base/"results.csv"),aggregate,("task","configuration","metric"),"aggregate",tolerance),
+        "paired":compare_rows(read_csv(base/"paired_comparisons.csv"),paired,("task","contrast","metric"),"paired",tolerance),
+        "weight_sensitivity":compare_rows(read_csv(base/"weight_sensitivity.csv"),sensitivity,("task","configuration","G_weight"),"weight",tolerance)}
     table_rows = check_printed_table(root/"latex/tables/table_single_pipeline_rag_ci.tex",paired)
     summary = {"passed":True,"numpy_version":np.__version__,"saved_output_count":len(rows),
         "resamples_per_interval":protocol["resamples"],"seed":protocol["seed"],"rng_restarted_for_each_interval":True,
@@ -166,8 +186,11 @@ def replay(root):
         "weight_sensitivity_intervals":len(sensitivity),"total_intervals":len(aggregate)+2*len(paired)+len(sensitivity),
         "printed_supplement_rows_checked":table_rows,"numeric_checks":sum(v["numeric_checks"] for v in comparisons.values()),
         "max_absolute_difference":max(v["max_absolute_error"] for v in comparisons.values()),
-        "absolute_tolerance":protocol["absolute_tolerance"],"new_model_outputs":0,"metric_rescoring":False,
+        "absolute_tolerance":tolerance,"new_model_outputs":0,"metric_rescoring":False,
         "scope":"Reproduces the retained matched-study bootstrap numerically; does not establish independence, expert validity or generalization."}
+    if text_scores is not None:
+        summary['metric_inputs']='Supplied complete text-rescoring output; original grouping and request metadata are preserved.'
+        summary['text_score_file_sha256']=hashlib.sha256(text_scores.read_bytes()).hexdigest()
     return {"summary":summary,"comparisons":comparisons,
             "reproduced":{"matched_results":aggregate,"paired_comparisons":paired,"weight_sensitivity":sensitivity}}
 
@@ -175,9 +198,10 @@ def replay(root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root",type=Path,default=Path(__file__).resolve().parents[1])
+    parser.add_argument('--text-scores',type=Path,help='Complete RESCORED.jsonl from rescore_matched_text.py; no missing rows or metric substitution')
     parser.add_argument("--output",type=Path,help="Optional new JSON report beneath the package's reproduced/ directory")
     args = parser.parse_args()
-    report = replay(args.root)
+    report = replay(args.root,args.text_scores)
     if args.output:
         output = args.output.resolve()
         if not output.is_relative_to((args.root/"reproduced").resolve()) or output.exists():

@@ -18,6 +18,12 @@ One additional CC BY excerpt includes its source identity and attribution.
 Two more restrictive article licenses remain acquisition-only: their article
 prose is not redistributed. Frozen keyword/category metadata and the content
 review are recorded in text_inputs/primary/INPUT_REVIEW_EXTENSION.json.
+The matched-comparison package uses the same boundary: 203 reviewed generated
+numeric templates are distributed, while article title/abstract content is
+obtained locally using PMID-bound hash checks. Exact source-offset recipes,
+generated wrappers and bibliographic indexing fields restore answer/evidence
+and citation strings. The package does not redistribute the downloaded source
+XML or claim a license to the underlying databases.
 No permission is inferred for unreviewed passages, restricted database
 contents, full traces or text copied from sources outside the checked inputs.
 The original retained artifacts are not overwritten. Field projections are
