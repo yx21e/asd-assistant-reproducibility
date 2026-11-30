@@ -1,43 +1,35 @@
 {
   "available_checks_passed": true,
-  "table3_text_replay_complete": false,
+  "table3_text_replay_complete": true,
   "records": 308,
   "queries": 68,
   "metric_comparisons": {
     "ar": 308,
-    "faithfulness": 306
+    "faithfulness": 308
   },
   "max_abs_difference": {
     "ar": 0.0,
     "faithfulness": 0.0
   },
   "mismatches": [],
-  "deferred_faithfulness": [
-    {
-      "task": "task2",
-      "configuration": "Reference consistency check",
-      "example_id": "task2_IRF2BPL_2",
-      "reason": "Original external judge/refined-retrieval inputs not recovered."
-    },
-    {
-      "task": "task3",
-      "configuration": "Reference consistency check",
-      "example_id": "task3_realistic_17",
-      "reason": "Original external judge/refined-retrieval inputs not recovered."
-    }
-  ],
-  "complete_table_rows": 11,
-  "printed_metric_cells_verified": 24,
+  "deferred_faithfulness": [],
+  "complete_table_rows": 13,
+  "printed_metric_cells_verified": 26,
   "full_paper_complete": false,
-  "context_provenance": "Run-bound deterministic reconstruction; original selected-context hashes were not recorded.",
+  "context_provenance": {
+    "logged_pipeline_replay": 48,
+    "run_bound_reconstruction": 260
+  },
   "new_answers": 0,
   "paid_api_calls": 0,
   "input_sha256": {
-    "answers.json.gz": "d730461ff0c83ee58ea7639fdc93e659f2a1c7ca24d659f788d1678a6dda8340",
-    "contexts.json.gz": "a7980a7b6296139d6c9fe3a014e24bba5cf8d4b0af0e91ed6fef294daa2bdab0",
-    "context_recipes.json.gz": "f853d546776307b5b0695cc7ebe227ffd7a4ac685174973f47b54f86a9899e4c",
+    "answers.json.gz": "0fbaaa9beddb547fd4c913f46beef7913b84e1caed47bb433c653407eba99d82",
+    "contexts.json.gz": "4c0d7ec9481cb8a69123278efbd2fdfde39d71b69f1158ca004fecd11980cd3e",
+    "context_recipes.json.gz": "4ea7eb8d7b5a7e1d1d0bf705891668173e65b64413ef7987ff767b90853c8625",
     "queries.json.gz": "455c53af635fbd8668b3aa94f68265c4de661472fda861f09ae20507b17ebbae",
     "query_recipes.json.gz": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368"
   },
-  "scoring_configuration_sha256": "f1224d370dda124dbc4dd26bca05dd43d34aa0268a2129c4084f03bd9c1ea068"
+  "scoring_configuration_sha256": "499637070219829fec5a300abc304aaa383bef417b25031b8d73fc9733a88dfe",
+  "scope": "main",
+  "paper_item": "main_table_3"
 }

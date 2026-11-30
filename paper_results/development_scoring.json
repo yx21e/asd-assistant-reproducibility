@@ -374,7 +374,7 @@
       "model": "BAAI/bge-base-en-v1.5",
       "ar_mode": "full",
       "faithfulness_mode": "default",
-      "prediction_sha256": "52dab1f1334763b4c33cf03648e4d081b2964ae1a037dcd9aeaf96bcb0be309f",
+      "prediction_sha256": "8d8350ce8456e600ef19dc5f07f7d545b1937fc18a7279346688c2d499f6fdb3",
       "source_files_sha256": {
         "autism_gpt_mvp.py": "e8d762cb53035576ea6f3d618bf3590f07a41dbd1822fef6a04bec177f5a8fd4",
         "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",
@@ -940,7 +940,7 @@
       "model": "BAAI/bge-base-en-v1.5",
       "ar_mode": "full",
       "faithfulness_mode": "default",
-      "prediction_sha256": "27797c5d48608c8060700d7636cc0deff94a1b94ff98d11cca874a7da5393131",
+      "prediction_sha256": "973aa7706be4aa1a246377d17fd2790d9b66ea0295a06f2920bdcc8d5cef13e4",
       "source_files_sha256": {
         "autism_gpt_mvp.py": "e8d762cb53035576ea6f3d618bf3590f07a41dbd1822fef6a04bec177f5a8fd4",
         "evaluate_autism_gpt.py": "35ff26f80436a2883ffa0ea2ced4a1c85477ebfb1135a569e80876341244e05f",

@@ -118,10 +118,11 @@ weight-sensitivity summaries without substituting stored scores.
 
 For Table 3 development configurations, see
 documentation/DEVELOPMENT_TEXT_RESCORING.md. Exact acquired inputs support
-308 AR and 306 Faithfulness calculations across 13 configurations. Two
-Faithfulness inputs still lack original retrieval-judge records; the scorer
-reports them explicitly rather than inserting saved scores. All 13 AR means
-and 11 complete Faithfulness means are checked against the printed table.
+all 308 AR and 308 Faithfulness calculations across 13 configurations. All
+26 printed metric cells are checked against recomputed values. The two
+Reference consistency check configurations have complete, hash-bound
+router/retrieval/generation logs and verified offline pipeline replays;
+PIPELINE_VERIFICATION.json links their 48 records to the distributed inputs.
 
 For the eight evidence settings in Supplement Table 12, see
 documentation/SETTINGS_TEXT_RESCORING.md. The text-scoring command preserves

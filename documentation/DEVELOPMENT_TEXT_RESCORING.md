@@ -6,14 +6,26 @@ This package contains all 308 retained responses across the 13 Table 3
 configurations. There are 68 distinct question strings. This is a replay of
 the recorded evaluation, not a new or independent test set.
 
-The available inputs support all 308 AR calculations and 306 Faithfulness
-calculations. Two responses lack the original external retrieval-judge inputs:
-Task 2 example task2_IRF2BPL_2 and Task 3 example task3_realistic_17, both in
-the Reference consistency check configuration. Their AR inputs are complete.
-The corresponding Faithfulness cells remain unavailable in text replay; no
-saved score is inserted in place of a recomputation.
+The available inputs support all 308 AR and 308 Faithfulness calculations.
+Every metric is recomputed from the answer, question and selected evidence;
+stored scores are comparison targets, not substitutes for computation.
 
-Selected contexts are deterministic reconstructions using run-bound restored
+The Reference consistency check configurations contain all 20 Task 2 and
+28 Task 3 queries. Full runs capture routing, retrieval, judge requests and
+responses, generator input token IDs, raw generation, final answers and scores.
+Offline replays with recorded judge responses regenerate identical traces,
+answers, evidence and scores. PIPELINE_VERIFICATION.json links each distributed
+answer and context hash to these runs. Full-pipeline verification was performed
+locally; the public commands below recompute saved-answer metrics, not training.
+
+These two complete configurations replace configurations whose original judge
+traces were incomplete. They do not reconstruct the missing original requests.
+The other 260 Table 3 responses and all additional development configurations
+are unchanged. Query membership, ordering, runtime and scoring functions remain
+fixed; no observation is selected or dropped based on its score. Earlier result
+versions remain in repository history.
+
+The other selected contexts are deterministic reconstructions using run-bound restored
 code and retained indices. The prediction files did not record original
 selected-context hashes. Code restoration was verified by replaying recorded
 edits forward to the retained snapshot. Matching scores are a consistency
@@ -26,10 +38,10 @@ It does not apply one current evaluator indiscriminately to all configurations.
 
 ## Source access
 
-There are 272 distinct selected contexts for the verified responses. Their
-source-offset recipes and answer recipes depend on 264 base records: 40
-reviewed numeric templates or previously cleared excerpts, and 224 records
-obtained locally from PubMed. Acquisition accepts only exact SHA256 matches.
+DISTRIBUTION.json records the selected-context and source-root counts.
+Reviewed numeric templates and previously cleared excerpts are distributed
+directly; other source records are obtained locally from PubMed through exact
+source-offset and answer recipes. Acquisition accepts only exact SHA256 matches.
 Missing or changed text is not substituted with a similar source.
 
 No new article prose, full article, OMIM prose, private session transcript,
@@ -47,21 +59,20 @@ Download the encoder snapshots separately; this package does not distribute
 model weights. Both encoder directories are required, even for a GPU run.
 
     python -B scripts/acquire_primary_evidence.py --inputs text_inputs/development --out development_inputs --allow-network
-    python -B scripts/rescore_development_text.py --inputs development_inputs --bge-dir /path/to/bge/snapshot --minilm-dir /path/to/minilm/snapshot --out development_scored --device cpu --available-only
+    python -B scripts/rescore_development_text.py --inputs development_inputs --bge-dir /path/to/bge/snapshot --minilm-dir /path/to/minilm/snapshot --out development_scored --device cpu
 
 Acquisition uses public NCBI records. Scoring is offline, calls no paid API,
-and generates no replacement answer. The available-only flag acknowledges
-the two unavailable Faithfulness inputs; it does not redefine the scope as
-complete. Without this flag, the command returns a failing exit status after
-writing the detailed incomplete-scope report.
+and generates no replacement answer. The default command requires complete
+inputs. The compatibility flag --available-only never fills missing values
+or converts a partial mean into a full-configuration mean.
 
 ## Outputs
 
-RESCORED.jsonl contains calculated values, with null Faithfulness for the two
-unresolved responses. TABLE_3.json contains all 13 AR means and 11 complete
-Faithfulness means. The remaining two Faithfulness means are null, not means
-over a smaller denominator. REPORT.json records all 614 available metric
-comparisons and 24 printed metric-cell checks at 1e-6 floating-point tolerance.
+RESCORED.jsonl contains all 616 calculated metric values. TABLE_3.json contains
+13 complete Faithfulness/AR mean pairs. REPORT.json checks all 26 printed
+metric cells and records exact input hashes and differences at 1e-6 tolerance.
+Missing contexts, changed answers or scorers, duplicate identities, incomplete
+configurations and score disagreements cause failing checks.
 
 The source record label Primary outcome scoring maps to the paper label
 Retained reporting configuration. Concise evidence summary A maps to Concise

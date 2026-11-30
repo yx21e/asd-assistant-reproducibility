@@ -1,12 +1,12 @@
 {
   "records": 308,
-  "verified_context_records": 306,
-  "deferred_context_records": 2,
-  "unique_selected_contexts": 272,
-  "acquisition_roots": 264,
+  "verified_context_records": 308,
+  "deferred_context_records": 0,
+  "unique_selected_contexts": 275,
+  "acquisition_roots": 263,
   "distributed_roots": 40,
-  "source_offset_answers": 307,
-  "direct_answers": 1,
+  "source_offset_answers": 308,
+  "direct_answers": 0,
   "queries": 68,
   "recipe_roundtrip_passed": true,
   "full_paper_complete": false

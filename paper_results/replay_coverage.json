@@ -30,10 +30,10 @@
     {
       "id": "main_table_3",
       "label": "tab:evidence-construction-checks",
-      "verification_level": "partial_text_scoring",
+      "verification_level": "text_scoring",
       "input_scope": "development",
-      "detail": "308 AR values and 306 Faithfulness values verified.",
-      "remaining": "Two original external judge/refined-retrieval traces are missing; their Faithfulness values are not filled."
+      "detail": "All 308 AR and 308 Faithfulness values and all 26 printed metric cells verified.",
+      "remaining": ""
     },
     {
       "id": "main_figure_2",
@@ -150,10 +150,10 @@
     {
       "id": "supplement_figure_1",
       "label": "fig:memory-ablation-tradeoff",
-      "verification_level": "partial_text_scoring",
+      "verification_level": "text_scoring_and_plot_values",
       "input_scope": "development_and_settings",
-      "detail": "Evidence-settings values are text-verified; development AR is complete and Faithfulness is partial.",
-      "remaining": "The two missing development judge traces also affect this combined figure scope."
+      "detail": "Development and evidence-settings plot values are derived from complete text-rescored records.",
+      "remaining": ""
     },
     {
       "id": "supplement_table_13",

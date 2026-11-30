@@ -38,6 +38,14 @@ class DevelopmentInputTests(unittest.TestCase):
     def test_valid_input(self):
         self.assertEqual(self.execute()[0][0]['answer'],'Fixture answer.')
 
+    def test_logged_pipeline_context_is_accepted(self):
+        self.answers[0]['context_status']='logged_pipeline_replay'
+        self.assertEqual(self.execute()[0][0]['context_ids'],[self.key])
+
+    def test_logged_pipeline_requires_actual_context(self):
+        self.answers[0].update(context_status='logged_pipeline_replay',context_ids=[])
+        with self.assertRaises(ValueError):self.execute()
+
     def test_changed_answer_rejected(self):
         self.answers[0]['answer']='Changed'
         with self.assertRaises(ValueError):self.execute()

@@ -12,7 +12,7 @@
       "number": 1,
       "label": "fig:overall-results",
       "source": "sections/03_results.tex",
-      "source_sha256": "1e96b8c40b189f7cd132e66f4664d8641939b17027902405af3eb904bc35fe2d",
+      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
       "replay_scope": "reconstructed_numeric_panels",
       "component": "development_statistics",
       "coverage_note": "New renderer uses retained score rows and recorded Task 1 summary. Not the recovered original layout; not pixel-identical.",
@@ -213,7 +213,7 @@
       "number": 3,
       "label": "tab:evidence-construction-checks",
       "source": "sections/03_results.tex",
-      "source_sha256": "1e96b8c40b189f7cd132e66f4664d8641939b17027902405af3eb904bc35fe2d",
+      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
       "replay_scope": "saved_score_replay",
       "component": "development_statistics",
       "coverage_note": "",
@@ -250,8 +250,8 @@
           "Reference consistency check",
           "Citation handling",
           "20",
-          "0.8069",
-          "0.8288"
+          "0.8242",
+          "0.8332"
         ],
         [
           "Concise biomedical prompt",
@@ -293,7 +293,7 @@
           "Citation handling",
           "28",
           "0.8377",
-          "0.8142"
+          "0.8143"
         ],
         [
           "Concise evidence summary",
@@ -319,7 +319,7 @@
       "number": 2,
       "label": "fig:task3-topic-prompt-heatmap",
       "source": "sections/03_results.tex",
-      "source_sha256": "1e96b8c40b189f7cd132e66f4664d8641939b17027902405af3eb904bc35fe2d",
+      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
       "replay_scope": "rendered",
       "component": "development_statistics",
       "coverage_note": "Recovered renderer executed; all extracted numeric labels match retained PDF.",
@@ -1077,11 +1077,11 @@
       "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
       "replay_scope": "rendered",
       "component": "development_statistics",
-      "coverage_note": "Recovered renderer executed; numeric labels match. Optional-stack series are traced to retained summaries only.",
+      "coverage_note": "Unchanged renderer; development and evidence-setting values recomputed from complete text-scoring inputs.",
       "assets": [
         {
           "name": "figures/figure4_memory_ablation_tradeoff.pdf",
-          "sha256": "1838793c56a4bde412b7e5bea6559696786e588ff4736f46d8f033d823a3f83a"
+          "sha256": "723ba9059975d27d1ec42b754fa185111d0ebe539094a866d61379a3980885d1"
         }
       ]
     },

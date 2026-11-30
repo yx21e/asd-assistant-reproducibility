@@ -440,107 +440,107 @@
     "task": "task2",
     "configuration": "Reference consistency check",
     "n": 20,
-    "source_sha256": "52dab1f1334763b4c33cf03648e4d081b2964ae1a037dcd9aeaf96bcb0be309f",
+    "source_sha256": "8d8350ce8456e600ef19dc5f07f7d545b1937fc18a7279346688c2d499f6fdb3",
     "scores": [
       {
-        "example_id": "task2_RPS6KA3_0",
         "faithfulness": 0.7933299157354567,
-        "ar": 0.8217765688896179
+        "ar": 0.8217765688896179,
+        "example_id": "task2_RPS6KA3_0"
       },
       {
-        "example_id": "task2_GABBR2_1",
         "faithfulness": 0.8039259955157405,
-        "ar": 0.8023327589035034
+        "ar": 0.8023327589035034,
+        "example_id": "task2_GABBR2_1"
       },
       {
-        "example_id": "task2_TCF20_2",
         "faithfulness": 0.8053885909914971,
-        "ar": 0.8519205451011658
+        "ar": 0.8519205451011658,
+        "example_id": "task2_TCF20_2"
       },
       {
-        "example_id": "task2_DHX9_1",
         "faithfulness": 0.8376434524213114,
-        "ar": 0.7928125858306885
+        "ar": 0.7928125858306885,
+        "example_id": "task2_DHX9_1"
       },
       {
-        "example_id": "task2_RIMS2_0",
         "faithfulness": 0.8246830527086131,
-        "ar": 0.8605942130088806
+        "ar": 0.8605942130088806,
+        "example_id": "task2_RIMS2_0"
       },
       {
-        "example_id": "task2_NAA10_1",
         "faithfulness": 0.837097885393757,
-        "ar": 0.796610951423645
+        "ar": 0.796610951423645,
+        "example_id": "task2_NAA10_1"
       },
       {
-        "example_id": "task2_ZMIZ1_2",
         "faithfulness": 0.8462943031228064,
-        "ar": 0.8856832981109619
+        "ar": 0.8856832981109619,
+        "example_id": "task2_ZMIZ1_2"
       },
       {
-        "example_id": "task2_IRF2BPL_2",
-        "faithfulness": 0.43009729446549166,
-        "ar": 0.7232716083526611
+        "faithfulness": 0.7761479255159834,
+        "ar": 0.8106323480606079,
+        "example_id": "task2_IRF2BPL_2"
       },
       {
-        "example_id": "task2_CNTNAP2_0",
         "faithfulness": 0.8150481344415592,
-        "ar": 0.8608331680297852
+        "ar": 0.8608331680297852,
+        "example_id": "task2_CNTNAP2_0"
       },
       {
-        "example_id": "task2_SETD1A_0",
         "faithfulness": 0.8058984923212698,
-        "ar": 0.8607100248336792
+        "ar": 0.8607100248336792,
+        "example_id": "task2_SETD1A_0"
       },
       {
-        "example_id": "task2_MBD5_1",
         "faithfulness": 0.8515520239385164,
-        "ar": 0.7901051044464111
+        "ar": 0.7901051044464111,
+        "example_id": "task2_MBD5_1"
       },
       {
-        "example_id": "task2_BRAF_1",
         "faithfulness": 0.835132049358366,
-        "ar": 0.8407669067382812
+        "ar": 0.8407669067382812,
+        "example_id": "task2_BRAF_1"
       },
       {
-        "example_id": "task2_ZNF462_2",
         "faithfulness": 0.8534700101613999,
-        "ar": 0.8587170839309692
+        "ar": 0.8587170839309692,
+        "example_id": "task2_ZNF462_2"
       },
       {
-        "example_id": "task2_CHD3_1",
         "faithfulness": 0.836986965916969,
-        "ar": 0.8286393284797668
+        "ar": 0.8286393284797668,
+        "example_id": "task2_CHD3_1"
       },
       {
-        "example_id": "task2_ATP1A1_0",
         "faithfulness": 0.8253714543613759,
-        "ar": 0.8824046850204468
+        "ar": 0.8824046850204468,
+        "example_id": "task2_ATP1A1_0"
       },
       {
-        "example_id": "task2_SATB2_2",
         "faithfulness": 0.8358565655511778,
-        "ar": 0.8620447516441345
+        "ar": 0.8620447516441345,
+        "example_id": "task2_SATB2_2"
       },
       {
-        "example_id": "task2_SMARCC2_1",
         "faithfulness": 0.8010333513220151,
-        "ar": 0.820557713508606
+        "ar": 0.820557713508606,
+        "example_id": "task2_SMARCC2_1"
       },
       {
-        "example_id": "task2_EBF3_1",
         "faithfulness": 0.8480402356450228,
-        "ar": 0.7899359464645386
+        "ar": 0.7899359464645386,
+        "example_id": "task2_EBF3_1"
       },
       {
-        "example_id": "task2_KANSL1_1",
         "faithfulness": 0.872786182408121,
-        "ar": 0.8024206757545471
+        "ar": 0.8024206757545471,
+        "example_id": "task2_KANSL1_1"
       },
       {
-        "example_id": "task2_MECP2_0",
         "faithfulness": 0.7783569785862862,
-        "ar": 0.8436142802238464
+        "ar": 0.8436142802238464,
+        "example_id": "task2_MECP2_0"
       }
     ]
   },
@@ -1214,147 +1214,147 @@
     "task": "task3",
     "configuration": "Reference consistency check",
     "n": 28,
-    "source_sha256": "27797c5d48608c8060700d7636cc0deff94a1b94ff98d11cca874a7da5393131",
+    "source_sha256": "973aa7706be4aa1a246377d17fd2790d9b66ea0295a06f2920bdcc8d5cef13e4",
     "scores": [
       {
-        "example_id": "task3_realistic_0",
         "faithfulness": 0.8323069963217213,
-        "ar": 0.8103890419006348
+        "ar": 0.8103890419006348,
+        "example_id": "task3_realistic_0"
       },
       {
-        "example_id": "task3_realistic_1",
         "faithfulness": 0.8361447252074165,
-        "ar": 0.8558029532432556
+        "ar": 0.8558029532432556,
+        "example_id": "task3_realistic_1"
       },
       {
-        "example_id": "task3_realistic_2",
         "faithfulness": 0.8308573044920868,
-        "ar": 0.8284709453582764
+        "ar": 0.8284709453582764,
+        "example_id": "task3_realistic_2"
       },
       {
-        "example_id": "task3_realistic_3",
         "faithfulness": 0.8331047464635608,
-        "ar": 0.7618324756622314
+        "ar": 0.7618324756622314,
+        "example_id": "task3_realistic_3"
       },
       {
-        "example_id": "task3_realistic_4",
         "faithfulness": 0.8472045039708518,
-        "ar": 0.8447772264480591
+        "ar": 0.8447772264480591,
+        "example_id": "task3_realistic_4"
       },
       {
-        "example_id": "task3_realistic_5",
         "faithfulness": 0.8025881070528502,
-        "ar": 0.8134665489196777
+        "ar": 0.8134665489196777,
+        "example_id": "task3_realistic_5"
       },
       {
-        "example_id": "task3_realistic_6",
         "faithfulness": 0.8328862246910322,
-        "ar": 0.7680468559265137
+        "ar": 0.7680468559265137,
+        "example_id": "task3_realistic_6"
       },
       {
-        "example_id": "task3_realistic_7",
         "faithfulness": 0.8287515523265655,
-        "ar": 0.82811439037323
+        "ar": 0.82811439037323,
+        "example_id": "task3_realistic_7"
       },
       {
-        "example_id": "task3_realistic_8",
         "faithfulness": 0.8271910177449473,
-        "ar": 0.8187072277069092
+        "ar": 0.8187072277069092,
+        "example_id": "task3_realistic_8"
       },
       {
-        "example_id": "task3_realistic_9",
         "faithfulness": 0.8401589151493594,
-        "ar": 0.8727589845657349
+        "ar": 0.8727589845657349,
+        "example_id": "task3_realistic_9"
       },
       {
-        "example_id": "task3_realistic_10",
         "faithfulness": 0.8495306579423124,
-        "ar": 0.7738881707191467
+        "ar": 0.7738881707191467,
+        "example_id": "task3_realistic_10"
       },
       {
-        "example_id": "task3_realistic_11",
         "faithfulness": 0.8649600754938429,
-        "ar": 0.8148137331008911
+        "ar": 0.8148137331008911,
+        "example_id": "task3_realistic_11"
       },
       {
-        "example_id": "task3_realistic_12",
         "faithfulness": 0.8726432798672141,
-        "ar": 0.8710092902183533
+        "ar": 0.8710092902183533,
+        "example_id": "task3_realistic_12"
       },
       {
-        "example_id": "task3_realistic_13",
         "faithfulness": 0.8621820055705565,
-        "ar": 0.8335006237030029
+        "ar": 0.8335006237030029,
+        "example_id": "task3_realistic_13"
       },
       {
-        "example_id": "task3_realistic_14",
         "faithfulness": 0.8553435095198269,
-        "ar": 0.8738002181053162
+        "ar": 0.8738002181053162,
+        "example_id": "task3_realistic_14"
       },
       {
-        "example_id": "task3_realistic_15",
         "faithfulness": 0.8540493136644802,
-        "ar": 0.7800872921943665
+        "ar": 0.7800872921943665,
+        "example_id": "task3_realistic_15"
       },
       {
-        "example_id": "task3_realistic_16",
         "faithfulness": 0.829758963672491,
-        "ar": 0.7949191927909851
+        "ar": 0.7949191927909851,
+        "example_id": "task3_realistic_16"
       },
       {
-        "example_id": "task3_realistic_17",
-        "faithfulness": 0.8634658112294145,
-        "ar": 0.7489727735519409
+        "faithfulness": 0.8626489168117968,
+        "ar": 0.7521452307701111,
+        "example_id": "task3_realistic_17"
       },
       {
-        "example_id": "task3_realistic_18",
         "faithfulness": 0.8166994116196395,
-        "ar": 0.8108952641487122
+        "ar": 0.8108952641487122,
+        "example_id": "task3_realistic_18"
       },
       {
-        "example_id": "task3_realistic_19",
         "faithfulness": 0.8484919336934885,
-        "ar": 0.8821908831596375
+        "ar": 0.8821908831596375,
+        "example_id": "task3_realistic_19"
       },
       {
-        "example_id": "task3_realistic_20",
         "faithfulness": 0.8509278070997686,
-        "ar": 0.8451595306396484
+        "ar": 0.8451595306396484,
+        "example_id": "task3_realistic_20"
       },
       {
-        "example_id": "task3_realistic_21",
         "faithfulness": 0.8662771392958004,
-        "ar": 0.8386614918708801
+        "ar": 0.8386614918708801,
+        "example_id": "task3_realistic_21"
       },
       {
-        "example_id": "task3_realistic_22",
         "faithfulness": 0.8678342061899641,
-        "ar": 0.7682702541351318
+        "ar": 0.7682702541351318,
+        "example_id": "task3_realistic_22"
       },
       {
-        "example_id": "task3_realistic_23",
         "faithfulness": 0.843456801555439,
-        "ar": 0.8737853765487671
+        "ar": 0.8737853765487671,
+        "example_id": "task3_realistic_23"
       },
       {
-        "example_id": "task3_realistic_24",
         "faithfulness": 0.7813931492467722,
-        "ar": 0.7715393900871277
+        "ar": 0.7715393900871277,
+        "example_id": "task3_realistic_24"
       },
       {
-        "example_id": "task3_realistic_25",
         "faithfulness": 0.8040162474217254,
-        "ar": 0.8023295998573303
+        "ar": 0.8023295998573303,
+        "example_id": "task3_realistic_25"
       },
       {
-        "example_id": "task3_realistic_26",
         "faithfulness": 0.7986948887761842,
-        "ar": 0.7060564160346985
+        "ar": 0.7060564160346985,
+        "example_id": "task3_realistic_26"
       },
       {
-        "example_id": "task3_realistic_27",
         "faithfulness": 0.8148527575368154,
-        "ar": 0.8051091432571411
+        "ar": 0.8051091432571411,
+        "example_id": "task3_realistic_27"
       }
     ]
   },

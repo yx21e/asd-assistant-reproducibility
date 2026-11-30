@@ -45,7 +45,7 @@ def expected_rows(group='main', root=ROOT):
     return rows
 
 
-def load_inputs(folder,expected,context_statuses=('run_bound_reconstruction','missing_original_judge_inputs')):
+def load_inputs(folder,expected,context_statuses=('run_bound_reconstruction','logged_pipeline_replay','missing_original_judge_inputs')):
     rows = load(folder/'answers.json.gz')
     queries = load(folder/'queries.json.gz')
     contexts = {}
@@ -183,7 +183,7 @@ def main():
             if 'mode' in signature:
                 params['mode'] = setting['ar_mode']
             values = {'ar':scorer.answer_relevance(**params),'faithfulness':None}
-            if row['context_status']=='run_bound_reconstruction':
+            if row['context_status'] in ('run_bound_reconstruction','logged_pipeline_replay'):
                 params = {'task':task,'answer':answer,'contexts':[contexts[k] for k in row['context_ids']],'embed_model':encoder}
                 if 'mode' in inspect.signature(scorer.faithfulness_score).parameters:
                     params['mode'] = setting['faithfulness_mode']
@@ -215,7 +215,8 @@ def main():
         'records':len(rows),'queries':len(queries),'metric_comparisons':comparisons,'max_abs_difference':maxima,
         'mismatches':mismatches,'deferred_faithfulness':deferred,'complete_table_rows':complete_rows,
         'printed_metric_cells_verified':cell_checks,'full_paper_complete':False,
-        'context_provenance':'Run-bound deterministic reconstruction; original selected-context hashes were not recorded.',
+        'context_provenance':dict((status,sum(r['context_status']==status for r in rows))
+            for status in sorted({r['context_status'] for r in rows})),
         'new_answers':0,'paid_api_calls':0,
         'input_sha256':{p.name:file_hash(p) for p in args.inputs.glob('*.json.gz')},
         'scoring_configuration_sha256':file_hash(config_file),'scope':args.scope,'paper_item':table_id}

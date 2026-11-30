@@ -45,6 +45,6 @@ TABLE_S10.json and REPORT.json. There is no answer generation, training or
 paid model call. The default command without --scope still targets Main Table 3.
 
 This completes the supplementary development scoring scope. It does not
-resolve the two missing judge traces in Main Table 3, the separate external
+certify Main Table 3 (documented separately), the separate external
 direct-answer inputs, numerical-prose completeness or fresh end-to-end model
 execution. The whole-paper completeness gate remains false.
