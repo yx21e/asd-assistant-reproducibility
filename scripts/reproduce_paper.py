@@ -120,7 +120,8 @@ def run(root, out, render=False, tests=True):
                 ('synthesis_bank_distribution',[str(root/'scripts/verify_bank_release.py')]),
                 ('additional_development_distribution',[str(root/'scripts/verify_additional_development_release.py')]),
                 ('new_question_distribution',[str(root/'scripts/verify_new_question_release.py')]),
-                ('external_direct_distribution',[str(root/'scripts/verify_external_direct_release.py')])]
+                ('external_direct_distribution',[str(root/'scripts/verify_external_direct_release.py')]),
+                ('external_task1_text',[str(root/'scripts/rescore_external_task1.py'),'--out',str(out/'external_task1')])]
     if tests:
         commands.extend([
             ('source_bound_tests',['-m','unittest','discover','-s',str(root/'prospective_20261126/tests'),'-v']),

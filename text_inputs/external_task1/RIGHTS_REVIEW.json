@@ -1,0 +1,14 @@
+{
+  "generated_answers_authorized_by_user": true,
+  "answers": 240,
+  "references": 60,
+  "known_contexts_screened": 474,
+  "overlap_tokens": 12,
+  "answers_with_known_source_overlap": 1,
+  "new_article_prose_distributed": false,
+  "manual_overlap_review": "The sole 12-token hit is a factual enumeration of three disease names. No extended article passage is reproduced; original generated answer retained without alteration.",
+  "reviewed_overlap_record": "5b9d2c5b71e411eb6564834eaf43fc83538b4164966a183cd3c2d74ec4557d19",
+  "reference_scope": "Project-authored structured numeric/QTL templates; source_text omitted; all OMIM function fields empty N/A markers.",
+  "screen_limit": "Known-source overlap and input inspection, not proof of absence of overlap with every published source.",
+  "credentials_private_paths_or_weights_included": false
+}

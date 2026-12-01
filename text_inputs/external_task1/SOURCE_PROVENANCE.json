@@ -1,0 +1,25 @@
+{
+  "source_basename": "run_external_benchmark.py",
+  "source_sha256": "7f949599ccf245c0a28a7591764dc79ac909b971c720cf71e193e024f4449273",
+  "reference_source_sha256": "4f11ef9d3721c1f53b4b774024f202c73198f261e13de7aca57ff16080fafd13",
+  "scorer_sha256": "0a9c4f3eb58cb5aaa3b7b25c9f54fa8c04c965b82e6e8a9fa481121fb70b527a",
+  "function_asts": {
+    "norm_space": "0363192ad17c9d08fed6e807941ff74d878b62e81c324321758d3339b082e677",
+    "normalize_text": "bdd5fa1c455fd03f5f85ece3fe12d2c070bef3a634cd5c7831e987a828c01f2e",
+    "extract_tagged_section": "560a82f59a7277a7fd077e682e1efc44d8390cec043be509763c5b78a31e1213",
+    "answer_text_for_metrics": "8d95f3d3d4da7501f86cce212e1b457c79bcdf3e0b90b0d0fb0f05ecd7eaaea1",
+    "token_f1": "2f4abbb1bbfdf86a81eedaeaa581e7dcb8c3aee813aa24dd3dd4d4c59e54b36b",
+    "critical_tokens": "03deea2fb5ee106521d43733b710d048252d67c898156ff1fdf9faecd9a2f9fe",
+    "critical_token_recall": "642ce3bc8904fb42c93f91a1d80eac0e6787b1fed3ee1e0e0958c8c04694ab50",
+    "score_task1": "823413bb0a44cbd3c0c4e820022eb07ed369b3627ec9d1237320add12bd1ea74"
+  },
+  "inputs_sha256": {
+    "answers.json.gz": "2053ceed61bc77df15a56238c27e3da3054e791ed95d71257f5e4be579595aa3",
+    "references.json.gz": "3dcf1f7efc054a4fbf7b5d156d25cfe365aae7b70a8aabd6c7916c12e83dd195"
+  },
+  "reference_fields_exported": [
+    "question",
+    "response"
+  ],
+  "private_source_text_exported": false
+}

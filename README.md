@@ -31,6 +31,14 @@ current coverage: 32 tables and five figures, including nonexperimental items.
 
 ## Experiment inputs
 
+The external structured-query results also have a text-only replay:
+
+    python scripts/rescore_external_task1.py --out task1_text_check
+
+It recomputes 720 metric values from 240 answers and 60 reference queries,
+preserving the six provider/request-regime rows in the reviewer response.
+See documentation/EXTERNAL_TASK1_TEXT_RESCORING.md. No API or model is needed.
+
 | Purpose | Inputs and implementation |
 | --- | --- |
 | Structured lookup | paper_results/data/task1/ contains all 1,200 logged verification rows |

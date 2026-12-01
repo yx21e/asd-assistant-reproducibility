@@ -1,6 +1,7 @@
 # Task 1 retained external summaries
 
-These rows reproduce saved scores, not new model outputs.
+These rows are independently recomputed from 240 retained answer/reference
+pairs by scripts/rescore_external_task1.py, not from new model outputs.
 
 | System | Regime | n | Exact match | Token F1 | Critical-token recall |
 | --- | --- | --- | --- | --- | --- |
