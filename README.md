@@ -27,7 +27,7 @@ successful end-to-end reproduction. To inspect the verified available subset:
 
 This explicit subset option does not change full_paper_complete in the report.
 See documentation/PAPER_REPRODUCTION.md and paper_results/inventory.json for
-current coverage: 32 tables and five figures, including nonexperimental items.
+current coverage: 39 tables and five figures, including nonexperimental items.
 
 ## Experiment inputs
 
@@ -42,6 +42,7 @@ See documentation/EXTERNAL_TASK1_TEXT_RESCORING.md. No API or model is needed.
 | Purpose | Inputs and implementation |
 | --- | --- |
 | Structured lookup | paper_results/data/task1/ contains all 1,200 logged verification rows |
+| Expert assessment | expert_assessment/ contains de-identified numerical ratings and replay for Supplementary Tables 30-36 |
 | Retrieval controls | evidence/matched/ contains 594 paired configuration records |
 | Source-bound model comparison | prospective_20261126/ contains 1,416 primary outcome records and the output-cap diagnostic |
 | Evidence settings | paper_results/data/evidence_settings.json contains 224 score rows and 224 lexical-count rows |
@@ -89,7 +90,8 @@ These gaps remain
 visible and keep the full-paper gate closed. Unavailable data are not replaced
 with fabricated rows or reconstructed requests presented as originals.
 
-No expert validation is inferred from automated checks. Existing data and
+The expert-assessment replay uses the completed human ratings, not inferred
+labels from automated checks. Existing data and
 provenance files retain their scientific meanings and checksums. No permission
 to redistribute third-party text or model assets is inferred; see
 RIGHTS_AND_SCOPE.md. Manuscript drafts, reviewer correspondence, credentials
@@ -145,7 +147,7 @@ and development evidence packages, with 103 source-offset bibliography
 records for the curated sets. The scorer recomputes all four metrics and
 feeds the statistical checks from its own outputs, including citation-unit
 counts, bootstrap summaries, subgroups, thresholds and error rates.
-paper_results/replay_coverage.json maps all 37 table/figure items to their
+paper_results/replay_coverage.json maps all 44 table/figure items to their
 actual verification level; a numeric count check is not labeled as fresh
 model execution.
 
@@ -169,4 +171,16 @@ computed scores. External answers are scored against retrospective local
 reference contexts, not contexts supplied to those providers during generation.
 The separate request index preserves 362 saved system/user prompt pairs and
 explicitly identifies 398 missing pairs. It does not claim complete original
-HTTP payloads, external Task 1 text replay or fresh inference.
+HTTP payloads or fresh inference. External Task 1 text replay is provided
+separately by scripts/rescore_external_task1.py, as described above.
+
+## Expert-assessment replay
+
+    python scripts/replay_expert_assessment.py --out expert_check
+
+This checks the 600 anonymous expert ratings, answer-level fractions,
+three-expert and method means, and 144 rank correlations, then reproduces all
+150 rows of Supplementary Tables 30-36. Published confidence intervals remain
+frozen rather than being re-estimated by this command. No expert identities,
+timing records, private annotation text or manuscript prose are distributed.
+See expert_assessment/README.md for the exact numerical scope.

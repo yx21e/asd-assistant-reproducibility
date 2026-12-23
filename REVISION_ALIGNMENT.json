@@ -1,51 +1,234 @@
 {
-  "manuscript_round": "round_0010",
-  "parent_release": "8cac3cdc1079c807c469fca5cddd2fff86eaa038",
+  "manuscript_round": "round_0036",
+  "parent_release": "b1b5642dcde94aa446a36cc995f13fb970b6772f",
   "sources": [
     {
-      "source_id": "table_metric_audit.tex",
+      "source_id": "sections/03_results.tex",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_single_pipeline_rag_combined.tex",
+      "source_sha256": "4994f0a2841c9940943a124287b15025e209e734660247cd0b37857410cda638",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_external_matched_current.tex",
+      "source_sha256": "dffe4abf8445d880c478c354222aeeb286b3f93fcc1afa3600b8bb6cbdde383d",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "sections/03_results.tex",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "sections/03_results.tex",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "sections/02_methods.tex",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_metric_audit.tex",
       "source_sha256": "73844c1123a5a8eefde3bd2b1c1d58590736a32fd0ce46ba15b72519d066c82b",
-      "distributed_file": "latex/tables/table_metric_audit.tex",
-      "projection": "byte_identical_current_table"
+      "projection": "Source identity only; manuscript prose is not distributed."
     },
     {
-      "source_id": "table_bootstrap_stability.tex",
+      "source_id": "tables/table_overlap_audit.tex",
+      "source_sha256": "bf9a10986c8df76cdf0fa5f2ab4ace876188d12623caefd4c42515a3fc1dd492",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_query_bank_construction.tex",
+      "source_sha256": "5c979c97fcf6bf2907b4c94c95ca2e8d0e489c0ca35434869787cfd0bd048759",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "sections/implementation_details.tex",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "sections/implementation_details.tex",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_routing_diagnostics.tex",
+      "source_sha256": "993bda11934094792b9f26dc7739540c3a958f2023d7146f198cfcfd447f4547",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_intent_boundary_diagnostic.tex",
+      "source_sha256": "18e5da6a895679dd73085b45ed57ef157beabf78d14c3a5b8277864df77b6f9f",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_single_pipeline_rag_baseline.tex",
+      "source_sha256": "fb39c15f7b367e672595c5d29d387d3637a0d7fd2fd9d03ebab0efed3a4ad2ae",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_single_pipeline_rag_ci.tex",
+      "source_sha256": "ed5c73b890410ed5c919f446113fb0e0224e5d27c5208c794e323e230ce451e9",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_numeric_ablation.tex",
+      "source_sha256": "d74d0a1a216a80e9b6cbdb53360807810b59afdc2ede746422d2528c707a72d4",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_matched_weight_sensitivity.tex",
+      "source_sha256": "4f80008d6c8b4c507619abef19225a8a548ffe3feca1168ce62c6029d5c3d322",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_task3_optional_rag_stack.tex",
+      "source_sha256": "ae89ea94057f37eb9653336f0d8fa98a5353a5ac73db2fcb9dd310832ca5aa43",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "sections/appendix.tex",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_external_coverage.tex",
+      "source_sha256": "d1fd0f7fd24aad74e33dd20d681b9926df5afeed6c73d32476394545b4cc0ce9",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_large_sample_robustness.tex",
+      "source_sha256": "49a6e859a0e489e1b3ab32662fdd0a3571c724e338c0afcc1979dbf28a0f76a2",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_threshold_sweep.tex",
+      "source_sha256": "ff80250eb8619ba09d86377a562107024f28a9dc0f0b3202c057a8d0a88f00f7",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "sections/appendix.tex",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_bootstrap_stability.tex",
       "source_sha256": "03f3d019f46ba2d54df4f1816cdd0a2ff5607ad7de5a325468897a6ea6de53c7",
-      "distributed_file": "latex/tables/table_bootstrap_stability.tex",
-      "projection": "byte_identical_current_table"
+      "projection": "Source identity only; manuscript prose is not distributed."
     },
     {
-      "source_id": "table_task2_multifactor_robustness.tex",
+      "source_id": "tables/table_percentile_diagnostics.tex",
+      "source_sha256": "d3271c99bc0af835ad7c6d17084145e09c225cc7e0b410290e8cfbc73e2b05ef",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_task2_group_robustness.tex",
+      "source_sha256": "882940874faf0cdaa0ec04eefde14a1f4158d6a289ebb2d6367df20a0a657e4a",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_task2_multifactor_robustness.tex",
       "source_sha256": "8729b717ec794f16e48ad954db51581869a4f15e3aa031242cdb172169408390",
-      "distributed_file": "latex/tables/table_task2_multifactor_robustness.tex",
-      "projection": "byte_identical_current_table"
+      "projection": "Source identity only; manuscript prose is not distributed."
     },
     {
-      "source_id": "task2_curated",
-      "source_sha256": "a308e1e9ca8ba1672221a25a3a46d3faed9db4cd06e9d81bc7bf7c9d6af2c548",
-      "projection": "Query IDs and frozen CSR units; distinct PMIDs parsed from saved answers; no answer or source text."
+      "source_id": "tables/table_task3_topic_robustness.tex",
+      "source_sha256": "98c59433e2714b250553d5131b00b9c119bf7cd7970423dc0276585ad958ce45",
+      "projection": "Source identity only; manuscript prose is not distributed."
     },
     {
-      "source_id": "task2_large",
-      "source_sha256": "9f577813a7db381d5093a4492637a19bf55ce980e4f5c7e91ee8ce2c19b76990",
-      "projection": "Query IDs and frozen CSR units; distinct PMIDs parsed from saved answers; no answer or source text."
+      "source_id": "tables/table_task3_prompt_topic_matrix.tex",
+      "source_sha256": "19e932c67069db8602d5380ecfd2ac114904395aa6126f647d3e467468d459ae",
+      "projection": "Source identity only; manuscript prose is not distributed."
     },
     {
-      "source_id": "task3_curated",
-      "source_sha256": "d274a2f95ce35c3b61329543600cb5cb474ea633bb503a8acbb3d37b389fd38c",
-      "projection": "Query IDs and frozen CSR units; distinct PMIDs parsed from saved answers; no answer or source text."
+      "source_id": "tables/table_error_rate_diagnostics.tex",
+      "source_sha256": "a454ffa3ab0999fe17c40dac8addd6ea4b003056dd865cb7432f7fbc6fc63bbf",
+      "projection": "Source identity only; manuscript prose is not distributed."
     },
     {
-      "source_id": "task3_large",
-      "source_sha256": "a7db6748b2636758d91e8936f6ed2bde3a76c1eee320ab550075d7dba79a01d7",
-      "projection": "Query IDs and frozen CSR units; distinct PMIDs parsed from saved answers; no answer or source text."
+      "source_id": "tables/table_failure_summary.tex",
+      "source_sha256": "df009d2ae3a35e8b7a95ae2954b1710c2c3ddb88ba73cc1effa31a3dc4b9d2e5",
+      "projection": "Source identity only; manuscript prose is not distributed."
     },
     {
-      "source_id": "task1_recorded_summary",
-      "source_sha256": "af804149ee07ba8f24b91a56f1d3362889536c9ac4f4ceecea3db35bf40b5434",
-      "projection": "Recorded aggregate fields only; not reconstructed answer-level scores."
+      "source_id": "tables/table_new_question_diagnostic.tex",
+      "source_sha256": "c150cbf9c64a3fd53b85907ef069450e710283d89ca367519e8769e9fbc71b7a",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_evidence_change_response.tex",
+      "source_sha256": "7e7486742d0456d1df792ad777c84872511482762984262b396726f5af2b7dd6",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_prospective_primary.tex",
+      "source_sha256": "e94e1d77a4342653c3125cd4d3a6df8b7fe426dd8e77fe750023eeac425a18c1",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_prospective_withheld.tex",
+      "source_sha256": "64bfd8b3b9a221df3d3be9a3ad058c6ea03cada235bd78af8808e204ff4bb571",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_completion_budget.tex",
+      "source_sha256": "810a36708812cbcbe7e2c789d94dab71292b8bf1335b8220ecf4b6e7845a0825",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_external_baselines_numeric.tex",
+      "source_sha256": "75288c2cb9ebc925ec9bb6b35b92693863213dd3f873bd7ad356a0f8eec13e80",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_human_method_outcomes.tex",
+      "source_sha256": "17b98829db0132a87f5e660728ecdce3ffd56b3dd57bb187752758c9daa9d829",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_human_per_rater.tex",
+      "source_sha256": "6b97451c947ddd094cb3185169ad6f7a65a5fa98f0c9187d77e65d259255e6bd",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_human_faithfulness.tex",
+      "source_sha256": "cc9646ee89b00803cd4a675ad8de418eb4359de828d8fec9dc46c3b0b22ab93f",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_human_agreement.tex",
+      "source_sha256": "09f96c986b8591dba271ecdb7e03b81dcf26a8f0427bef19d6ba0ae6def70387",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_human_section_support.tex",
+      "source_sha256": "a3339afad9c6e684ea2d75e19b70fe750a3d93a93d3fe994df82b2f00c7a1e59",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_human_relevance.tex",
+      "source_sha256": "378cf64838543ef82a9bdd9461f3ed3bfd5256185adb1c7099501dfa8f6c18d1",
+      "projection": "Source identity only; manuscript prose is not distributed."
+    },
+    {
+      "source_id": "tables/table_human_citations.tex",
+      "source_sha256": "1777d2600edd6485aea41d8fa1be4d2edc51b4dd7f409f57404d6a2ed674d0e6",
+      "projection": "Source identity only; manuscript prose is not distributed."
     }
   ],
   "score_changes": 0,
-  "scope": "Table corrections and explicit replay units; historical outputs unchanged."
+  "scope": "Current-paper code/index alignment; existing expert numeric records added without rescoring or new inference.",
+  "response_revision": "v017",
+  "source_document_hashes": {
+    "main": "e3c522c39066cc723fcb81a31a0a4cbe79932389083f47ca173ef3bb4982a1c7",
+    "supplement": "d7f3f93b43bb15e32a406394a30e85c48d1a64941c23b6ca4a0516595a3b8165"
+  },
+  "expert_numeric_manifest": "expert_assessment/DATA_MANIFEST.json"
 }

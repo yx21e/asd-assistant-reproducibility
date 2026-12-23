@@ -10,7 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def verify(ledger, reports):
-    require(set(reports) == {'results', 'records', 'methods'}, 'Missing assertion report')
+    components = {item['component'] for item in ledger['assertion_registry'].values()}
+    require(set(reports) == components and {'results', 'records', 'methods'} <= components, 'Missing assertion report')
     executed = {}
     for component, report in reports.items():
         require(report['passed'] is True and report['count'] == len(report['assertions']), 'Invalid assertion report')
@@ -45,9 +46,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ('results', 'records', 'methods', 'out'):
         parser.add_argument('--' + name, type=Path, required=True)
+    parser.add_argument('--experts', type=Path)
     args = parser.parse_args()
-    result = verify(read(ROOT / 'paper_results/prose_coverage.json'),
-                    {name: read(getattr(args, name) / 'RESULTS.json') for name in ('results', 'records', 'methods')})
+    reports = {name: read(getattr(args, name) / 'RESULTS.json') for name in ('results', 'records', 'methods')}
+    if args.experts is not None:
+        reports['experts'] = read(args.experts / 'RESULTS.json')
+    result = verify(read(ROOT / 'paper_results/prose_coverage.json'), reports)
     args.out.mkdir(parents=True, exist_ok=False)
     (args.out / 'RESULTS.json').write_text(json.dumps(result, indent=2) + chr(10), encoding='utf-8', newline=chr(10))
     print(json.dumps({k: v for k, v in result.items() if k != 'unmapped_candidates'}))

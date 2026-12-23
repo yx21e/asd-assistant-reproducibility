@@ -1,8 +1,8 @@
 {
   "content_identity": "QB-2026-0086 current compiled manuscript",
   "source_document_hashes": {
-    "main": "5eca3e3b3688dc89d01f997273fa87a334d4f686074467e4a0200a089b6c71dd",
-    "supplement": "b41465487921b89991289589a5dc444d48a1ae52a864492223dbd55c445e17fb"
+    "main": "e3c522c39066cc723fcb81a31a0a4cbe79932389083f47ca173ef3bb4982a1c7",
+    "supplement": "d7f3f93b43bb15e32a406394a30e85c48d1a64941c23b6ca4a0516595a3b8165"
   },
   "items": [
     {
@@ -12,7 +12,7 @@
       "number": 1,
       "label": "fig:overall-results",
       "source": "sections/03_results.tex",
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "replay_scope": "reconstructed_numeric_panels",
       "component": "development_statistics",
       "coverage_note": "New renderer uses retained score rows and recorded Task 1 summary. Not the recovered original layout; not pixel-identical.",
@@ -213,7 +213,7 @@
       "number": 3,
       "label": "tab:evidence-construction-checks",
       "source": "sections/03_results.tex",
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "replay_scope": "saved_score_replay",
       "component": "development_statistics",
       "coverage_note": "",
@@ -319,7 +319,7 @@
       "number": 2,
       "label": "fig:task3-topic-prompt-heatmap",
       "source": "sections/03_results.tex",
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "replay_scope": "rendered",
       "component": "development_statistics",
       "coverage_note": "Recovered renderer executed; all extracted numeric labels match retained PDF.",
@@ -337,7 +337,7 @@
       "number": 3,
       "label": "fig:system-overview",
       "source": "sections/02_methods.tex",
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "replay_scope": "retained_vector_asset",
       "component": "conceptual_diagram_asset",
       "coverage_note": "The exact retained vector PDF is restored and checksum-verified; no numerical experiment or original drawing-script claim.",
@@ -537,7 +537,7 @@
       "number": 4,
       "label": "tab:recorded-adapter-training",
       "source": "sections/implementation_details.tex",
-      "source_sha256": "5e42bc27b7e97459bb0e22a22a48cbef21f43c94b3a928f1ca18f36a459683f2",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "replay_scope": "configuration_record_verification",
       "component": "overlap_and_configuration",
       "coverage_note": "Saved training-summary fields and generation input limits checked; not a rerun of training.",
@@ -579,7 +579,7 @@
       "number": 5,
       "label": "tab:index-snapshot-inventory",
       "source": "sections/implementation_details.tex",
-      "source_sha256": "5e42bc27b7e97459bb0e22a22a48cbef21f43c94b3a928f1ca18f36a459683f2",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "replay_scope": "metadata_row_recount",
       "component": "overlap_and_configuration",
       "coverage_note": "Metadata-line digests recounted across six index scopes; not embedding regeneration or index rebuild.",
@@ -1074,7 +1074,7 @@
       "number": 1,
       "label": "fig:memory-ablation-tradeoff",
       "source": "sections/appendix.tex",
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "replay_scope": "rendered",
       "component": "development_statistics",
       "coverage_note": "Unchanged renderer; development and evidence-setting values recomputed from complete text-scoring inputs.",
@@ -1292,7 +1292,7 @@
       "number": 2,
       "label": "fig:threshold-sweep",
       "source": "sections/appendix.tex",
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "replay_scope": "rendered",
       "component": "development_statistics",
       "coverage_note": "Recovered renderer executed from saved scores; numeric labels match. Does not establish pixel-identical curve parity.",
@@ -2414,9 +2414,1291 @@
         ]
       ],
       "retained_table": "latex/tables/table_external_baselines_numeric.tex"
+    },
+    {
+      "id": "supplement_table_30",
+      "document": "supplement",
+      "kind": "table",
+      "number": 30,
+      "label": "tab:human-method-outcomes",
+      "source": "tables/table_human_method_outcomes.tex",
+      "source_sha256": "17b98829db0132a87f5e660728ecdce3ffd56b3dd57bb187752758c9daa9d829",
+      "replay_scope": "expert_numeric_records_and_frozen_intervals",
+      "component": "expert_assessment",
+      "coverage_note": "Recount and means/rank checks use de-identified numeric ratings; published intervals are retained, not re-estimated.",
+      "expected_rows": [
+        [
+          "2",
+          "ASD-Assistant",
+          "95.87 [94.55, 96.91]",
+          "99.79",
+          "14.74",
+          "1.53"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "74.67 [68.96, 79.68]",
+          "84.59",
+          "3.08",
+          "1.43"
+        ],
+        [
+          "2",
+          "Gemini",
+          "49.61 [43.01, 56.01]",
+          "89.38",
+          "13.86",
+          "1.37"
+        ],
+        [
+          "2",
+          "Claude",
+          "41.76 [34.09, 49.43]",
+          "78.31",
+          "13.82",
+          "1.20"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "37.88 [30.25, 45.45]",
+          "79.02",
+          "15.98",
+          "1.37"
+        ],
+        [
+          "3",
+          "ASD-Assistant",
+          "97.25 [95.89, 98.56]",
+          "100.00",
+          "1.11",
+          "1.28"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "65.16 [58.25, 71.82]",
+          "96.58",
+          "1.16",
+          "2.00"
+        ],
+        [
+          "3",
+          "Gemini",
+          "55.35 [47.55, 62.63]",
+          "96.14",
+          "3.68",
+          "2.00"
+        ],
+        [
+          "3",
+          "Claude",
+          "44.33 [38.66, 50.11]",
+          "94.43",
+          "8.15",
+          "2.00"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "43.40 [33.20, 54.06]",
+          "93.03",
+          "9.81",
+          "2.00"
+        ]
+      ],
+      "retained_table": "latex/tables/table_human_method_outcomes.tex"
+    },
+    {
+      "id": "supplement_table_31",
+      "document": "supplement",
+      "kind": "table",
+      "number": 31,
+      "label": "tab:human-per-rater",
+      "source": "tables/table_human_per_rater.tex",
+      "source_sha256": "6b97451c947ddd094cb3185169ad6f7a65a5fa98f0c9187d77e65d259255e6bd",
+      "replay_scope": "expert_numeric_records_and_frozen_intervals",
+      "component": "expert_assessment",
+      "coverage_note": "Recount and means/rank checks use de-identified numeric ratings; published intervals are retained, not re-estimated.",
+      "expected_rows": [
+        [
+          "2",
+          "ASD-Assistant",
+          "A",
+          "409/409",
+          "95.94 [94.16, 97.55]",
+          "16.61"
+        ],
+        [
+          "2",
+          "ASD-Assistant",
+          "B",
+          "324/324",
+          "93.11 [92.09, 93.89]",
+          "25.12"
+        ],
+        [
+          "2",
+          "ASD-Assistant",
+          "C",
+          "416/419",
+          "98.58 [97.05, 99.76]",
+          "2.50"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "A",
+          "182/221",
+          "76.77 [71.53, 82.15]",
+          "2.67"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "B",
+          "262/311",
+          "73.12 [68.01, 78.51]",
+          "2.56"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "C",
+          "200/233",
+          "74.10 [64.78, 81.62]",
+          "4.03"
+        ],
+        [
+          "2",
+          "Gemini",
+          "A",
+          "178/191",
+          "55.22 [47.92, 62.51]",
+          "12.68"
+        ],
+        [
+          "2",
+          "Gemini",
+          "B",
+          "234/250",
+          "42.76 [35.83, 49.56]",
+          "12.62"
+        ],
+        [
+          "2",
+          "Gemini",
+          "C",
+          "173/214",
+          "50.86 [42.35, 59.83]",
+          "16.29"
+        ],
+        [
+          "2",
+          "Claude",
+          "A",
+          "215/279",
+          "44.52 [34.50, 54.14]",
+          "14.02"
+        ],
+        [
+          "2",
+          "Claude",
+          "B",
+          "312/361",
+          "38.10 [31.72, 44.44]",
+          "10.70"
+        ],
+        [
+          "2",
+          "Claude",
+          "C",
+          "207/297",
+          "42.65 [33.22, 51.90]",
+          "16.75"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "A",
+          "131/172",
+          "45.39 [36.08, 54.37]",
+          "17.61"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "B",
+          "198/227",
+          "34.03 [26.67, 41.80]",
+          "13.67"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "C",
+          "128/177",
+          "34.24 [24.55, 43.39]",
+          "16.64"
+        ],
+        [
+          "3",
+          "ASD-Assistant",
+          "A",
+          "110/110",
+          "100.00 [100.00, 100.00]",
+          "0.00"
+        ],
+        [
+          "3",
+          "ASD-Assistant",
+          "B",
+          "105/105",
+          "100.00 [100.00, 100.00]",
+          "0.00"
+        ],
+        [
+          "3",
+          "ASD-Assistant",
+          "C",
+          "114/114",
+          "91.75 [87.67, 95.67]",
+          "3.33"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "A",
+          "136/137",
+          "76.60 [68.30, 84.44]",
+          "0.00"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "B",
+          "318/329",
+          "55.89 [48.20, 62.79]",
+          "1.79"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "C",
+          "150/159",
+          "63.00 [53.38, 71.92]",
+          "1.68"
+        ],
+        [
+          "3",
+          "Gemini",
+          "A",
+          "132/138",
+          "63.47 [53.48, 72.60]",
+          "1.67"
+        ],
+        [
+          "3",
+          "Gemini",
+          "B",
+          "244/244",
+          "55.42 [47.23, 64.06]",
+          "3.12"
+        ],
+        [
+          "3",
+          "Gemini",
+          "C",
+          "128/140",
+          "47.16 [39.52, 54.94]",
+          "6.25"
+        ],
+        [
+          "3",
+          "Claude",
+          "A",
+          "167/167",
+          "49.90 [41.34, 58.52]",
+          "7.01"
+        ],
+        [
+          "3",
+          "Claude",
+          "B",
+          "346/347",
+          "39.64 [33.22, 46.57]",
+          "6.73"
+        ],
+        [
+          "3",
+          "Claude",
+          "C",
+          "153/184",
+          "43.46 [36.42, 50.44]",
+          "10.70"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "A",
+          "104/104",
+          "46.57 [33.42, 59.56]",
+          "8.79"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "B",
+          "224/228",
+          "48.63 [38.50, 59.98]",
+          "5.28"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "C",
+          "88/109",
+          "34.99 [23.42, 47.25]",
+          "15.35"
+        ]
+      ],
+      "retained_table": "latex/tables/table_human_per_rater.tex"
+    },
+    {
+      "id": "supplement_table_32",
+      "document": "supplement",
+      "kind": "table",
+      "number": 32,
+      "label": "tab:human-faithfulness",
+      "source": "tables/table_human_faithfulness.tex",
+      "source_sha256": "cc9646ee89b00803cd4a675ad8de418eb4359de828d8fec9dc46c3b0b22ab93f",
+      "replay_scope": "expert_numeric_records_and_frozen_intervals",
+      "component": "expert_assessment",
+      "coverage_note": "Recount and means/rank checks use de-identified numeric ratings; published intervals are retained, not re-estimated.",
+      "expected_rows": [
+        [
+          "2",
+          "All methods",
+          "A",
+          "100",
+          "0.471 [0.339, 0.581]",
+          "5000"
+        ],
+        [
+          "2",
+          "All methods",
+          "B",
+          "100",
+          "0.450 [0.310, 0.565]",
+          "5000"
+        ],
+        [
+          "2",
+          "All methods",
+          "C",
+          "100",
+          "0.489 [0.329, 0.620]",
+          "5000"
+        ],
+        [
+          "2",
+          "All methods",
+          "Mean",
+          "100",
+          "0.480 [0.325, 0.608]",
+          "5000"
+        ],
+        [
+          "2",
+          "ASD-Assistant",
+          "A",
+          "20",
+          "-0.022 [-0.467, 0.429]",
+          "5000"
+        ],
+        [
+          "2",
+          "ASD-Assistant",
+          "B",
+          "20",
+          "-0.113 [-0.506, 0.329]",
+          "5000"
+        ],
+        [
+          "2",
+          "ASD-Assistant",
+          "C",
+          "20",
+          "-0.097 [-0.518, 0.363]",
+          "4937"
+        ],
+        [
+          "2",
+          "ASD-Assistant",
+          "Mean",
+          "20",
+          "0.024 [-0.402, 0.437]",
+          "5000"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "A",
+          "20",
+          "0.037 [-0.471, 0.529]",
+          "5000"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "B",
+          "20",
+          "0.177 [-0.311, 0.590]",
+          "5000"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "C",
+          "20",
+          "0.148 [-0.356, 0.620]",
+          "5000"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "Mean",
+          "20",
+          "0.065 [-0.418, 0.527]",
+          "5000"
+        ],
+        [
+          "2",
+          "Gemini",
+          "A",
+          "20",
+          "0.586 [0.172, 0.843]",
+          "5000"
+        ],
+        [
+          "2",
+          "Gemini",
+          "B",
+          "20",
+          "0.619 [0.204, 0.879]",
+          "5000"
+        ],
+        [
+          "2",
+          "Gemini",
+          "C",
+          "20",
+          "0.491 [0.040, 0.821]",
+          "5000"
+        ],
+        [
+          "2",
+          "Gemini",
+          "Mean",
+          "20",
+          "0.687 [0.315, 0.897]",
+          "5000"
+        ],
+        [
+          "2",
+          "Claude",
+          "A",
+          "20",
+          "0.567 [0.069, 0.859]",
+          "5000"
+        ],
+        [
+          "2",
+          "Claude",
+          "B",
+          "20",
+          "0.344 [-0.185, 0.721]",
+          "5000"
+        ],
+        [
+          "2",
+          "Claude",
+          "C",
+          "20",
+          "0.328 [-0.137, 0.719]",
+          "5000"
+        ],
+        [
+          "2",
+          "Claude",
+          "Mean",
+          "20",
+          "0.471 [-0.043, 0.805]",
+          "5000"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "A",
+          "20",
+          "0.184 [-0.398, 0.620]",
+          "5000"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "B",
+          "20",
+          "0.440 [-0.018, 0.756]",
+          "5000"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "C",
+          "20",
+          "0.512 [0.096, 0.794]",
+          "5000"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "Mean",
+          "20",
+          "0.453 [-0.014, 0.802]",
+          "5000"
+        ],
+        [
+          "3",
+          "All methods",
+          "A",
+          "100",
+          "0.538 [0.382, 0.668]",
+          "5000"
+        ],
+        [
+          "3",
+          "All methods",
+          "B",
+          "100",
+          "0.601 [0.449, 0.727]",
+          "5000"
+        ],
+        [
+          "3",
+          "All methods",
+          "C",
+          "100",
+          "0.538 [0.373, 0.687]",
+          "5000"
+        ],
+        [
+          "3",
+          "All methods",
+          "Mean",
+          "100",
+          "0.600 [0.448, 0.732]",
+          "5000"
+        ],
+        [
+          "3",
+          "ASD-Assistant",
+          "A",
+          "20",
+          "--",
+          "0"
+        ],
+        [
+          "3",
+          "ASD-Assistant",
+          "B",
+          "20",
+          "--",
+          "0"
+        ],
+        [
+          "3",
+          "ASD-Assistant",
+          "C",
+          "20",
+          "0.443 [-0.007, 0.779]",
+          "5000"
+        ],
+        [
+          "3",
+          "ASD-Assistant",
+          "Mean",
+          "20",
+          "0.443 [-0.013, 0.786]",
+          "5000"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "A",
+          "20",
+          "-0.025 [-0.515, 0.453]",
+          "5000"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "B",
+          "20",
+          "0.279 [-0.269, 0.685]",
+          "5000"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "C",
+          "20",
+          "0.225 [-0.338, 0.698]",
+          "5000"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "Mean",
+          "20",
+          "0.200 [-0.384, 0.679]",
+          "5000"
+        ],
+        [
+          "3",
+          "Gemini",
+          "A",
+          "20",
+          "0.288 [-0.218, 0.711]",
+          "5000"
+        ],
+        [
+          "3",
+          "Gemini",
+          "B",
+          "20",
+          "0.373 [-0.052, 0.707]",
+          "5000"
+        ],
+        [
+          "3",
+          "Gemini",
+          "C",
+          "20",
+          "0.224 [-0.177, 0.563]",
+          "5000"
+        ],
+        [
+          "3",
+          "Gemini",
+          "Mean",
+          "20",
+          "0.381 [-0.029, 0.687]",
+          "5000"
+        ],
+        [
+          "3",
+          "Claude",
+          "A",
+          "20",
+          "0.079 [-0.395, 0.551]",
+          "5000"
+        ],
+        [
+          "3",
+          "Claude",
+          "B",
+          "20",
+          "0.021 [-0.531, 0.493]",
+          "5000"
+        ],
+        [
+          "3",
+          "Claude",
+          "C",
+          "20",
+          "-0.222 [-0.659, 0.317]",
+          "5000"
+        ],
+        [
+          "3",
+          "Claude",
+          "Mean",
+          "20",
+          "-0.024 [-0.508, 0.522]",
+          "5000"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "A",
+          "20",
+          "0.115 [-0.324, 0.472]",
+          "5000"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "B",
+          "20",
+          "0.146 [-0.311, 0.530]",
+          "5000"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "C",
+          "20",
+          "0.122 [-0.345, 0.581]",
+          "5000"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "Mean",
+          "20",
+          "0.132 [-0.292, 0.508]",
+          "5000"
+        ]
+      ],
+      "retained_table": "latex/tables/table_human_faithfulness.tex"
+    },
+    {
+      "id": "supplement_table_33",
+      "document": "supplement",
+      "kind": "table",
+      "number": 33,
+      "label": "tab:human-agreement",
+      "source": "tables/table_human_agreement.tex",
+      "source_sha256": "09f96c986b8591dba271ecdb7e03b81dcf26a8f0427bef19d6ba0ae6def70387",
+      "replay_scope": "expert_numeric_records_and_frozen_intervals",
+      "component": "expert_assessment",
+      "coverage_note": "Recount and means/rank checks use de-identified numeric ratings; published intervals are retained, not re-estimated.",
+      "expected_rows": [
+        [
+          "2",
+          "A--B",
+          "Overall support",
+          "0.433 [0.113, 0.676]",
+          "88.0",
+          "0.456"
+        ],
+        [
+          "2",
+          "A--B",
+          "Strength calibration",
+          "0.524 [0.389, 0.648]",
+          "66.0",
+          "0.619"
+        ],
+        [
+          "2",
+          "A--B",
+          "Question coverage",
+          "-0.113 [-0.260, 0.039]",
+          "44.0",
+          "-0.113"
+        ],
+        [
+          "2",
+          "A--C",
+          "Overall support",
+          "0.485 [0.302, 0.648]",
+          "78.0",
+          "0.541"
+        ],
+        [
+          "2",
+          "A--C",
+          "Strength calibration",
+          "0.370 [0.205, 0.522]",
+          "52.0",
+          "0.469"
+        ],
+        [
+          "2",
+          "A--C",
+          "Question coverage",
+          "0.248 [0.061, 0.453]",
+          "66.0",
+          "0.248"
+        ],
+        [
+          "2",
+          "B--C",
+          "Overall support",
+          "0.189 [-0.006, 0.370]",
+          "72.0",
+          "0.226"
+        ],
+        [
+          "2",
+          "B--C",
+          "Strength calibration",
+          "0.210 [0.050, 0.370]",
+          "42.0",
+          "0.307"
+        ],
+        [
+          "2",
+          "B--C",
+          "Question coverage",
+          "-0.367 [-0.412, -0.311]",
+          "30.0",
+          "-0.367"
+        ],
+        [
+          "3",
+          "A--B",
+          "Overall support",
+          "0.712 [0.598, 0.833]",
+          "88.0",
+          "0.726"
+        ],
+        [
+          "3",
+          "A--B",
+          "Strength calibration",
+          "0.375 [0.131, 0.614]",
+          "80.0",
+          "0.376"
+        ],
+        [
+          "3",
+          "A--B",
+          "Question coverage",
+          "0.567 [0.348, 0.748]",
+          "89.0",
+          "0.567"
+        ],
+        [
+          "3",
+          "A--C",
+          "Overall support",
+          "0.436 [0.244, 0.630]",
+          "76.0",
+          "0.493"
+        ],
+        [
+          "3",
+          "A--C",
+          "Strength calibration",
+          "0.333 [0.125, 0.528]",
+          "74.0",
+          "0.361"
+        ],
+        [
+          "3",
+          "A--C",
+          "Question coverage",
+          "0.756 [0.504, 0.922]",
+          "95.0",
+          "0.756"
+        ],
+        [
+          "3",
+          "B--C",
+          "Overall support",
+          "0.497 [0.331, 0.676]",
+          "80.0",
+          "0.546"
+        ],
+        [
+          "3",
+          "B--C",
+          "Strength calibration",
+          "0.440 [0.269, 0.611]",
+          "76.0",
+          "0.483"
+        ],
+        [
+          "3",
+          "B--C",
+          "Question coverage",
+          "0.789 [0.615, 0.935]",
+          "94.0",
+          "0.789"
+        ]
+      ],
+      "retained_table": "latex/tables/table_human_agreement.tex"
+    },
+    {
+      "id": "supplement_table_34",
+      "document": "supplement",
+      "kind": "table",
+      "number": 34,
+      "label": "tab:human-section-support",
+      "source": "tables/table_human_section_support.tex",
+      "source_sha256": "a3339afad9c6e684ea2d75e19b70fe750a3d93a93d3fe994df82b2f00c7a1e59",
+      "replay_scope": "expert_numeric_records_and_frozen_intervals",
+      "component": "expert_assessment",
+      "coverage_note": "Recount and means/rank checks use de-identified numeric ratings; published intervals are retained, not re-estimated.",
+      "expected_rows": [
+        [
+          "2",
+          "A",
+          "Answer",
+          "159/159",
+          "20",
+          "90.31 [86.37, 94.02]"
+        ],
+        [
+          "2",
+          "A",
+          "Reasoning",
+          "119/119",
+          "20",
+          "100.00 [100.00, 100.00]"
+        ],
+        [
+          "2",
+          "A",
+          "Reference",
+          "131/131",
+          "20",
+          "100.00 [100.00, 100.00]"
+        ],
+        [
+          "2",
+          "B",
+          "Answer",
+          "119/119",
+          "20",
+          "81.36 [78.83, 83.36]"
+        ],
+        [
+          "2",
+          "B",
+          "Reasoning",
+          "94/94",
+          "20",
+          "100.00 [100.00, 100.00]"
+        ],
+        [
+          "2",
+          "B",
+          "Reference",
+          "111/111",
+          "20",
+          "100.00 [100.00, 100.00]"
+        ],
+        [
+          "2",
+          "C",
+          "Answer",
+          "164/167",
+          "20",
+          "96.48 [92.75, 99.44]"
+        ],
+        [
+          "2",
+          "C",
+          "Reasoning",
+          "116/116",
+          "20",
+          "100.00 [100.00, 100.00]"
+        ],
+        [
+          "2",
+          "C",
+          "Reference",
+          "136/136",
+          "20",
+          "100.00 [100.00, 100.00]"
+        ],
+        [
+          "3",
+          "A",
+          "Answer",
+          "110/110",
+          "20",
+          "100.00 [100.00, 100.00]"
+        ],
+        [
+          "3",
+          "A",
+          "Reasoning",
+          "0/0",
+          "0",
+          "--"
+        ],
+        [
+          "3",
+          "A",
+          "Reference",
+          "0/0",
+          "0",
+          "--"
+        ],
+        [
+          "3",
+          "B",
+          "Answer",
+          "105/105",
+          "20",
+          "100.00 [100.00, 100.00]"
+        ],
+        [
+          "3",
+          "B",
+          "Reasoning",
+          "0/0",
+          "0",
+          "--"
+        ],
+        [
+          "3",
+          "B",
+          "Reference",
+          "0/0",
+          "0",
+          "--"
+        ],
+        [
+          "3",
+          "C",
+          "Answer",
+          "114/114",
+          "20",
+          "91.75 [87.75, 95.67]"
+        ],
+        [
+          "3",
+          "C",
+          "Reasoning",
+          "0/0",
+          "0",
+          "--"
+        ],
+        [
+          "3",
+          "C",
+          "Reference",
+          "0/0",
+          "0",
+          "--"
+        ]
+      ],
+      "retained_table": "latex/tables/table_human_section_support.tex"
+    },
+    {
+      "id": "supplement_table_35",
+      "document": "supplement",
+      "kind": "table",
+      "number": 35,
+      "label": "tab:human-relevance",
+      "source": "tables/table_human_relevance.tex",
+      "source_sha256": "378cf64838543ef82a9bdd9461f3ed3bfd5256185adb1c7099501dfa8f6c18d1",
+      "replay_scope": "expert_numeric_records_and_frozen_intervals",
+      "component": "expert_assessment",
+      "coverage_note": "Recount and means/rank checks use de-identified numeric ratings; published intervals are retained, not re-estimated.",
+      "expected_rows": [
+        [
+          "2",
+          "A",
+          "AR",
+          "100",
+          "0.1839 [-0.0494, 0.4040]"
+        ],
+        [
+          "2",
+          "A",
+          "AR content",
+          "100",
+          "0.0800 [-0.1169, 0.2713]"
+        ],
+        [
+          "2",
+          "B",
+          "AR",
+          "100",
+          "-0.3939 [-0.5341, -0.2624]"
+        ],
+        [
+          "2",
+          "B",
+          "AR content",
+          "100",
+          "-0.1352 [-0.3470, 0.0563]"
+        ],
+        [
+          "2",
+          "C",
+          "AR",
+          "100",
+          "0.6799 [0.6314, 0.7118]"
+        ],
+        [
+          "2",
+          "C",
+          "AR content",
+          "100",
+          "0.2217 [0.0804, 0.3679]"
+        ],
+        [
+          "2",
+          "Mean",
+          "AR",
+          "100",
+          "0.2380 [0.0009, 0.4373]"
+        ],
+        [
+          "2",
+          "Mean",
+          "AR content",
+          "100",
+          "0.0827 [-0.1373, 0.2873]"
+        ],
+        [
+          "3",
+          "A",
+          "AR",
+          "100",
+          "-0.4267 [-0.5374, -0.2965]"
+        ],
+        [
+          "3",
+          "A",
+          "AR content",
+          "100",
+          "0.0502 [-0.1156, 0.1839]"
+        ],
+        [
+          "3",
+          "B",
+          "AR",
+          "100",
+          "-0.6929 [-0.6931, -0.6929]"
+        ],
+        [
+          "3",
+          "B",
+          "AR content",
+          "100",
+          "-0.1360 [-0.2625, -0.0312]"
+        ],
+        [
+          "3",
+          "C",
+          "AR",
+          "100",
+          "-0.5671 [-0.6486, -0.4643]"
+        ],
+        [
+          "3",
+          "C",
+          "AR content",
+          "100",
+          "-0.0769 [-0.2198, 0.0360]"
+        ],
+        [
+          "3",
+          "Mean",
+          "AR",
+          "100",
+          "-0.6878 [-0.6927, -0.6835]"
+        ],
+        [
+          "3",
+          "Mean",
+          "AR content",
+          "100",
+          "-0.1184 [-0.2443, -0.0169]"
+        ]
+      ],
+      "retained_table": "latex/tables/table_human_relevance.tex"
+    },
+    {
+      "id": "supplement_table_36",
+      "document": "supplement",
+      "kind": "table",
+      "number": 36,
+      "label": "tab:human-citations",
+      "source": "tables/table_human_citations.tex",
+      "source_sha256": "1777d2600edd6485aea41d8fa1be4d2edc51b4dd7f409f57404d6a2ed674d0e6",
+      "replay_scope": "expert_numeric_records_and_frozen_intervals",
+      "component": "expert_assessment",
+      "coverage_note": "Recount and means/rank checks use de-identified numeric ratings; published intervals are retained, not re-estimated.",
+      "expected_rows": [
+        [
+          "2",
+          "ASD-Assistant",
+          "72.07",
+          "98.01",
+          "20"
+        ],
+        [
+          "2",
+          "OpenAI",
+          "57.24",
+          "83.29",
+          "15"
+        ],
+        [
+          "2",
+          "Gemini",
+          "80.46",
+          "1.04",
+          "8"
+        ],
+        [
+          "2",
+          "Claude",
+          "74.40",
+          "2.26",
+          "16"
+        ],
+        [
+          "2",
+          "DeepSeek",
+          "74.64",
+          "8.33",
+          "10"
+        ],
+        [
+          "3",
+          "ASD-Assistant",
+          "9.45",
+          "99.25",
+          "20"
+        ],
+        [
+          "3",
+          "OpenAI",
+          "50.29",
+          "64.72",
+          "20"
+        ],
+        [
+          "3",
+          "Gemini",
+          "76.44",
+          "7.59",
+          "13"
+        ],
+        [
+          "3",
+          "Claude",
+          "51.08",
+          "6.61",
+          "19"
+        ],
+        [
+          "3",
+          "DeepSeek",
+          "40.77",
+          "3.16",
+          "20"
+        ]
+      ],
+      "retained_table": "latex/tables/table_human_citations.tex"
     }
   ],
   "numerical_prose_fully_verified": false,
   "scope": "Expected table cells are assertions only, never generation inputs. Configurations and narrative claims need separate verification.",
-  "numerical_prose_ledger": "paper_results/prose_coverage.json"
+  "numerical_prose_ledger": "paper_results/prose_coverage.json",
+  "manuscript_revision": "round_0036",
+  "response_revision": "v017",
+  "source_document_hash_kind": "compiled_pdf_sha256"
 }

@@ -1,0 +1,37 @@
+{
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}lllrrr@{}}
+\caption{Answer-level inter-expert agreement across 100 answers per task.}\label{tab:human-agreement}\\
+\toprule
+Task & Experts & Outcome & Linear $\kappa$ [95\% CI] & Exact (\%) & Quadratic $\kappa$ \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\textit{Continued from preceding page}}\\
+\toprule
+Task & Experts & Outcome & Linear $\kappa$ [95\% CI] & Exact (\%) & Quadratic $\kappa$ \\
+\midrule
+\endhead
+2 & A--B & Overall support & 0.433 [0.113, 0.676] & 88.0 & 0.456 \\
+2 & A--B & Strength calibration & 0.524 [0.389, 0.648] & 66.0 & 0.619 \\
+2 & A--B & Question coverage & -0.113 [-0.260, 0.039] & 44.0 & -0.113 \\
+2 & A--C & Overall support & 0.485 [0.302, 0.648] & 78.0 & 0.541 \\
+2 & A--C & Strength calibration & 0.370 [0.205, 0.522] & 52.0 & 0.469 \\
+2 & A--C & Question coverage & 0.248 [0.061, 0.453] & 66.0 & 0.248 \\
+2 & B--C & Overall support & 0.189 [-0.006, 0.370] & 72.0 & 0.226 \\
+2 & B--C & Strength calibration & 0.210 [0.050, 0.370] & 42.0 & 0.307 \\
+2 & B--C & Question coverage & -0.367 [-0.412, -0.311] & 30.0 & -0.367 \\
+3 & A--B & Overall support & 0.712 [0.598, 0.833] & 88.0 & 0.726 \\
+3 & A--B & Strength calibration & 0.375 [0.131, 0.614] & 80.0 & 0.376 \\
+3 & A--B & Question coverage & 0.567 [0.348, 0.748] & 89.0 & 0.567 \\
+3 & A--C & Overall support & 0.436 [0.244, 0.630] & 76.0 & 0.493 \\
+3 & A--C & Strength calibration & 0.333 [0.125, 0.528] & 74.0 & 0.361 \\
+3 & A--C & Question coverage & 0.756 [0.504, 0.922] & 95.0 & 0.756 \\
+3 & B--C & Overall support & 0.497 [0.331, 0.676] & 80.0 & 0.546 \\
+3 & B--C & Strength calibration & 0.440 [0.269, 0.611] & 76.0 & 0.483 \\
+3 & B--C & Question coverage & 0.789 [0.615, 0.935] & 94.0 & 0.789 \\
+\bottomrule
+\end{longtable}
+\noindent \textit{Note.} Linear weights define the primary ordinal agreement statistic; quadratic weights are a sensitivity analysis. Claim-level kappa is not computed on independently split, unmatched claims. Question-coverage agreement is exploratory.
+}

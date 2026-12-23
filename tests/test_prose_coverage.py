@@ -15,7 +15,7 @@ class ProseCoverageTests(unittest.TestCase):
     def setUpClass(cls):
         cls.ledger = read(ROOT / 'paper_results/prose_coverage.json')
         cls.reports = {}
-        for name in ('results', 'records', 'methods'):
+        for name in sorted({r['component'] for r in cls.ledger['assertion_registry'].values()}):
             assertions = [{'claim': r['claim']} for r in cls.ledger['assertion_registry'].values()
                           if r['component'] == name]
             cls.reports[name] = {'passed': True, 'count': len(assertions), 'assertions': assertions}

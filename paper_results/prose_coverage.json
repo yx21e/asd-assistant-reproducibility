@@ -4,6 +4,7 @@
   "publication_scope": "Locations, hashes and count tokens only; no manuscript sentences.",
   "all_paper_numerical_prose_verified": false,
   "limitation": "Links identify executed checks, not proof that every assertion in a paragraph is exhausted. Unmapped candidates include definitions and structural counts as well as unreviewed claims.",
+  "manuscript_revision": "round_0036",
   "assertion_registry": {
     "results/source-bound.total_outcomes": {
       "component": "results",
@@ -864,13 +865,2373 @@
     "methods/source_bound.bootstrap.1": {
       "component": "methods",
       "claim": "source_bound.bootstrap.1"
+    },
+    "experts/sample.questions": {
+      "component": "experts",
+      "claim": "sample.questions"
+    },
+    "experts/sample.answers": {
+      "component": "experts",
+      "claim": "sample.answers"
+    },
+    "experts/sample.answer_ratings": {
+      "component": "experts",
+      "claim": "sample.answer_ratings"
+    },
+    "experts/sample.raters": {
+      "component": "experts",
+      "claim": "sample.raters"
+    },
+    "experts/sample.scientific_claim_ratings": {
+      "component": "experts",
+      "claim": "sample.scientific_claim_ratings"
+    },
+    "experts/sample.unassessable_claim_ratings": {
+      "component": "experts",
+      "claim": "sample.unassessable_claim_ratings"
+    },
+    "experts/method.task2.Claude.Rater_A.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.supported_fraction"
+    },
+    "experts/method.task2.Claude.Rater_A.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.soft_support"
+    },
+    "experts/method.task2.Claude.Rater_A.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.assessable_fraction"
+    },
+    "experts/method.task2.Claude.Rater_A.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.unassessable_fraction"
+    },
+    "experts/method.task2.Claude.Rater_A.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.overstated_fraction"
+    },
+    "experts/method.task2.Claude.Rater_A.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.understated_fraction"
+    },
+    "experts/method.task2.Claude.Rater_A.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.missing_citation_fraction"
+    },
+    "experts/method.task2.Claude.Rater_A.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.mapped_citation_support"
+    },
+    "experts/method.task2.Claude.Rater_A.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.overall_support"
+    },
+    "experts/method.task2.Claude.Rater_A.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.overall_calibration"
+    },
+    "experts/method.task2.Claude.Rater_A.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_A.addresses_question"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.supported_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.soft_support"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.assessable_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.unassessable_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.overstated_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.understated_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.missing_citation_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.mapped_citation_support"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.overall_support"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.overall_calibration"
+    },
+    "experts/method.task2.DeepSeek.Rater_A.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_A.addresses_question"
+    },
+    "experts/method.task2.Gemini.Rater_A.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.supported_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_A.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.soft_support"
+    },
+    "experts/method.task2.Gemini.Rater_A.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.assessable_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_A.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.unassessable_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_A.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.overstated_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_A.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.understated_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_A.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.missing_citation_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_A.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.mapped_citation_support"
+    },
+    "experts/method.task2.Gemini.Rater_A.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.overall_support"
+    },
+    "experts/method.task2.Gemini.Rater_A.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.overall_calibration"
+    },
+    "experts/method.task2.Gemini.Rater_A.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_A.addresses_question"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.supported_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.soft_support"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.assessable_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.unassessable_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.overstated_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.understated_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.missing_citation_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.mapped_citation_support"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.overall_support"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.overall_calibration"
+    },
+    "experts/method.task2.AutismGPT.Rater_A.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_A.addresses_question"
+    },
+    "experts/method.task2.OpenAI.Rater_A.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.supported_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_A.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.soft_support"
+    },
+    "experts/method.task2.OpenAI.Rater_A.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.assessable_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_A.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.unassessable_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_A.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.overstated_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_A.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.understated_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_A.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.missing_citation_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_A.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.mapped_citation_support"
+    },
+    "experts/method.task2.OpenAI.Rater_A.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.overall_support"
+    },
+    "experts/method.task2.OpenAI.Rater_A.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.overall_calibration"
+    },
+    "experts/method.task2.OpenAI.Rater_A.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_A.addresses_question"
+    },
+    "experts/method.task3.Claude.Rater_A.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.supported_fraction"
+    },
+    "experts/method.task3.Claude.Rater_A.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.soft_support"
+    },
+    "experts/method.task3.Claude.Rater_A.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.assessable_fraction"
+    },
+    "experts/method.task3.Claude.Rater_A.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.unassessable_fraction"
+    },
+    "experts/method.task3.Claude.Rater_A.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.overstated_fraction"
+    },
+    "experts/method.task3.Claude.Rater_A.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.understated_fraction"
+    },
+    "experts/method.task3.Claude.Rater_A.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.missing_citation_fraction"
+    },
+    "experts/method.task3.Claude.Rater_A.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.mapped_citation_support"
+    },
+    "experts/method.task3.Claude.Rater_A.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.overall_support"
+    },
+    "experts/method.task3.Claude.Rater_A.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.overall_calibration"
+    },
+    "experts/method.task3.Claude.Rater_A.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_A.addresses_question"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.supported_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.soft_support"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.assessable_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.unassessable_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.overstated_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.understated_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.missing_citation_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.mapped_citation_support"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.overall_support"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.overall_calibration"
+    },
+    "experts/method.task3.DeepSeek.Rater_A.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_A.addresses_question"
+    },
+    "experts/method.task3.Gemini.Rater_A.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.supported_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_A.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.soft_support"
+    },
+    "experts/method.task3.Gemini.Rater_A.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.assessable_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_A.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.unassessable_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_A.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.overstated_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_A.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.understated_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_A.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.missing_citation_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_A.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.mapped_citation_support"
+    },
+    "experts/method.task3.Gemini.Rater_A.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.overall_support"
+    },
+    "experts/method.task3.Gemini.Rater_A.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.overall_calibration"
+    },
+    "experts/method.task3.Gemini.Rater_A.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_A.addresses_question"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.supported_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.soft_support"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.assessable_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.unassessable_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.overstated_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.understated_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.missing_citation_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.mapped_citation_support"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.overall_support"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.overall_calibration"
+    },
+    "experts/method.task3.AutismGPT.Rater_A.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_A.addresses_question"
+    },
+    "experts/method.task3.OpenAI.Rater_A.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.supported_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_A.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.soft_support"
+    },
+    "experts/method.task3.OpenAI.Rater_A.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.assessable_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_A.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.unassessable_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_A.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.overstated_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_A.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.understated_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_A.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.missing_citation_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_A.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.mapped_citation_support"
+    },
+    "experts/method.task3.OpenAI.Rater_A.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.overall_support"
+    },
+    "experts/method.task3.OpenAI.Rater_A.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.overall_calibration"
+    },
+    "experts/method.task3.OpenAI.Rater_A.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_A.addresses_question"
+    },
+    "experts/method.task2.Claude.Rater_B.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.supported_fraction"
+    },
+    "experts/method.task2.Claude.Rater_B.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.soft_support"
+    },
+    "experts/method.task2.Claude.Rater_B.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.assessable_fraction"
+    },
+    "experts/method.task2.Claude.Rater_B.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.unassessable_fraction"
+    },
+    "experts/method.task2.Claude.Rater_B.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.overstated_fraction"
+    },
+    "experts/method.task2.Claude.Rater_B.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.understated_fraction"
+    },
+    "experts/method.task2.Claude.Rater_B.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.missing_citation_fraction"
+    },
+    "experts/method.task2.Claude.Rater_B.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.mapped_citation_support"
+    },
+    "experts/method.task2.Claude.Rater_B.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.overall_support"
+    },
+    "experts/method.task2.Claude.Rater_B.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.overall_calibration"
+    },
+    "experts/method.task2.Claude.Rater_B.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_B.addresses_question"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.supported_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.soft_support"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.assessable_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.unassessable_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.overstated_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.understated_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.missing_citation_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.mapped_citation_support"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.overall_support"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.overall_calibration"
+    },
+    "experts/method.task2.DeepSeek.Rater_B.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_B.addresses_question"
+    },
+    "experts/method.task2.Gemini.Rater_B.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.supported_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_B.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.soft_support"
+    },
+    "experts/method.task2.Gemini.Rater_B.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.assessable_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_B.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.unassessable_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_B.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.overstated_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_B.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.understated_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_B.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.missing_citation_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_B.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.mapped_citation_support"
+    },
+    "experts/method.task2.Gemini.Rater_B.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.overall_support"
+    },
+    "experts/method.task2.Gemini.Rater_B.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.overall_calibration"
+    },
+    "experts/method.task2.Gemini.Rater_B.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_B.addresses_question"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.supported_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.soft_support"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.assessable_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.unassessable_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.overstated_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.understated_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.missing_citation_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.mapped_citation_support"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.overall_support"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.overall_calibration"
+    },
+    "experts/method.task2.AutismGPT.Rater_B.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_B.addresses_question"
+    },
+    "experts/method.task2.OpenAI.Rater_B.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.supported_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_B.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.soft_support"
+    },
+    "experts/method.task2.OpenAI.Rater_B.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.assessable_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_B.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.unassessable_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_B.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.overstated_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_B.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.understated_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_B.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.missing_citation_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_B.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.mapped_citation_support"
+    },
+    "experts/method.task2.OpenAI.Rater_B.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.overall_support"
+    },
+    "experts/method.task2.OpenAI.Rater_B.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.overall_calibration"
+    },
+    "experts/method.task2.OpenAI.Rater_B.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_B.addresses_question"
+    },
+    "experts/method.task3.Claude.Rater_B.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.supported_fraction"
+    },
+    "experts/method.task3.Claude.Rater_B.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.soft_support"
+    },
+    "experts/method.task3.Claude.Rater_B.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.assessable_fraction"
+    },
+    "experts/method.task3.Claude.Rater_B.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.unassessable_fraction"
+    },
+    "experts/method.task3.Claude.Rater_B.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.overstated_fraction"
+    },
+    "experts/method.task3.Claude.Rater_B.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.understated_fraction"
+    },
+    "experts/method.task3.Claude.Rater_B.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.missing_citation_fraction"
+    },
+    "experts/method.task3.Claude.Rater_B.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.mapped_citation_support"
+    },
+    "experts/method.task3.Claude.Rater_B.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.overall_support"
+    },
+    "experts/method.task3.Claude.Rater_B.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.overall_calibration"
+    },
+    "experts/method.task3.Claude.Rater_B.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_B.addresses_question"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.supported_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.soft_support"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.assessable_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.unassessable_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.overstated_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.understated_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.missing_citation_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.mapped_citation_support"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.overall_support"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.overall_calibration"
+    },
+    "experts/method.task3.DeepSeek.Rater_B.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_B.addresses_question"
+    },
+    "experts/method.task3.Gemini.Rater_B.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.supported_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_B.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.soft_support"
+    },
+    "experts/method.task3.Gemini.Rater_B.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.assessable_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_B.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.unassessable_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_B.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.overstated_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_B.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.understated_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_B.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.missing_citation_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_B.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.mapped_citation_support"
+    },
+    "experts/method.task3.Gemini.Rater_B.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.overall_support"
+    },
+    "experts/method.task3.Gemini.Rater_B.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.overall_calibration"
+    },
+    "experts/method.task3.Gemini.Rater_B.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_B.addresses_question"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.supported_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.soft_support"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.assessable_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.unassessable_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.overstated_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.understated_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.missing_citation_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.mapped_citation_support"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.overall_support"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.overall_calibration"
+    },
+    "experts/method.task3.AutismGPT.Rater_B.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_B.addresses_question"
+    },
+    "experts/method.task3.OpenAI.Rater_B.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.supported_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_B.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.soft_support"
+    },
+    "experts/method.task3.OpenAI.Rater_B.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.assessable_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_B.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.unassessable_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_B.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.overstated_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_B.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.understated_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_B.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.missing_citation_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_B.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.mapped_citation_support"
+    },
+    "experts/method.task3.OpenAI.Rater_B.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.overall_support"
+    },
+    "experts/method.task3.OpenAI.Rater_B.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.overall_calibration"
+    },
+    "experts/method.task3.OpenAI.Rater_B.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_B.addresses_question"
+    },
+    "experts/method.task2.Claude.Rater_C.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.supported_fraction"
+    },
+    "experts/method.task2.Claude.Rater_C.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.soft_support"
+    },
+    "experts/method.task2.Claude.Rater_C.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.assessable_fraction"
+    },
+    "experts/method.task2.Claude.Rater_C.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.unassessable_fraction"
+    },
+    "experts/method.task2.Claude.Rater_C.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.overstated_fraction"
+    },
+    "experts/method.task2.Claude.Rater_C.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.understated_fraction"
+    },
+    "experts/method.task2.Claude.Rater_C.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.missing_citation_fraction"
+    },
+    "experts/method.task2.Claude.Rater_C.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.mapped_citation_support"
+    },
+    "experts/method.task2.Claude.Rater_C.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.overall_support"
+    },
+    "experts/method.task2.Claude.Rater_C.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.overall_calibration"
+    },
+    "experts/method.task2.Claude.Rater_C.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Rater_C.addresses_question"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.supported_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.soft_support"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.assessable_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.unassessable_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.overstated_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.understated_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.missing_citation_fraction"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.mapped_citation_support"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.overall_support"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.overall_calibration"
+    },
+    "experts/method.task2.DeepSeek.Rater_C.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Rater_C.addresses_question"
+    },
+    "experts/method.task2.Gemini.Rater_C.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.supported_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_C.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.soft_support"
+    },
+    "experts/method.task2.Gemini.Rater_C.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.assessable_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_C.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.unassessable_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_C.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.overstated_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_C.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.understated_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_C.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.missing_citation_fraction"
+    },
+    "experts/method.task2.Gemini.Rater_C.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.mapped_citation_support"
+    },
+    "experts/method.task2.Gemini.Rater_C.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.overall_support"
+    },
+    "experts/method.task2.Gemini.Rater_C.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.overall_calibration"
+    },
+    "experts/method.task2.Gemini.Rater_C.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Rater_C.addresses_question"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.supported_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.soft_support"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.assessable_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.unassessable_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.overstated_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.understated_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.missing_citation_fraction"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.mapped_citation_support"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.overall_support"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.overall_calibration"
+    },
+    "experts/method.task2.AutismGPT.Rater_C.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Rater_C.addresses_question"
+    },
+    "experts/method.task2.OpenAI.Rater_C.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.supported_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_C.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.soft_support"
+    },
+    "experts/method.task2.OpenAI.Rater_C.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.assessable_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_C.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.unassessable_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_C.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.overstated_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_C.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.understated_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_C.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.missing_citation_fraction"
+    },
+    "experts/method.task2.OpenAI.Rater_C.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.mapped_citation_support"
+    },
+    "experts/method.task2.OpenAI.Rater_C.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.overall_support"
+    },
+    "experts/method.task2.OpenAI.Rater_C.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.overall_calibration"
+    },
+    "experts/method.task2.OpenAI.Rater_C.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Rater_C.addresses_question"
+    },
+    "experts/method.task3.Claude.Rater_C.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.supported_fraction"
+    },
+    "experts/method.task3.Claude.Rater_C.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.soft_support"
+    },
+    "experts/method.task3.Claude.Rater_C.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.assessable_fraction"
+    },
+    "experts/method.task3.Claude.Rater_C.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.unassessable_fraction"
+    },
+    "experts/method.task3.Claude.Rater_C.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.overstated_fraction"
+    },
+    "experts/method.task3.Claude.Rater_C.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.understated_fraction"
+    },
+    "experts/method.task3.Claude.Rater_C.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.missing_citation_fraction"
+    },
+    "experts/method.task3.Claude.Rater_C.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.mapped_citation_support"
+    },
+    "experts/method.task3.Claude.Rater_C.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.overall_support"
+    },
+    "experts/method.task3.Claude.Rater_C.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.overall_calibration"
+    },
+    "experts/method.task3.Claude.Rater_C.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Rater_C.addresses_question"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.supported_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.soft_support"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.assessable_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.unassessable_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.overstated_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.understated_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.missing_citation_fraction"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.mapped_citation_support"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.overall_support"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.overall_calibration"
+    },
+    "experts/method.task3.DeepSeek.Rater_C.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Rater_C.addresses_question"
+    },
+    "experts/method.task3.Gemini.Rater_C.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.supported_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_C.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.soft_support"
+    },
+    "experts/method.task3.Gemini.Rater_C.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.assessable_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_C.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.unassessable_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_C.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.overstated_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_C.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.understated_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_C.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.missing_citation_fraction"
+    },
+    "experts/method.task3.Gemini.Rater_C.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.mapped_citation_support"
+    },
+    "experts/method.task3.Gemini.Rater_C.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.overall_support"
+    },
+    "experts/method.task3.Gemini.Rater_C.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.overall_calibration"
+    },
+    "experts/method.task3.Gemini.Rater_C.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Rater_C.addresses_question"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.supported_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.soft_support"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.assessable_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.unassessable_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.overstated_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.understated_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.missing_citation_fraction"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.mapped_citation_support"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.overall_support"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.overall_calibration"
+    },
+    "experts/method.task3.AutismGPT.Rater_C.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Rater_C.addresses_question"
+    },
+    "experts/method.task3.OpenAI.Rater_C.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.supported_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_C.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.soft_support"
+    },
+    "experts/method.task3.OpenAI.Rater_C.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.assessable_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_C.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.unassessable_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_C.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.overstated_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_C.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.understated_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_C.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.missing_citation_fraction"
+    },
+    "experts/method.task3.OpenAI.Rater_C.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.mapped_citation_support"
+    },
+    "experts/method.task3.OpenAI.Rater_C.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.overall_support"
+    },
+    "experts/method.task3.OpenAI.Rater_C.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.overall_calibration"
+    },
+    "experts/method.task3.OpenAI.Rater_C.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Rater_C.addresses_question"
+    },
+    "experts/method.task2.Claude.Mean_of_3.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.supported_fraction"
+    },
+    "experts/method.task2.Claude.Mean_of_3.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.soft_support"
+    },
+    "experts/method.task2.Claude.Mean_of_3.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.assessable_fraction"
+    },
+    "experts/method.task2.Claude.Mean_of_3.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.unassessable_fraction"
+    },
+    "experts/method.task2.Claude.Mean_of_3.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.overstated_fraction"
+    },
+    "experts/method.task2.Claude.Mean_of_3.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.understated_fraction"
+    },
+    "experts/method.task2.Claude.Mean_of_3.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.missing_citation_fraction"
+    },
+    "experts/method.task2.Claude.Mean_of_3.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.mapped_citation_support"
+    },
+    "experts/method.task2.Claude.Mean_of_3.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.overall_support"
+    },
+    "experts/method.task2.Claude.Mean_of_3.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.overall_calibration"
+    },
+    "experts/method.task2.Claude.Mean_of_3.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.Claude.Mean_of_3.addresses_question"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.supported_fraction"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.soft_support"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.assessable_fraction"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.unassessable_fraction"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.overstated_fraction"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.understated_fraction"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.missing_citation_fraction"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.mapped_citation_support"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.overall_support"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.overall_calibration"
+    },
+    "experts/method.task2.DeepSeek.Mean_of_3.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.DeepSeek.Mean_of_3.addresses_question"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.supported_fraction"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.soft_support"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.assessable_fraction"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.unassessable_fraction"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.overstated_fraction"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.understated_fraction"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.missing_citation_fraction"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.mapped_citation_support"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.overall_support"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.overall_calibration"
+    },
+    "experts/method.task2.Gemini.Mean_of_3.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.Gemini.Mean_of_3.addresses_question"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.supported_fraction"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.soft_support"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.assessable_fraction"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.unassessable_fraction"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.overstated_fraction"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.understated_fraction"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.missing_citation_fraction"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.mapped_citation_support"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.overall_support"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.overall_calibration"
+    },
+    "experts/method.task2.AutismGPT.Mean_of_3.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.AutismGPT.Mean_of_3.addresses_question"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.supported_fraction"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.soft_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.soft_support"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.assessable_fraction"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.unassessable_fraction"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.overstated_fraction"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.understated_fraction"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.missing_citation_fraction"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.mapped_citation_support"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.overall_support": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.overall_support"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.overall_calibration"
+    },
+    "experts/method.task2.OpenAI.Mean_of_3.addresses_question": {
+      "component": "experts",
+      "claim": "method.task2.OpenAI.Mean_of_3.addresses_question"
+    },
+    "experts/method.task3.Claude.Mean_of_3.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.supported_fraction"
+    },
+    "experts/method.task3.Claude.Mean_of_3.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.soft_support"
+    },
+    "experts/method.task3.Claude.Mean_of_3.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.assessable_fraction"
+    },
+    "experts/method.task3.Claude.Mean_of_3.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.unassessable_fraction"
+    },
+    "experts/method.task3.Claude.Mean_of_3.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.overstated_fraction"
+    },
+    "experts/method.task3.Claude.Mean_of_3.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.understated_fraction"
+    },
+    "experts/method.task3.Claude.Mean_of_3.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.missing_citation_fraction"
+    },
+    "experts/method.task3.Claude.Mean_of_3.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.mapped_citation_support"
+    },
+    "experts/method.task3.Claude.Mean_of_3.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.overall_support"
+    },
+    "experts/method.task3.Claude.Mean_of_3.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.overall_calibration"
+    },
+    "experts/method.task3.Claude.Mean_of_3.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.Claude.Mean_of_3.addresses_question"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.supported_fraction"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.soft_support"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.assessable_fraction"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.unassessable_fraction"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.overstated_fraction"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.understated_fraction"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.missing_citation_fraction"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.mapped_citation_support"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.overall_support"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.overall_calibration"
+    },
+    "experts/method.task3.DeepSeek.Mean_of_3.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.DeepSeek.Mean_of_3.addresses_question"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.supported_fraction"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.soft_support"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.assessable_fraction"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.unassessable_fraction"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.overstated_fraction"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.understated_fraction"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.missing_citation_fraction"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.mapped_citation_support"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.overall_support"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.overall_calibration"
+    },
+    "experts/method.task3.Gemini.Mean_of_3.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.Gemini.Mean_of_3.addresses_question"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.supported_fraction"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.soft_support"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.assessable_fraction"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.unassessable_fraction"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.overstated_fraction"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.understated_fraction"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.missing_citation_fraction"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.mapped_citation_support"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.overall_support"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.overall_calibration"
+    },
+    "experts/method.task3.AutismGPT.Mean_of_3.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.AutismGPT.Mean_of_3.addresses_question"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.supported_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.supported_fraction"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.soft_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.soft_support"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.assessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.assessable_fraction"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.unassessable_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.unassessable_fraction"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.overstated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.overstated_fraction"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.understated_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.understated_fraction"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.missing_citation_fraction": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.missing_citation_fraction"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.mapped_citation_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.mapped_citation_support"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.overall_support": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.overall_support"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.overall_calibration": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.overall_calibration"
+    },
+    "experts/method.task3.OpenAI.Mean_of_3.addresses_question": {
+      "component": "experts",
+      "claim": "method.task3.OpenAI.Mean_of_3.addresses_question"
+    },
+    "experts/correlation.task2.All methods.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task2.All methods.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task2.All methods.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task2.Claude.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task2.Claude.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task2.Claude.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task2.DeepSeek.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task2.DeepSeek.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task2.DeepSeek.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task2.Gemini.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task2.Gemini.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task2.Gemini.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task2.AutismGPT.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task2.AutismGPT.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task2.AutismGPT.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task2.OpenAI.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task2.OpenAI.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task2.OpenAI.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task3.All methods.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task3.All methods.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task3.All methods.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task3.Claude.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task3.Claude.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task3.Claude.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task3.DeepSeek.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task3.DeepSeek.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task3.DeepSeek.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task3.Gemini.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task3.Gemini.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task3.Gemini.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task3.AutismGPT.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task3.AutismGPT.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task3.AutismGPT.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task3.OpenAI.Rater_A.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Rater_A.frozen_faithfulness"
+    },
+    "experts/correlation.task3.OpenAI.Rater_A.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Rater_A.frozen_ar"
+    },
+    "experts/correlation.task3.OpenAI.Rater_A.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Rater_A.frozen_content_ar"
+    },
+    "experts/correlation.task2.All methods.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task2.All methods.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task2.All methods.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task2.Claude.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task2.Claude.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task2.Claude.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task2.DeepSeek.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task2.DeepSeek.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task2.DeepSeek.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task2.Gemini.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task2.Gemini.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task2.Gemini.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task2.AutismGPT.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task2.AutismGPT.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task2.AutismGPT.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task2.OpenAI.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task2.OpenAI.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task2.OpenAI.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task3.All methods.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task3.All methods.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task3.All methods.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task3.Claude.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task3.Claude.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task3.Claude.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task3.DeepSeek.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task3.DeepSeek.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task3.DeepSeek.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task3.Gemini.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task3.Gemini.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task3.Gemini.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task3.AutismGPT.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task3.AutismGPT.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task3.AutismGPT.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task3.OpenAI.Rater_B.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Rater_B.frozen_faithfulness"
+    },
+    "experts/correlation.task3.OpenAI.Rater_B.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Rater_B.frozen_ar"
+    },
+    "experts/correlation.task3.OpenAI.Rater_B.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Rater_B.frozen_content_ar"
+    },
+    "experts/correlation.task2.All methods.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task2.All methods.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task2.All methods.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task2.Claude.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task2.Claude.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task2.Claude.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task2.DeepSeek.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task2.DeepSeek.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task2.DeepSeek.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task2.Gemini.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task2.Gemini.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task2.Gemini.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task2.AutismGPT.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task2.AutismGPT.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task2.AutismGPT.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task2.OpenAI.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task2.OpenAI.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task2.OpenAI.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task3.All methods.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task3.All methods.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task3.All methods.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task3.Claude.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task3.Claude.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task3.Claude.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task3.DeepSeek.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task3.DeepSeek.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task3.DeepSeek.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task3.Gemini.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task3.Gemini.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task3.Gemini.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task3.AutismGPT.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task3.AutismGPT.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task3.AutismGPT.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task3.OpenAI.Rater_C.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Rater_C.frozen_faithfulness"
+    },
+    "experts/correlation.task3.OpenAI.Rater_C.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Rater_C.frozen_ar"
+    },
+    "experts/correlation.task3.OpenAI.Rater_C.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Rater_C.frozen_content_ar"
+    },
+    "experts/correlation.task2.All methods.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task2.All methods.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task2.All methods.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.All methods.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task2.Claude.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task2.Claude.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task2.Claude.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Claude.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task2.DeepSeek.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task2.DeepSeek.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task2.DeepSeek.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.DeepSeek.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task2.Gemini.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task2.Gemini.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task2.Gemini.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.Gemini.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task2.AutismGPT.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task2.AutismGPT.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task2.AutismGPT.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.AutismGPT.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task2.OpenAI.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task2.OpenAI.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task2.OpenAI.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task2.OpenAI.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task3.All methods.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task3.All methods.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task3.All methods.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.All methods.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task3.Claude.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task3.Claude.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task3.Claude.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Claude.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task3.DeepSeek.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task3.DeepSeek.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task3.DeepSeek.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.DeepSeek.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task3.Gemini.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task3.Gemini.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task3.Gemini.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.Gemini.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task3.AutismGPT.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task3.AutismGPT.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task3.AutismGPT.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.AutismGPT.Mean_of_3.frozen_content_ar"
+    },
+    "experts/correlation.task3.OpenAI.Mean_of_3.frozen_faithfulness": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Mean_of_3.frozen_faithfulness"
+    },
+    "experts/correlation.task3.OpenAI.Mean_of_3.frozen_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Mean_of_3.frozen_ar"
+    },
+    "experts/correlation.task3.OpenAI.Mean_of_3.frozen_content_ar": {
+      "component": "experts",
+      "claim": "correlation.task3.OpenAI.Mean_of_3.frozen_content_ar"
     }
   },
   "paragraphs": [
     {
       "source": "sections/01_background.tex",
       "line": 3,
-      "source_sha256": "bf9f2dd7e61a4b695ad4c5075a4138e267363031578b95410670bced3be08a95",
+      "source_sha256": "0845ba72acbf063be52095627d75b691d6d83ee777e37caf9a75ff83774c1e66",
       "paragraph_sha256": "d1f9029828272fdbde86ee4b9dad67899e04f42308f8590a6dfacac40a80848d",
       "numeric_tokens": [],
       "count_words": [
@@ -883,7 +3244,7 @@
     {
       "source": "sections/01_background.tex",
       "line": 9,
-      "source_sha256": "bf9f2dd7e61a4b695ad4c5075a4138e267363031578b95410670bced3be08a95",
+      "source_sha256": "0845ba72acbf063be52095627d75b691d6d83ee777e37caf9a75ff83774c1e66",
       "paragraph_sha256": "decebfc82d0a1a092cbf96407d6bfc4d955e697dbfad06059b9c8e399a8d5c89",
       "numeric_tokens": [],
       "count_words": [
@@ -896,20 +3257,23 @@
     {
       "source": "sections/01_background.tex",
       "line": 11,
-      "source_sha256": "bf9f2dd7e61a4b695ad4c5075a4138e267363031578b95410670bced3be08a95",
-      "paragraph_sha256": "0dfefb31b22f2765700f6f8abfb7472c73e183e070db1d3aefe5f9d7e11f10c3",
+      "source_sha256": "0845ba72acbf063be52095627d75b691d6d83ee777e37caf9a75ff83774c1e66",
+      "paragraph_sha256": "d858e5078007b37fcb323a7963a8c982c63b557502c46ab565e243cddc84d003",
       "numeric_tokens": [],
       "count_words": [
-        "two"
+        "two",
+        "Three"
       ],
-      "assertions": [],
-      "mapping_status": "unmapped_candidate",
+      "assertions": [
+        "experts/sample.raters"
+      ],
+      "mapping_status": "linked_assertions",
       "exhaustive_statement_verification": false
     },
     {
       "source": "sections/02_methods.tex",
       "line": 52,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "e012d6327b225e051bf0f0a124840328dbc95411456111c446b6d8b281e7edf0",
       "numeric_tokens": [
         "1",
@@ -924,7 +3288,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 54,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "143f67d2826cc9c3414744f9db500ded0074797e2106bd0d6a6bdc74f9a90ef8",
       "numeric_tokens": [],
       "count_words": [
@@ -938,7 +3302,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 70,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "9d67da3338bd48ebc6f2c29b20462aaf04f0f7ea14b533b76cc0d40da7936d14",
       "numeric_tokens": [
         "4"
@@ -953,7 +3317,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 81,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "3ff1f83a7400a5760a4ee9c3e2cfc06364e869d7b848eb5cdff484656ed241aa",
       "numeric_tokens": [
         "5",
@@ -985,7 +3349,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 86,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "833d2b534c80b0c387c4baf65d27dff7ce51f0599a6bb5abec6e828e4931d8a6",
       "numeric_tokens": [],
       "count_words": [
@@ -998,7 +3362,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 88,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "62c8cd27e6eed3dfe7ad8def5dcde90a479da2173fc1d3d3b32f3293bf244637",
       "numeric_tokens": [],
       "count_words": [],
@@ -1009,7 +3373,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 91,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "9d43b916e58248f25def95343d6f475b4dc141f02eb1f967db40bfbc1288d2e3",
       "numeric_tokens": [],
       "count_words": [],
@@ -1020,7 +3384,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 95,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "c85113f7e6db15f32517ca98b6ce9f5b492620d3c0469ce822cf3d0c8d05b0a5",
       "numeric_tokens": [],
       "count_words": [],
@@ -1031,7 +3395,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 109,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "054306b2788d1662dbd49570b5b0451e1f41d65937567d0bf7a4a5b983d6ab35",
       "numeric_tokens": [],
       "count_words": [
@@ -1045,7 +3409,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 111,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "01e832a87458e54859704443543ea8b22fb8defbfecd5e5b19954f112e5524e5",
       "numeric_tokens": [
         "2,750",
@@ -1072,7 +3436,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 113,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "8229ba845d8edc3ce694a1202073d475e83483ef064d451b66f91c261fdb45ba",
       "numeric_tokens": [],
       "count_words": [],
@@ -1083,7 +3447,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 115,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "3cff8f23d52172162e5fdee6769daa2a72372a676e73dceb107a98a6c73d4777",
       "numeric_tokens": [
         "140",
@@ -1103,7 +3467,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 120,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "4ad60a911b8b787ea025f067721e79ef531c69000161f97f5e69284a8e72579f",
       "numeric_tokens": [],
       "count_words": [
@@ -1117,7 +3481,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 122,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "7a4867da0e432059ea8586c43cda9dcb7359caa346d245178e94907a1efbd0de",
       "numeric_tokens": [],
       "count_words": [
@@ -1130,7 +3494,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 124,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "1eed27b9e29577a013c2974b0aea650f641cf098b814c68d3b94fccb4557da34",
       "numeric_tokens": [
         "179",
@@ -1147,7 +3511,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 125,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "40b111a9e9df60c91480b388c0781288f4c354fb4df56313889bca1883b3250a",
       "numeric_tokens": [],
       "count_words": [
@@ -1160,7 +3524,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 128,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "001d0b155060ba2d90dbd52926ebd30d0b2013fc3015e8181b0c84a84eddfa8d",
       "numeric_tokens": [
         "768",
@@ -1191,7 +3555,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 173,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "edd6813f45016a1dc327e876d41742e804e416793fead423e30a9603aa13bc68",
       "numeric_tokens": [],
       "count_words": [],
@@ -1202,7 +3566,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 174,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "08c7768c6d69035a910e760877586e067be0ae64b4a1d543a10315f01b7a6f3d",
       "numeric_tokens": [
         "1,200",
@@ -1226,7 +3590,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 175,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "aa01cc5bc3a6f94d456ee7f859730aafecf0f63935abaa3016078bc5384c0c02",
       "numeric_tokens": [
         "100",
@@ -1245,7 +3609,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 178,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "0731bc7d5ff973b6c1f06cab0dfe5bc5333bb38ae2dac03fe2523af7f3606f03",
       "numeric_tokens": [
         "5.5",
@@ -1289,7 +3653,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 193,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "7a063b096f234ddfb235181d9f29de739cee1b8fd22211a356e593bd52cd79fe",
       "numeric_tokens": [
         "0.55",
@@ -1305,7 +3669,7 @@
     {
       "source": "sections/02_methods.tex",
       "line": 195,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
       "paragraph_sha256": "06a3de7cef6fc93eeb1396be51d9ca8315cf984d9bc008f6aa301079e5389706",
       "numeric_tokens": [
         "5",
@@ -1323,8 +3687,8 @@
     {
       "source": "sections/02_methods.tex",
       "line": 196,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
-      "paragraph_sha256": "5c879d1222ae2012ba3794f5d59d5c52882bc2bf298337ddef3abcdf1c04fd00",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
+      "paragraph_sha256": "e0240bb799d2c1fe46dcffbef0067ce10591175beee1a51483e21722958e6775",
       "numeric_tokens": [
         "0",
         "1"
@@ -1337,8 +3701,30 @@
     {
       "source": "sections/02_methods.tex",
       "line": 199,
-      "source_sha256": "76620a550f382aa96e1cc1922d42206790c13ad3b7cb4b2b708a6bec30748992",
-      "paragraph_sha256": "5005a4383256622627002cb0932a240bd30bd66f60b57280194211d288a17fda",
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
+      "paragraph_sha256": "c15f8254838e2f94320d3ad1e40cfa714dd97e72166c5978a5c0785baed0bbfb",
+      "numeric_tokens": [
+        "40",
+        "95",
+        "5,000"
+      ],
+      "count_words": [
+        "Three",
+        "all",
+        "five"
+      ],
+      "assertions": [
+        "experts/sample.questions",
+        "experts/sample.raters"
+      ],
+      "mapping_status": "linked_assertions",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/02_methods.tex",
+      "line": 202,
+      "source_sha256": "fc4778345b1acc98d1197514de89641134d61ba15b4dd16299bd717e704a5c4e",
+      "paragraph_sha256": "99118a50a237bed64254cde9a571646084ab2469339e6b07cafefe760b7176e5",
       "numeric_tokens": [],
       "count_words": [
         "All"
@@ -1350,8 +3736,8 @@
     {
       "source": "sections/03_results.tex",
       "line": 3,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
-      "paragraph_sha256": "e8959a1aafa29500f95c1438bae1eb9da647bed3800d5ed8df505f53e3e47de7",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "paragraph_sha256": "e5045908c81d1293c23d5d07c0f4b241e4c448b4227201ac319bdad3f6328373",
       "numeric_tokens": [],
       "count_words": [
         "three"
@@ -1363,7 +3749,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 8,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "1306473b729644d8a9d3584c4f64a8844fb3d37609a7543798fc4f9e241dbc97",
       "numeric_tokens": [],
       "count_words": [
@@ -1377,7 +3763,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 18,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "7f1702497cf36367e481d439f60d9b40560c4aa5d05311292c82d6250fdb9474",
       "numeric_tokens": [
         "1,200",
@@ -1402,7 +3788,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 20,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "a75d7d8fd1e5e1682903a93b69fd2050a290910c30af63192497a0c516de200c",
       "numeric_tokens": [],
       "count_words": [
@@ -1417,7 +3803,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 30,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "5dadd9c9a638f506dafc205237539f1f0fca19887194f4232d028bd7cb8aec7e",
       "numeric_tokens": [],
       "count_words": [],
@@ -1428,7 +3814,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 34,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "69e1240013aad6e5b4dac378872d72e668accdca4dec56d3a2e9f4411e31e2dc",
       "numeric_tokens": [],
       "count_words": [
@@ -1441,7 +3827,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 36,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "83675d75a6d75870eb4b01cf502dd132c18f8b310aaca631ad80428ae8302b66",
       "numeric_tokens": [
         "1,159",
@@ -1461,7 +3847,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 39,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "2a9f89e044568b4da57fc6eaf51ca3e828ef227582c930fa5c58bd273f70ebc2",
       "numeric_tokens": [
         "0.8633",
@@ -1483,15 +3869,13 @@
     {
       "source": "sections/03_results.tex",
       "line": 41,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
-      "paragraph_sha256": "0f471bc816a9608be008d6a0c90497732b6ebfefdd7b255e60f0910698be05ee",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "paragraph_sha256": "8edee36735d5c0b6f0a50c8950c94a8488a6a96cea52c6b26750cb145a2fcd99",
       "numeric_tokens": [
         "0.9423",
         "0.9785"
       ],
-      "count_words": [
-        "one"
-      ],
+      "count_words": [],
       "assertions": [
         "results/task3_large.ar",
         "results/task3_large.faithfulness"
@@ -1502,7 +3886,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 45,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "01bd13e359debd09bf074bf01e6ea500bb359fa72f43c769ddae90860f028b32",
       "numeric_tokens": [
         "5"
@@ -1518,7 +3902,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 46,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "deaacc7ef163a23a7a871c2caec197d08f124d5a9f32b58b05a834e843ec3525",
       "numeric_tokens": [
         "5",
@@ -1548,7 +3932,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 58,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "c8c683bb7c2784eb5095374044437e284334150d8b42dc41bb8004f8f2759e41",
       "numeric_tokens": [
         "47",
@@ -1567,7 +3951,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 60,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "90f6828bf81fa63135a5e714e2e4c9daa5d271d5a84bca637d0f29f5780284f5",
       "numeric_tokens": [
         "60",
@@ -1587,8 +3971,8 @@
     {
       "source": "sections/03_results.tex",
       "line": 64,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
-      "paragraph_sha256": "cf88ab55672664506623a308f866bc25ba4a41ec4d5e3e2049f787a9de127f0c",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "paragraph_sha256": "18eedf4f35fa050a6057c1dcd81c626ba7badc92a0e13ae48051775934b062f6",
       "numeric_tokens": [
         "0.6043",
         "0.6716",
@@ -1604,7 +3988,8 @@
         "results/task2.local_faithfulness",
         "results/task3.external_faithfulness_max",
         "results/task3.external_faithfulness_min",
-        "results/task3.local_faithfulness"
+        "results/task3.local_faithfulness",
+        "results/task3.supplied.ar"
       ],
       "mapping_status": "linked_assertions",
       "exhaustive_statement_verification": false
@@ -1612,8 +3997,8 @@
     {
       "source": "sections/03_results.tex",
       "line": 117,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
-      "paragraph_sha256": "d6588d3bd52aacdced47407fbe9109e64988403b67306619d9914fd2e8a89abb",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "paragraph_sha256": "03f6bcd7df342a389dcacc13489f347400acbad0af0de33e36d96f4e8e2f72d7",
       "numeric_tokens": [
         "5"
       ],
@@ -1625,8 +4010,8 @@
     {
       "source": "sections/03_results.tex",
       "line": 119,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
-      "paragraph_sha256": "ad6182c126278fc115b6c3aea5e867b5378efad978f76981b880d62e49a294a9",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "paragraph_sha256": "f28319dc44e45d0271c6aa35fb2ade04c72e2bcc5ad2cd7e18bbe71c98dc4858",
       "numeric_tokens": [
         "0.8644",
         "0.8758",
@@ -1643,7 +4028,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 125,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "31ec3e45eb94b181e039d887407328b9f573e60738b52ee16e9b92a12d19af9b",
       "numeric_tokens": [
         "98"
@@ -1658,7 +4043,7 @@
     {
       "source": "sections/03_results.tex",
       "line": 131,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
       "paragraph_sha256": "df76b84baf28abce6c73471c235a35c1c6e1aad44fd0d230470f7a2f297c3657",
       "numeric_tokens": [
         "98",
@@ -1678,18 +4063,20 @@
     {
       "source": "sections/03_results.tex",
       "line": 136,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
-      "paragraph_sha256": "63d9b4acb9e591bb127ae7cae1f9ff53bf38482b0b12f4fe2b8201f00fb93ad0",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "paragraph_sha256": "79ac84047c5083bf07fcf507ec40c9f08b2c819b6320c6db4552188fd0d80674",
       "numeric_tokens": [
         "0.9430",
         "0.9425",
-        "0.9380"
+        "0.9380",
+        "98"
       ],
       "count_words": [],
       "assertions": [
         "results/task3.prompt_family.how",
         "results/task3.prompt_family.summarize",
-        "results/task3.prompt_family.what"
+        "results/task3.prompt_family.what",
+        "results/task3_large.size"
       ],
       "mapping_status": "linked_assertions",
       "exhaustive_statement_verification": false
@@ -1697,8 +4084,8 @@
     {
       "source": "sections/03_results.tex",
       "line": 142,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
-      "paragraph_sha256": "55a8bf86f3391312cddca3b084dd5e81648778a574f383f3845abe397a2918a2",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "paragraph_sha256": "666f1c67b434ee6c902f42545d7abc295c15636e468c7e5ba667bd61bd972160",
       "numeric_tokens": [
         "16",
         "128",
@@ -1732,8 +4119,8 @@
     {
       "source": "sections/03_results.tex",
       "line": 144,
-      "source_sha256": "1f907d9eb8e9d288af53b79466029eed1e388f73594c95bf4cd1c44e32d242a5",
-      "paragraph_sha256": "b9cc33ed62ad69743700b82e8d01e02e953f748a510ac986fe0dc5bf41228627",
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "paragraph_sha256": "14feb055fd7d7a6a4361a3f9ead3b8871c0559be883d2b8622661fbde553aaf7",
       "numeric_tokens": [
         "47",
         "100",
@@ -1750,10 +4137,76 @@
         "four"
       ],
       "assertions": [
+        "results/task2.correct_routes",
         "results/task2.end_to_end.ar_without_question_lead",
         "results/task2.end_to_end.faithfulness",
+        "results/task2.questions",
+        "results/task3.correct_routes",
         "results/task3.end_to_end.ar_without_question_lead",
-        "results/task3.end_to_end.faithfulness"
+        "results/task3.end_to_end.faithfulness",
+        "results/task3.questions"
+      ],
+      "mapping_status": "linked_assertions",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/03_results.tex",
+      "line": 152,
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "paragraph_sha256": "6a3c2b51b5d5b156cc1f65c192f3acb87c4ce1ca7ebd86e5781421b43031561f",
+      "numeric_tokens": [
+        "200",
+        "40",
+        "20",
+        "95.87",
+        "95",
+        "94.55",
+        "-96.91",
+        "97.25",
+        "95.89",
+        "-98.56",
+        "14.74",
+        "3.08",
+        "1.13"
+      ],
+      "count_words": [
+        "Three",
+        "five",
+        "three"
+      ],
+      "assertions": [
+        "experts/method.task2.AutismGPT.Mean_of_3.overstated_fraction",
+        "experts/method.task2.AutismGPT.Mean_of_3.supported_fraction",
+        "experts/method.task2.OpenAI.Mean_of_3.overstated_fraction",
+        "experts/method.task3.AutismGPT.Mean_of_3.supported_fraction",
+        "experts/sample.answers",
+        "experts/sample.questions",
+        "experts/sample.raters"
+      ],
+      "mapping_status": "linked_assertions",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/03_results.tex",
+      "line": 154,
+      "source_sha256": "2adca100b9c1434676f8d14e267bad2741b6454e4ae2a4d79c010fdea0f3570e",
+      "paragraph_sha256": "4891f283dd63b152976fe841384ddea2fd4803a9df22fa184aee2b5bb431fe0f",
+      "numeric_tokens": [
+        "0.450",
+        "0.489",
+        "0.538",
+        "0.601"
+      ],
+      "count_words": [
+        "five"
+      ],
+      "assertions": [
+        "experts/correlation.task2.All methods.Rater_A.frozen_faithfulness",
+        "experts/correlation.task2.All methods.Rater_B.frozen_faithfulness",
+        "experts/correlation.task2.All methods.Rater_C.frozen_faithfulness",
+        "experts/correlation.task3.All methods.Rater_A.frozen_faithfulness",
+        "experts/correlation.task3.All methods.Rater_B.frozen_faithfulness",
+        "experts/correlation.task3.All methods.Rater_C.frozen_faithfulness"
       ],
       "mapping_status": "linked_assertions",
       "exhaustive_statement_verification": false
@@ -1761,7 +4214,7 @@
     {
       "source": "sections/04_discussion.tex",
       "line": 3,
-      "source_sha256": "44fde41c53c7a31ed11e1b6e55eafadd9ed3f08fd5e6b26eab8dd8e36a7f390b",
+      "source_sha256": "002b317d127ead435fac7e492418669e9861af37851074bf15d57bf98d4abbd1",
       "paragraph_sha256": "3e6ac3e65bdfc5b0cc59c8de8a0362df16f5740734d0bf03a434fae4e889d590",
       "numeric_tokens": [
         "5"
@@ -1773,9 +4226,24 @@
     },
     {
       "source": "sections/04_discussion.tex",
+      "line": 11,
+      "source_sha256": "002b317d127ead435fac7e492418669e9861af37851074bf15d57bf98d4abbd1",
+      "paragraph_sha256": "6f3f0fde861d0550b2ef05479186a6f26aad8b0616c41cf985ac6f8ddeb9347a",
+      "numeric_tokens": [
+        "40"
+      ],
+      "count_words": [],
+      "assertions": [
+        "experts/sample.questions"
+      ],
+      "mapping_status": "linked_assertions",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/04_discussion.tex",
       "line": 15,
-      "source_sha256": "44fde41c53c7a31ed11e1b6e55eafadd9ed3f08fd5e6b26eab8dd8e36a7f390b",
-      "paragraph_sha256": "dc8496cf24c68eab4283aeee709961085504ec6faa682730582b1b92d569387a",
+      "source_sha256": "002b317d127ead435fac7e492418669e9861af37851074bf15d57bf98d4abbd1",
+      "paragraph_sha256": "338463f1ecaffa5abbab52f88513f8ccd69c7151462094c3189630385e1a3afb",
       "numeric_tokens": [
         "147",
         "93",
@@ -1792,7 +4260,7 @@
     {
       "source": "sections/06_reproducibility.tex",
       "line": 5,
-      "source_sha256": "32db31de05d5e7b2b7ee6fb6ad8b479d32fa3ddaef4578b6844cc4b4a1d0caa4",
+      "source_sha256": "91a915ddb5bf8c2dc3f5dccbfded0348d5ab81133a73c3132ac8f5604006eed8",
       "paragraph_sha256": "a554d9e742abbef0689cb753b169b26a8b98144d1f83b9b33a3ca4aab6ed4aa2",
       "numeric_tokens": [
         "100",
@@ -1815,7 +4283,7 @@
     {
       "source": "sections/06_reproducibility.tex",
       "line": 7,
-      "source_sha256": "32db31de05d5e7b2b7ee6fb6ad8b479d32fa3ddaef4578b6844cc4b4a1d0caa4",
+      "source_sha256": "91a915ddb5bf8c2dc3f5dccbfded0348d5ab81133a73c3132ac8f5604006eed8",
       "paragraph_sha256": "008c25de2d22eb2836a9b45b1a79e76eb6036d4b0469d09d8c8425392c72dc7d",
       "numeric_tokens": [
         "32",
@@ -1833,8 +4301,8 @@
     {
       "source": "sections/06_reproducibility.tex",
       "line": 9,
-      "source_sha256": "32db31de05d5e7b2b7ee6fb6ad8b479d32fa3ddaef4578b6844cc4b4a1d0caa4",
-      "paragraph_sha256": "d78da4a70743b75cf9eb00625420402dfab2b48a090ffa312f6b1c9a77fbec9e",
+      "source_sha256": "91a915ddb5bf8c2dc3f5dccbfded0348d5ab81133a73c3132ac8f5604006eed8",
+      "paragraph_sha256": "5c845475948be3b19a12cb0ffc9d6f0fd661e277262404da02f8a17c61ff4a97",
       "numeric_tokens": [
         "147",
         "1,416",
@@ -1858,8 +4326,8 @@
     {
       "source": "sections/abstract.tex",
       "line": 5,
-      "source_sha256": "36cbdbce321e4c2b86369c388e50e155dba8192470ef2d788b961eb36003ca32",
-      "paragraph_sha256": "df2d68ec6c613ae7132d6efe00b60b14da95bdb5cc92f72b1b8aa286b3be9eee",
+      "source_sha256": "dab522e668a1b4b3814d96ddaf34e158051f6aa0cea16eba861d0d5032b67929",
+      "paragraph_sha256": "5bdb35143b87b15f2e93bfc68049f4f161760a907f12ed0789250e1a2258b8b7",
       "numeric_tokens": [
         "147",
         "5",
@@ -1868,11 +4336,14 @@
       ],
       "count_words": [
         "four",
-        "all"
+        "all",
+        "five"
       ],
       "assertions": [
         "results/abstract.source_bound_questions",
-        "results/abstract.structured_lookup_route_accuracy"
+        "results/abstract.structured_lookup_route_accuracy",
+        "results/task1.exact_match",
+        "results/task1.samples"
       ],
       "mapping_status": "linked_assertions",
       "exhaustive_statement_verification": false
@@ -1880,7 +4351,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 25,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "0aa1b454d8dbcf56be5b20f050eba24accd80008c82eaa57252f42ffdb4a47f3",
       "numeric_tokens": [],
       "count_words": [
@@ -1893,7 +4364,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 29,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "3cc8f84f92240e61001976d981ffcb0f19aa625236ffa1e96866e47738e7c087",
       "numeric_tokens": [
         "140"
@@ -1911,7 +4382,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 36,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "6fdc9d11e84c7b172213e7830cce7a4e483872a901b3a1ea15bbc90ef38f4184",
       "numeric_tokens": [
         "594",
@@ -1933,7 +4404,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 38,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "af6862abedb52edbc63f8e997a25e355edaa693354b68bd3e93ae09abcfc66d3",
       "numeric_tokens": [
         "100",
@@ -1956,7 +4427,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 54,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "f3c87a6286f381a9e84913658e5d0355703c263f4f09a89d4849a857dcebc33e",
       "numeric_tokens": [
         "5",
@@ -1978,7 +4449,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 60,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "ea22af9a2240f62e35e6e2a236382a12ecf4582e22ec68d0e2bd0458804f6035",
       "numeric_tokens": [],
       "count_words": [],
@@ -1989,7 +4460,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 74,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "97d5a59854de4f461831c8e62a8caad1f78a4e26fd7c489572786f1854393b06",
       "numeric_tokens": [
         "760",
@@ -2014,7 +4485,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 76,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "562f054b13f71394231ec71495317a51ab9f643fa37f021596342c4dd147bff9",
       "numeric_tokens": [
         "60",
@@ -2033,7 +4504,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 86,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "cec4c638baec7bd2d434403bea26c6eb807222b7fd7438b8db950d3035b9f51a",
       "numeric_tokens": [
         "100",
@@ -2055,7 +4526,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 130,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "8866628cfad21ac5c58b08f3d947aa0442b60482e8f90f59ad92f140e4703db8",
       "numeric_tokens": [],
       "count_words": [],
@@ -2066,7 +4537,7 @@
     {
       "source": "sections/appendix.tex",
       "line": 162,
-      "source_sha256": "c9225bf06e3836153239c931143dcd0e6f5597333e585b6fe3a1e314eeb8526e",
+      "source_sha256": "4abbe5d1302d09ab10f34a69223b65b7262c81fea717e44c08f90b71101a9419",
       "paragraph_sha256": "b3f4a334747f46cee8a1e7702502ca408ae43fa2452724df2f8786cf777cc1da",
       "numeric_tokens": [
         "60",
@@ -2151,9 +4622,212 @@
       "exhaustive_statement_verification": false
     },
     {
+      "source": "sections/human_expert_assessment.tex",
+      "line": 5,
+      "source_sha256": "1b82b21ce06b4e165dcc4ce711a37c0d3d67309b64f3cab97422987dbc7ae494",
+      "paragraph_sha256": "110357ce9924a8dd038a95318f505e3d99b076583227c3ecd559ee65eee9cfde",
+      "numeric_tokens": [
+        "200",
+        "20",
+        "20",
+        "130",
+        "40",
+        "200",
+        "600"
+      ],
+      "count_words": [
+        "Three",
+        "one",
+        "five",
+        "Two",
+        "ten",
+        "all",
+        "two"
+      ],
+      "assertions": [
+        "experts/sample.answers",
+        "experts/sample.questions",
+        "experts/sample.raters",
+        "records/citation_review.questions",
+        "records/citation_review.systems_per_question"
+      ],
+      "mapping_status": "linked_assertions",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/human_expert_assessment.tex",
+      "line": 7,
+      "source_sha256": "1b82b21ce06b4e165dcc4ce711a37c0d3d67309b64f3cab97422987dbc7ae494",
+      "paragraph_sha256": "f840f95c350c735f34d91904c962c2735fd8eed46ceea65786f7edb830e68820",
+      "numeric_tokens": [
+        "0",
+        "2"
+      ],
+      "count_words": [],
+      "assertions": [],
+      "mapping_status": "unmapped_candidate",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/human_expert_assessment.tex",
+      "line": 9,
+      "source_sha256": "1b82b21ce06b4e165dcc4ce711a37c0d3d67309b64f3cab97422987dbc7ae494",
+      "paragraph_sha256": "962a0aff061601afe9a973d5ce637de1ed3162d18170e6c77618bff3009ab131",
+      "numeric_tokens": [
+        "600",
+        "6,700",
+        "612"
+      ],
+      "count_words": [
+        "All",
+        "Three",
+        "all",
+        "three"
+      ],
+      "assertions": [
+        "experts/sample.answer_ratings",
+        "experts/sample.scientific_claim_ratings",
+        "experts/sample.unassessable_claim_ratings"
+      ],
+      "mapping_status": "linked_assertions",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/human_expert_assessment.tex",
+      "line": 15,
+      "source_sha256": "1b82b21ce06b4e165dcc4ce711a37c0d3d67309b64f3cab97422987dbc7ae494",
+      "paragraph_sha256": "d0421635f04cc292528a8cb51abfebbc33f5a1fd54c72972c7db0d2ee505558d",
+      "numeric_tokens": [
+        "5,000"
+      ],
+      "count_words": [
+        "All",
+        "three",
+        "five"
+      ],
+      "assertions": [],
+      "mapping_status": "unmapped_candidate",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/human_expert_assessment.tex",
+      "line": 17,
+      "source_sha256": "1b82b21ce06b4e165dcc4ce711a37c0d3d67309b64f3cab97422987dbc7ae494",
+      "paragraph_sha256": "ac373b790b7610a50e6dfed5d6216351482a58f51edb666ffb2dc029511071c9",
+      "numeric_tokens": [
+        "0.480",
+        "0.325",
+        "0.608",
+        "0.600",
+        "0.448",
+        "0.732",
+        "0.024",
+        "-0.402",
+        "0.437"
+      ],
+      "count_words": [
+        "three",
+        "zero"
+      ],
+      "assertions": [
+        "experts/correlation.task2.All methods.Mean_of_3.frozen_faithfulness",
+        "experts/correlation.task2.AutismGPT.Mean_of_3.frozen_faithfulness",
+        "experts/correlation.task3.All methods.Mean_of_3.frozen_faithfulness",
+        "experts/correlation.task3.AutismGPT.Rater_A.frozen_faithfulness",
+        "experts/correlation.task3.AutismGPT.Rater_B.frozen_faithfulness"
+      ],
+      "mapping_status": "linked_assertions",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/human_expert_assessment.tex",
+      "line": 24,
+      "source_sha256": "1b82b21ce06b4e165dcc4ce711a37c0d3d67309b64f3cab97422987dbc7ae494",
+      "paragraph_sha256": "1e49a6f96ed564de3fa27bf2d7d3679a66a7f9ca679f13e57cfebb0ceaa5b38e",
+      "numeric_tokens": [
+        "43",
+        "17",
+        "1.28",
+        "2",
+        "20",
+        "2.00",
+        "2"
+      ],
+      "count_words": [
+        "zero",
+        "Nine",
+        "all",
+        "three",
+        "four"
+      ],
+      "assertions": [
+        "experts/method.task3.AutismGPT.Mean_of_3.addresses_question",
+        "experts/method.task3.Claude.Mean_of_3.addresses_question",
+        "experts/method.task3.DeepSeek.Mean_of_3.addresses_question",
+        "experts/method.task3.Gemini.Mean_of_3.addresses_question",
+        "experts/method.task3.OpenAI.Mean_of_3.addresses_question"
+      ],
+      "mapping_status": "linked_assertions",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/human_expert_assessment.tex",
+      "line": 26,
+      "source_sha256": "1b82b21ce06b4e165dcc4ce711a37c0d3d67309b64f3cab97422987dbc7ae494",
+      "paragraph_sha256": "d8bead045769722b2970ffb28b575df357f057d1ea80556f932a0be86b3f952b",
+      "numeric_tokens": [
+        "-0.688",
+        "-0.118",
+        "-0.113",
+        "0.248",
+        "-0.367"
+      ],
+      "count_words": [
+        "three",
+        "All"
+      ],
+      "assertions": [
+        "experts/correlation.task3.All methods.Mean_of_3.frozen_ar",
+        "experts/correlation.task3.All methods.Mean_of_3.frozen_content_ar"
+      ],
+      "mapping_status": "linked_assertions",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/human_expert_assessment.tex",
+      "line": 31,
+      "source_sha256": "1b82b21ce06b4e165dcc4ce711a37c0d3d67309b64f3cab97422987dbc7ae494",
+      "paragraph_sha256": "5c461e7f17942366035f0951bb28c68803455683040bd7a48afd439af2c2dfdf",
+      "numeric_tokens": [
+        "810"
+      ],
+      "count_words": [
+        "all",
+        "two"
+      ],
+      "assertions": [],
+      "mapping_status": "unmapped_candidate",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "sections/human_expert_assessment.tex",
+      "line": 33,
+      "source_sha256": "1b82b21ce06b4e165dcc4ce711a37c0d3d67309b64f3cab97422987dbc7ae494",
+      "paragraph_sha256": "5c2b9fa84216f1cd9dec9c4862af06c22a19f0e3229f9c4634a8169b5b113d0c",
+      "numeric_tokens": [
+        "589",
+        "336",
+        "589"
+      ],
+      "count_words": [],
+      "assertions": [],
+      "mapping_status": "unmapped_candidate",
+      "exhaustive_statement_verification": false
+    },
+    {
       "source": "sections/implementation_details.tex",
       "line": 6,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "584016a9ecf5350db8f8a124218f65d5b18d5144307a7395f3cd1b9341ce3ce8",
       "numeric_tokens": [
         "2,750",
@@ -2183,7 +4857,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 10,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "31c46aa3dfc58f87f80cea016d21f232fc53321e3d037935dd2d1499d6bb0d51",
       "numeric_tokens": [
         "768",
@@ -2205,7 +4879,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 12,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "d9f976f6e2d728248830b0d79ab9704a5185adf4e0eda0ec3a32131b3af6cbd0",
       "numeric_tokens": [
         "0.65",
@@ -2234,7 +4908,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 14,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "05536a71473bc8acc58e53f49c311a10abbd46f1286c548017c5fbba85572e60",
       "numeric_tokens": [],
       "count_words": [
@@ -2251,7 +4925,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 16,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "e8e36e7dcc45b3e282ce4ea6a55214c093a23780864a77802069f3b3d3218443",
       "numeric_tokens": [
         "220",
@@ -2280,7 +4954,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 20,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "a7028b19a5a42dbf4569f24132e8adb4bd50ada86c967d2c73b4ffaeca6c19df",
       "numeric_tokens": [
         "5",
@@ -2313,7 +4987,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 32,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "82a1b2cf4ad5bd499cd3655d17c8874e5eae4d1da2e26c485b0ff796996e0be9",
       "numeric_tokens": [
         "2",
@@ -2329,7 +5003,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 43,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "06ada75477aac840c570d2ea4dcbc818ca04112124f2f2721909321b831188ec",
       "numeric_tokens": [],
       "count_words": [
@@ -2342,7 +5016,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 62,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "99ee4ba2877856c2ddb94e5ca29297241f4d9104dc9917f34bf97ec57d063c23",
       "numeric_tokens": [
         "2.10",
@@ -2367,7 +5041,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 66,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "e4df9dd5af159ce36d60f49beda9fa99f9ddfb6eab3ca7707be6b672cc299b7e",
       "numeric_tokens": [],
       "count_words": [],
@@ -2378,7 +5052,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 68,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "7b693ee7288c2e57a4af16354a6fafa33a2bb1cdab8763996b51ce3046b58321",
       "numeric_tokens": [],
       "count_words": [],
@@ -2389,7 +5063,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 86,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "9a8ec126bd43e6885de51b39394015ae5dbff0f935321b8cbd197a7c7e2e26f3",
       "numeric_tokens": [],
       "count_words": [],
@@ -2400,7 +5074,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 91,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "41db361f964d6ba68b690dc9a1e5c11edc1ed1570046998bf32ee4620ada2d80",
       "numeric_tokens": [],
       "count_words": [],
@@ -2411,7 +5085,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 93,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "d8277df956cb687ac4e3222daf2d586adfe28e4ef49a6228bf42a3fcf25dbe28",
       "numeric_tokens": [
         "2",
@@ -2425,7 +5099,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 98,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "a0f3e63b830f43fd3422e25488d0027a62ab5bdb517eabe21ad89c0d2f7a8a2f",
       "numeric_tokens": [
         "0.18"
@@ -2441,17 +5115,23 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 100,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
-      "paragraph_sha256": "5f39bcee269ca3072acab33d61c3a239329b3941d6ddcf8294858fc6ffdf4cc4",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
+      "paragraph_sha256": "e3ec33d775abdfccb81e55b455d29540c44d33c9d1d2308c8eb6b8aaf602d63b",
       "numeric_tokens": [
         "650",
-        "130"
+        "130",
+        "200",
+        "40"
       ],
       "count_words": [
         "all",
-        "five"
+        "five",
+        "Three"
       ],
       "assertions": [
+        "experts/sample.answers",
+        "experts/sample.questions",
+        "experts/sample.raters",
         "records/citation_review.answers",
         "records/citation_review.questions",
         "records/citation_review.systems_per_question"
@@ -2462,7 +5142,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 102,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "4977f8e8b3c4bfda549c2c986d9dcaa7b614aed1272db6deca80b076b34b1bce",
       "numeric_tokens": [
         "3",
@@ -2501,7 +5181,7 @@
     {
       "source": "sections/implementation_details.tex",
       "line": 104,
-      "source_sha256": "360a28012d7c3582dbed8d1502c61b08aa11dab1515f814e934ae522907d8c23",
+      "source_sha256": "121989cc6e4818218007f0401ddafe775dd5376ceafc97010307b6ea7ce58f98",
       "paragraph_sha256": "024f271858a9c3b5dbdc509efb30e8a1464d34cb47bd127f8534a914e1cc9371",
       "numeric_tokens": [
         "1,200",
@@ -3082,6 +5762,94 @@
         "all",
         "one"
       ],
+      "assertions": [],
+      "mapping_status": "unmapped_candidate",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "tables/table_human_agreement.tex",
+      "line": 6,
+      "source_sha256": "09f96c986b8591dba271ecdb7e03b81dcf26a8f0427bef19d6ba0ae6def70387",
+      "paragraph_sha256": "f9868bd12870939778a4b52a0a9f0dfd8dc2c21df77cd9f62a883e942f3f54cd",
+      "numeric_tokens": [
+        "100"
+      ],
+      "count_words": [],
+      "assertions": [],
+      "mapping_status": "unmapped_candidate",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "tables/table_human_citations.tex",
+      "line": 28,
+      "source_sha256": "1777d2600edd6485aea41d8fa1be4d2edc51b4dd7f409f57404d6a2ed674d0e6",
+      "paragraph_sha256": "d2357191fa6cce3e198492e205bb9ef2aa332d586776c55dc15d61240fa22469",
+      "numeric_tokens": [
+        "810"
+      ],
+      "count_words": [
+        "three",
+        "all",
+        "three",
+        "two"
+      ],
+      "assertions": [],
+      "mapping_status": "unmapped_candidate",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "tables/table_human_faithfulness.tex",
+      "line": 66,
+      "source_sha256": "cc9646ee89b00803cd4a675ad8de418eb4359de828d8fec9dc46c3b0b22ab93f",
+      "paragraph_sha256": "6a6791464bcdd16b9258835894ceca4bc1fc0809467feee325f859b4e3744067",
+      "numeric_tokens": [
+        "5,000"
+      ],
+      "count_words": [
+        "three"
+      ],
+      "assertions": [],
+      "mapping_status": "unmapped_candidate",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "tables/table_human_method_outcomes.tex",
+      "line": 6,
+      "source_sha256": "17b98829db0132a87f5e660728ecdce3ffd56b3dd57bb187752758c9daa9d829",
+      "paragraph_sha256": "65ae811424f1f69a062c41141d196525f1573cc08e5ad9894cf43a659d265de6",
+      "numeric_tokens": [
+        "20"
+      ],
+      "count_words": [
+        "three"
+      ],
+      "assertions": [],
+      "mapping_status": "unmapped_candidate",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "tables/table_human_per_rater.tex",
+      "line": 6,
+      "source_sha256": "6b97451c947ddd094cb3185169ad6f7a65a5fa98f0c9187d77e65d259255e6bd",
+      "paragraph_sha256": "fb0929dd9ec7c0ed6ba935af3216bd57098606b1c1d82e660727c50c097178a8",
+      "numeric_tokens": [
+        "20"
+      ],
+      "count_words": [],
+      "assertions": [],
+      "mapping_status": "unmapped_candidate",
+      "exhaustive_statement_verification": false
+    },
+    {
+      "source": "tables/table_human_relevance.tex",
+      "line": 34,
+      "source_sha256": "378cf64838543ef82a9bdd9461f3ed3bfd5256185adb1c7099501dfa8f6c18d1",
+      "paragraph_sha256": "4b53ee96d949ea4d764138535732997f3b81c3ca2605e64c7bb30413d0a729f9",
+      "numeric_tokens": [
+        "0",
+        "-2"
+      ],
+      "count_words": [],
       "assertions": [],
       "mapping_status": "unmapped_candidate",
       "exhaustive_statement_verification": false

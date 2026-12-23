@@ -1,6 +1,7 @@
 # Paper reproduction coverage
 
 This index follows the current compiled paper, not an earlier table numbering.
+It is aligned with manuscript round_0036: 39 tables and five figures.
 Expected cells are validation targets only. Replay inputs are the recorded
 query-level values/counts; a successful subset is not a full-paper pass.
 
@@ -43,6 +44,13 @@ query-level values/counts; a successful subset is not a full-paper pass.
 | supplement table 27 | source_bound_comparison | saved score replay |
 | supplement table 28 | source_bound_comparison | saved score replay |
 | supplement table 29 | development_statistics | saved score replay |
+| supplement table 30 | expert_assessment | method means and frozen intervals |
+| supplement table 31 | expert_assessment | per-rater means and frozen intervals |
+| supplement table 32 | expert_assessment | recomputed rank correlations and frozen intervals |
+| supplement table 33 | expert_assessment | retained agreement statistics |
+| supplement table 34 | expert_assessment | retained section summaries |
+| supplement table 35 | expert_assessment | recomputed relevance correlations and frozen intervals |
+| supplement table 36 | expert_assessment | recomputed citation-summary means |
 
 ## Remaining completion gates
 
@@ -55,7 +63,9 @@ query-level values/counts; a successful subset is not a full-paper pass.
 - Supplement Table 4: saved trainer-summary fields and input limits are checked, not a training rerun.
 - Supplement Table 5: six metadata inventories are recounted from line digests; this is not a vector-index rebuild.
 - Main Figure 3: the exact conceptual vector PDF is restored and checksum-verified; it is not a numerical plot.
-- Numerical prose: 126 result checks, 50 identity/count checks and 39 parameter/source checks are executed; the paragraph index does not yet certify every sentence.
+- Numerical prose: 126 result checks, 50 identity/count checks, 39 parameter/source checks and 590 expert count/mean/correlation assertions are executed. The paragraph index links relevant checks but does not certify every sentence.
+- Expert assessment: 600 de-identified ratings cover 200 answers and 40 questions. Replay verifies 3,600 answer fractions, 2,200 three-expert means, 440 method means and 144 Spearman correlations, then regenerates all 150 rows in seven tables. Confidence intervals, agreement statistics and section summaries are retained outputs, not recomputed estimates. Human judgments are not regenerated.
+- Source alignment: the index binds all 44 items and 141 candidate paragraph locations to 52 current LaTeX input files using hashes. No manuscript body text is distributed; the optional local-source check verifies the actual files when available.
 - Primary text scoring: all 1,416 local response records passed 11,328 raw/final metric comparisons at tolerance 1e-6. Public text availability is separately rights-gated.
 
 The 1,200-row structured-lookup trace and eight evidence-setting record sets
@@ -67,6 +77,15 @@ Use scripts/reproduce_paper.py as the entry point. It always records the
 remaining gates in REPORT.json and fails by default when any remain.
 The explicit --available-only option is for inspecting the supported subset.
 No missing observation is imputed and no evaluator or paper result is changed.
+
+The numerical/configuration verification covers 38 tables. Supplement Table 23
+is a qualitative taxonomy and is not counted as a numerical experiment. Four
+figures are rendered from recorded numerical artifacts; the fifth is an exact
+retained conceptual vector asset. This is separate from fresh model execution.
+
+To validate a local copy of the current manuscript without distributing it:
+
+    python scripts/verify_manuscript_alignment.py --paper-root /path/to/paper --out source_check
 
 ## Matched-comparison text replay
 

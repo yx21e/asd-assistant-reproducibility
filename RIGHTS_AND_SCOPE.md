@@ -32,3 +32,9 @@ documented in PROVENANCE.json and do not change numeric scores or remove cases.
 The release does not include the manuscript, reviewer correspondence, response
 letter, author metadata, credentials, model weights or retrieval indexes.
 The numerical files are research-evaluation artifacts, not clinical guidance.
+
+The expert-assessment extension distributes de-identified answer-level numerical
+ratings and statistical summaries. It excludes expert names, profiles, workbooks,
+timing fields, free-text annotations and source passages. Anonymous rater codes
+preserve the published analysis groups. DATA_MANIFEST.json records the removed
+timing field and the source/projection hashes; scientific scores are unchanged.

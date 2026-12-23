@@ -49,10 +49,10 @@ def tex_rows(path):
 
 def validate_inventory(inventory):
     items = inventory['items']
-    require(len(items) == 37, 'Current paper must have 37 indexed items')
+    require(len(items) == 44, 'Current paper must have 44 indexed items')
     require(len({r['id'] for r in items}) == len(items), 'Duplicate inventory IDs')
     require(len({r['label'] for r in items}) == len(items), 'Duplicate paper labels')
-    for doc, kind, n in [('main','table',3),('main','figure',3),('supplement','table',29),('supplement','figure',2)]:
+    for doc, kind, n in [('main','table',3),('main','figure',3),('supplement','table',36),('supplement','figure',2)]:
         require({r['number'] for r in items if r['document']==doc and r['kind']==kind} == set(range(1,n+1)), 'Missing paper item '+doc+kind)
     return items
 
@@ -103,7 +103,8 @@ def run(root, out, render=False, tests=True):
     validate_inventory(inventory)
     out.mkdir(parents=True)
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE='1', MPLBACKEND='Agg', MPLCONFIGDIR=str(out/'matplotlib'))
-    commands = [('retrieval_controls',[str(root/'scripts/reproduce.py')]),
+    commands = [('manuscript_bindings',[str(root/'scripts/verify_manuscript_alignment.py'),'--out',str(out/'manuscript_bindings')]),
+                ('retrieval_controls',[str(root/'scripts/reproduce.py')]),
                 ('source_bound_comparison',[str(root/'prospective_20261126/scripts/reproduce.py'),'--output',str(out/'source_bound')]),
                 ('structured_lookup_and_evidence_settings',[str(root/'scripts/replay_paper_inputs.py'),'--out',str(out/'paper_inputs')]),
                 ('overlap_and_configuration',[str(root/'scripts/replay_overlap_and_configuration.py'),'--out',str(out/'overlap_and_configuration')]),
@@ -111,8 +112,10 @@ def run(root, out, render=False, tests=True):
                     '--lookup-results',str(out/'paper_inputs'),'--out',str(out/'numerical_prose')]),
                 ('narrative_records',[str(root/'scripts/replay_narrative_records.py'),'--out',str(out/'narrative_records')]),
                 ('method_records',[str(root/'scripts/replay_method_records.py'),'--out',str(out/'method_records')]),
+                ('expert_assessment',[str(root/'scripts/replay_expert_assessment.py'),'--out',str(out/'expert_assessment')]),
                 ('prose_coverage',[str(root/'scripts/verify_prose_coverage.py'),'--results',str(out/'numerical_prose'),
-                    '--records',str(out/'narrative_records'),'--methods',str(out/'method_records'),'--out',str(out/'prose_coverage')]),
+                    '--records',str(out/'narrative_records'),'--methods',str(out/'method_records'),
+                    '--experts',str(out/'expert_assessment'),'--out',str(out/'prose_coverage')]),
                 ('text_distribution',[str(root/'scripts/verify_text_release.py')]),
                 ('matched_text_distribution',[str(root/'scripts/verify_matched_release.py')]),
                 ('development_text_distribution',[str(root/'scripts/verify_development_release.py')]),
@@ -148,6 +151,9 @@ def run(root, out, render=False, tests=True):
     metadata = read(out/'overlap_and_configuration/RESULTS.json')
     require(metadata['passed'], 'Overlap/configuration replay failed')
     checked += metadata['tables_verified']
+    expert = read(out/'expert_assessment/RESULTS.json')
+    require(expert['passed'], 'Expert numerical replay failed')
+    checked += expert['tables_verified']
     prose = read(out/'numerical_prose/RESULTS.json')
     require(prose['passed'], 'Prose assertion failed')
     narrative = read(out/'narrative_records/RESULTS.json')
@@ -156,13 +162,14 @@ def run(root, out, render=False, tests=True):
     require(narrative['passed'] and methods['passed'] and prose_coverage['passed'], 'Narrative record/coverage checks failed')
     gaps = unresolved(inventory, checked, render)
     report = {'available_checks_passed':True,'full_paper_complete':not gaps,'manifest_files':count,
-              'indexed_items':37,'table_assertions_passed':sorted(set(checked)),
+              'indexed_items':len(inventory['items']),'table_assertions_passed':sorted(set(checked)),
+              'expert_assessment':expert,
               'task1_rows':extras['task1']['records'],'evidence_settings_configurations':len(extras['evidence_settings']),
               'source_bound_check':read(out/'source_bound/VERIFICATION.json'),
               'prose_assertions_passed':prose['count'],
               'narrative_record_assertions_passed':narrative['count'],
               'method_record_assertions_passed':methods['count'],
-              'all_narrative_assertions_passed':prose['count']+narrative['count']+methods['count'],
+              'all_narrative_assertions_passed':prose['count']+narrative['count']+methods['count']+expert['count'],
               'prose_coverage':prose_coverage,
               'configuration_record_tables':['supplement_table_4','supplement_table_5'],
               'commands':executed,'gaps':gaps,'raw_text_rescoring':False,'fresh_model_execution':False,

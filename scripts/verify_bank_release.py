@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from replay_paper_inputs import read, require
+from reproduce_paper import validate_inventory
 from rescore_synthesis_banks import BANK_SIZES, file_sha, verify_links, sha
 
 
@@ -47,11 +48,11 @@ def verify(root):
     review = read(folder / 'RIGHTS_REVIEW.json')
     require(not review['source_prose_distributed'] and review['additional_acquisition_roots'] == 0, 'Source distribution scope differs')
     coverage = read(root / 'paper_results/replay_coverage.json')
-    inventory = read(root / 'paper_results/inventory.json')['items']
-    require(len(coverage['items']) == 37 and {r['id'] for r in coverage['items']} == {r['id'] for r in inventory}, 'Per-item coverage map incomplete')
+    inventory = validate_inventory(read(root / 'paper_results/inventory.json'))
+    require(len(coverage['items']) == len(inventory) and {r['id'] for r in coverage['items']} == {r['id'] for r in inventory}, 'Per-item coverage map incomplete')
     require(not coverage['full_paper_complete'], 'Whole-paper gate must remain open')
     return {'passed': True, 'record_aliases_verified': 246, 'curated_bibliography_records': 103,
-            'paper_items_mapped': 37, 'live_text_rescoring_performed': False, 'full_paper_complete': False}
+            'paper_items_mapped': len(inventory), 'live_text_rescoring_performed': False, 'full_paper_complete': False}
 
 
 if __name__ == '__main__':

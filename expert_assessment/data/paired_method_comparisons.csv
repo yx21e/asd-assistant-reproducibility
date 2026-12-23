@@ -1,0 +1,9 @@
+﻿task,comparison,outcome,rater,mean,n_answers,n_questions,ci_low,ci_high,valid_bootstraps
+task2,AutismGPT minus Claude,supported_fraction,Mean_of_3,0.5411686751699998,20,20,0.462920987993618,0.6217528720030432,5000
+task2,AutismGPT minus DeepSeek,supported_fraction,Mean_of_3,0.5799024275860277,20,20,0.5004704350990431,0.6600357466456602,5000
+task2,AutismGPT minus Gemini,supported_fraction,Mean_of_3,0.4626163571749572,20,20,0.3913463762182674,0.5317331605412549,5000
+task2,AutismGPT minus OpenAI,supported_fraction,Mean_of_3,0.2120897854351503,20,20,0.1593622310748881,0.27181891939437997,5000
+task3,AutismGPT minus Claude,supported_fraction,Mean_of_3,0.5291567778197035,20,20,0.46999689763316893,0.588231105304296,5000
+task3,AutismGPT minus DeepSeek,supported_fraction,Mean_of_3,0.5385450796480209,20,20,0.4293145460204284,0.6442448124451802,5000
+task3,AutismGPT minus Gemini,supported_fraction,Mean_of_3,0.41899515932410675,20,20,0.34424312517404626,0.4965002992256281,5000
+task3,AutismGPT minus OpenAI,supported_fraction,Mean_of_3,0.32088916840335824,20,20,0.24986889641504584,0.39160619010261033,5000

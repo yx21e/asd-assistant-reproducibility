@@ -1,0 +1,200 @@
+{
+  "scope": "Existing de-identified numerical expert records; no annotation or source prose.",
+  "files": {
+    "answer_scores.csv": {
+      "source_sha256": "baed75459ed1af4f567b7782cef141f1a2fd1cb7f74bfe01a72edbb0b314ea4a",
+      "sha256": "3ffff04dbb145b8b6a83846e4bd4eed832e8c681fc1bc8d30f645d57f36ad15f",
+      "rows": 600,
+      "fields": [
+        "rater",
+        "answer_id",
+        "question_id",
+        "task",
+        "system",
+        "method",
+        "scientific_claims",
+        "assessable_claims",
+        "supported_claims",
+        "partial_claims",
+        "unsupported_claims",
+        "contradicted_claims",
+        "unassessable_claims",
+        "supported_fraction",
+        "soft_support",
+        "assessable_fraction",
+        "unassessable_fraction",
+        "strength_assessable_claims",
+        "overstated_claims",
+        "understated_claims",
+        "overstated_fraction",
+        "understated_fraction",
+        "missing_citations",
+        "mapped_citations",
+        "unresolved_citations",
+        "missing_citation_fraction",
+        "mapped_citation_support",
+        "overall_support",
+        "overall_calibration",
+        "addresses_question",
+        "abstention",
+        "frozen_faithfulness",
+        "frozen_ar",
+        "frozen_content_ar"
+      ],
+      "excluded_fields": [
+        "minutes"
+      ]
+    },
+    "mean_of_three.csv": {
+      "source_sha256": "9a39669197580c06ddf1ce59d60cffc232d48e96246e46494f9a0fea1dafb137",
+      "sha256": "9a39669197580c06ddf1ce59d60cffc232d48e96246e46494f9a0fea1dafb137",
+      "rows": 200,
+      "fields": [
+        "answer_id",
+        "question_id",
+        "task",
+        "system",
+        "method",
+        "frozen_faithfulness",
+        "frozen_ar",
+        "frozen_content_ar",
+        "rater",
+        "supported_fraction",
+        "soft_support",
+        "assessable_fraction",
+        "unassessable_fraction",
+        "overstated_fraction",
+        "understated_fraction",
+        "missing_citation_fraction",
+        "mapped_citation_support",
+        "overall_support",
+        "overall_calibration",
+        "addresses_question"
+      ],
+      "excluded_fields": []
+    },
+    "method_summary.csv": {
+      "source_sha256": "9430c906e6122a40a87e1c9b2a0469ea9b9befd5c0856b52b8b3b4180f5d6007",
+      "sha256": "9430c906e6122a40a87e1c9b2a0469ea9b9befd5c0856b52b8b3b4180f5d6007",
+      "rows": 440,
+      "fields": [
+        "rater",
+        "task",
+        "method",
+        "metric",
+        "mean",
+        "n_answers",
+        "n_questions",
+        "ci_low",
+        "ci_high",
+        "valid_bootstraps"
+      ],
+      "excluded_fields": []
+    },
+    "metric_correlations.csv": {
+      "source_sha256": "13c8270071a353ec409b60cbf0981dc67e510949e99986993ca362c902f27d5e",
+      "sha256": "13c8270071a353ec409b60cbf0981dc67e510949e99986993ca362c902f27d5e",
+      "rows": 144,
+      "fields": [
+        "rater",
+        "task",
+        "method",
+        "automatic_metric",
+        "human_outcome",
+        "role",
+        "n_answers",
+        "n_questions",
+        "rho",
+        "ci_low",
+        "ci_high",
+        "valid_bootstraps",
+        "status"
+      ],
+      "excluded_fields": []
+    },
+    "paired_method_comparisons.csv": {
+      "source_sha256": "793228146eb3ae8653542591477e94036369f6f94241168772e3ff0b6c267d3e",
+      "sha256": "793228146eb3ae8653542591477e94036369f6f94241168772e3ff0b6c267d3e",
+      "rows": 8,
+      "fields": [
+        "task",
+        "comparison",
+        "outcome",
+        "rater",
+        "mean",
+        "n_answers",
+        "n_questions",
+        "ci_low",
+        "ci_high",
+        "valid_bootstraps"
+      ],
+      "excluded_fields": []
+    },
+    "rater_agreement.csv": {
+      "source_sha256": "d0f5e37a2fc9f609b16586b1cf0d94e00305a9bb980178b344b18c6d7b443eb6",
+      "sha256": "d0f5e37a2fc9f609b16586b1cf0d94e00305a9bb980178b344b18c6d7b443eb6",
+      "rows": 18,
+      "fields": [
+        "task",
+        "rater_pair",
+        "outcome",
+        "n_answers",
+        "n_questions",
+        "excluded_answers",
+        "linear_weighted_kappa",
+        "quadratic_kappa_sensitivity",
+        "exact_agreement",
+        "ci_low",
+        "ci_high",
+        "valid_bootstraps",
+        "scores_first_rater",
+        "scores_second_rater"
+      ],
+      "excluded_fields": []
+    },
+    "section_scores.csv": {
+      "source_sha256": "1e9c35e609a6576e96c2141753207af8a8ec7507fdf49ace6a3534de4101efe7",
+      "sha256": "1e9c35e609a6576e96c2141753207af8a8ec7507fdf49ace6a3534de4101efe7",
+      "rows": 1800,
+      "fields": [
+        "rater",
+        "answer_id",
+        "question_id",
+        "task",
+        "method",
+        "system",
+        "section",
+        "scientific_claims",
+        "assessable_claims",
+        "supported_claims",
+        "partial_claims",
+        "unsupported_claims",
+        "contradicted_claims",
+        "unassessable_claims",
+        "supported_fraction"
+      ],
+      "excluded_fields": []
+    },
+    "section_summary.csv": {
+      "source_sha256": "45c5e2c0dce2185da1a1e78f09e5a4c69309e8b969b477218fe1671788c701ca",
+      "sha256": "45c5e2c0dce2185da1a1e78f09e5a4c69309e8b969b477218fe1671788c701ca",
+      "rows": 90,
+      "fields": [
+        "rater",
+        "task",
+        "method",
+        "section",
+        "scientific_claims",
+        "mean",
+        "n_answers",
+        "n_questions",
+        "ci_low",
+        "ci_high",
+        "valid_bootstraps"
+      ],
+      "excluded_fields": []
+    }
+  },
+  "private_workbooks_included": false,
+  "rater_identities_included": false
+}

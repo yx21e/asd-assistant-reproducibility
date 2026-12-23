@@ -1,0 +1,29 @@
+{
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}llrrr@{}}
+\caption{Descriptive returned citation-to-claim labels under the common manual protocol.}\label{tab:human-citations}\\
+\toprule
+Task & Method & Missing citations (\%) & Mapped fully supported (\%) & Complete-answer means \\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\textit{Continued from preceding page}}\\
+\toprule
+Task & Method & Missing citations (\%) & Mapped fully supported (\%) & Complete-answer means \\
+\midrule
+\endhead
+2 & ASD-Assistant & 72.07 & 98.01 & 20 \\
+2 & OpenAI & 57.24 & 83.29 & 15 \\
+2 & Gemini & 80.46 & 1.04 & 8 \\
+2 & Claude & 74.40 & 2.26 & 16 \\
+2 & DeepSeek & 74.64 & 8.33 & 10 \\
+3 & ASD-Assistant & 9.45 & 99.25 & 20 \\
+3 & OpenAI & 50.29 & 64.72 & 20 \\
+3 & Gemini & 76.44 & 7.59 & 13 \\
+3 & Claude & 51.08 & 6.61 & 19 \\
+3 & DeepSeek & 40.77 & 3.16 & 20 \\
+\bottomrule
+\end{longtable}
+\noindent \textit{Note.} Missing-citation fractions use scientific claims. Mapped support uses assessable mapped citations, first per answer and expert; three-expert means require all three values. Citation notes remain missing for 810 expert-A rows and two expert-B rows, so these labels are not a completed citation-note audit. An absent denominator is not assigned full support.
+}

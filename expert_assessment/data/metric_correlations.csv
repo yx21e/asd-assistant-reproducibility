@@ -1,0 +1,145 @@
+﻿rater,task,method,automatic_metric,human_outcome,role,n_answers,n_questions,rho,ci_low,ci_high,valid_bootstraps,status
+Rater_A,task2,All methods,frozen_faithfulness,supported_fraction,primary_association,100,20,0.4705210110607578,0.33931837249040214,0.5811426392917968,5000,ok
+Rater_A,task2,All methods,frozen_ar,addresses_question,exploratory,100,20,0.18389714554918263,-0.04935571259627578,0.4040212983477612,5000,ok
+Rater_A,task2,All methods,frozen_content_ar,addresses_question,exploratory,100,20,0.08001631523895733,-0.11687215315396578,0.2713196346851392,5000,ok
+Rater_A,task2,Claude,frozen_faithfulness,supported_fraction,primary_association,20,20,0.5665915825166732,0.06908920398737749,0.8592092189369174,5000,ok
+Rater_A,task2,Claude,frozen_ar,addresses_question,exploratory,20,20,0.11329218021680046,-0.3550689991339687,0.5689718413814475,5000,ok
+Rater_A,task2,Claude,frozen_content_ar,addresses_question,exploratory,20,20,0.11329218021680046,-0.3718647026764203,0.5696205012893016,5000,ok
+Rater_A,task2,DeepSeek,frozen_faithfulness,supported_fraction,primary_association,20,20,0.18361914339581856,-0.3980472657126009,0.6198950095881204,5000,ok
+Rater_A,task2,DeepSeek,frozen_ar,addresses_question,exploratory,20,20,-0.2999628168314381,-0.6565774567210005,0.13333574359178635,4999,ok
+Rater_A,task2,DeepSeek,frozen_content_ar,addresses_question,exploratory,20,20,-0.2999628168314381,-0.6398688290622039,0.13942760664535334,4997,ok
+Rater_A,task2,Gemini,frozen_faithfulness,supported_fraction,primary_association,20,20,0.5860207657728828,0.17179882437049424,0.8426666448431077,5000,ok
+Rater_A,task2,Gemini,frozen_ar,addresses_question,exploratory,20,20,0.2817832521749873,-0.15602189676744666,0.6465464088487106,5000,ok
+Rater_A,task2,Gemini,frozen_content_ar,addresses_question,exploratory,20,20,0.2817832521749873,-0.17506367871101697,0.6623806617424742,4998,ok
+Rater_A,task2,AutismGPT,frozen_faithfulness,supported_fraction,primary_association,20,20,-0.021595271770107075,-0.46724173752404363,0.4292835129768901,5000,ok
+Rater_A,task2,AutismGPT,frozen_ar,addresses_question,exploratory,20,20,0.31814238148788887,-0.21845598306834837,0.7502489739746102,4999,ok
+Rater_A,task2,AutismGPT,frozen_content_ar,addresses_question,exploratory,20,20,0.2454241228620857,-0.17092315182886786,0.6268069258129444,4997,ok
+Rater_A,task2,OpenAI,frozen_faithfulness,supported_fraction,primary_association,20,20,0.03705163551338227,-0.47148964615820155,0.5286525744678501,5000,ok
+Rater_A,task2,OpenAI,frozen_ar,addresses_question,exploratory,20,20,-0.07568756326085965,-0.5387586003433105,0.4068173563559556,4996,ok
+Rater_A,task2,OpenAI,frozen_content_ar,addresses_question,exploratory,20,20,-0.07568756326085965,-0.5332958312152092,0.40222269852561876,4995,ok
+Rater_A,task3,All methods,frozen_faithfulness,supported_fraction,primary_association,100,20,0.5381139695688038,0.3823162660888756,0.6683749291772643,5000,ok
+Rater_A,task3,All methods,frozen_ar,addresses_question,exploratory,100,20,-0.4267067464022359,-0.5373738522148908,-0.2964806363075197,5000,ok
+Rater_A,task3,All methods,frozen_content_ar,addresses_question,exploratory,100,20,0.05023639709416394,-0.11563021517633504,0.18391404507431008,5000,ok
+Rater_A,task3,Claude,frozen_faithfulness,supported_fraction,primary_association,20,20,0.07930595028935608,-0.39530785104032046,0.5511703062113646,5000,ok
+Rater_A,task3,Claude,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_A,task3,Claude,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_A,task3,DeepSeek,frozen_faithfulness,supported_fraction,primary_association,20,20,0.11489200880172595,-0.3244916837265023,0.47208672872353585,5000,ok
+Rater_A,task3,DeepSeek,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_A,task3,DeepSeek,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_A,task3,Gemini,frozen_faithfulness,supported_fraction,primary_association,20,20,0.28810706228059485,-0.21824720418140378,0.7107422460167535,5000,ok
+Rater_A,task3,Gemini,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_A,task3,Gemini,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_A,task3,AutismGPT,frozen_faithfulness,supported_fraction,primary_association,20,20,,,,0,undefined_constant_values
+Rater_A,task3,AutismGPT,frozen_ar,addresses_question,exploratory,20,20,0.13072174640400053,-0.33009116647354353,0.5690429083529052,5000,ok
+Rater_A,task3,AutismGPT,frozen_content_ar,addresses_question,exploratory,20,20,0.4095948053992017,-0.03562906591018219,0.7511194082934427,5000,ok
+Rater_A,task3,OpenAI,frozen_faithfulness,supported_fraction,primary_association,20,20,-0.02506778213284968,-0.5151569646528156,0.4528589413275381,5000,ok
+Rater_A,task3,OpenAI,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_A,task3,OpenAI,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task2,All methods,frozen_faithfulness,supported_fraction,primary_association,100,20,0.4502443827138407,0.3098669959787843,0.5651954755515907,5000,ok
+Rater_B,task2,All methods,frozen_ar,addresses_question,exploratory,100,20,-0.39385683265389104,-0.5340820609528297,-0.26235957027150336,5000,ok
+Rater_B,task2,All methods,frozen_content_ar,addresses_question,exploratory,100,20,-0.135214933745614,-0.34702519031948786,0.05632571126808704,5000,ok
+Rater_B,task2,Claude,frozen_faithfulness,supported_fraction,primary_association,20,20,0.34350343399218075,-0.18507866113181454,0.7209760246322031,5000,ok
+Rater_B,task2,Claude,frozen_ar,addresses_question,exploratory,20,20,-0.4006849509256307,-0.696053609670773,-0.01995277787776192,4800,ok
+Rater_B,task2,Claude,frozen_content_ar,addresses_question,exploratory,20,20,-0.4006849509256307,-0.6965745278018791,-0.01996051722522046,4816,ok
+Rater_B,task2,DeepSeek,frozen_faithfulness,supported_fraction,primary_association,20,20,0.4402578461035729,-0.018341647884735628,0.7564113602069,5000,ok
+Rater_B,task2,DeepSeek,frozen_ar,addresses_question,exploratory,20,20,0.07008766440504624,-0.46409724744082737,0.5529898763380287,4986,ok
+Rater_B,task2,DeepSeek,frozen_content_ar,addresses_question,exploratory,20,20,0.07008766440504624,-0.4439399018525791,0.5663749993914775,4983,ok
+Rater_B,task2,Gemini,frozen_faithfulness,supported_fraction,primary_association,20,20,0.6192101375911679,0.20387455610129968,0.8786872719759994,5000,ok
+Rater_B,task2,Gemini,frozen_ar,addresses_question,exploratory,20,20,-0.07568756326085965,-0.5016571790240021,0.3561550665957064,4997,ok
+Rater_B,task2,Gemini,frozen_content_ar,addresses_question,exploratory,20,20,-0.07568756326085965,-0.5010731250277369,0.35950902285620057,4993,ok
+Rater_B,task2,AutismGPT,frozen_faithfulness,supported_fraction,primary_association,20,20,-0.11257643761726215,-0.505903980189858,0.32896985997897005,5000,ok
+Rater_B,task2,AutismGPT,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task2,AutismGPT,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task2,OpenAI,frozen_faithfulness,supported_fraction,primary_association,20,20,0.17702479602667212,-0.310549499144619,0.5900735735362174,5000,ok
+Rater_B,task2,OpenAI,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task2,OpenAI,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task3,All methods,frozen_faithfulness,supported_fraction,primary_association,100,20,0.6013594513781698,0.44901328218998315,0.7274877110397001,5000,ok
+Rater_B,task3,All methods,frozen_ar,addresses_question,exploratory,100,20,-0.6928549666419951,-0.6931253653123615,-0.6929069418092894,5000,ok
+Rater_B,task3,All methods,frozen_content_ar,addresses_question,exploratory,100,20,-0.1359727872034915,-0.26247798717934245,-0.031185023696728886,5000,ok
+Rater_B,task3,Claude,frozen_faithfulness,supported_fraction,primary_association,20,20,0.021084361260221476,-0.53116384485499,0.4928414314289904,5000,ok
+Rater_B,task3,Claude,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task3,Claude,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task3,DeepSeek,frozen_faithfulness,supported_fraction,primary_association,20,20,0.1462500379179677,-0.31072931803361514,0.5299343026528072,5000,ok
+Rater_B,task3,DeepSeek,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task3,DeepSeek,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task3,Gemini,frozen_faithfulness,supported_fraction,primary_association,20,20,0.3734943994667804,-0.05159924593237365,0.7071477816811134,5000,ok
+Rater_B,task3,Gemini,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task3,Gemini,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task3,AutismGPT,frozen_faithfulness,supported_fraction,primary_association,20,20,,,,0,undefined_constant_values
+Rater_B,task3,AutismGPT,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task3,AutismGPT,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task3,OpenAI,frozen_faithfulness,supported_fraction,primary_association,20,20,0.2791573401244167,-0.2689249499371987,0.6849028576694809,5000,ok
+Rater_B,task3,OpenAI,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_B,task3,OpenAI,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task2,All methods,frozen_faithfulness,supported_fraction,primary_association,100,20,0.4888575660906143,0.32904303860355416,0.6204358162524378,5000,ok
+Rater_C,task2,All methods,frozen_ar,addresses_question,exploratory,100,20,0.6798639360174576,0.6313845667549851,0.71177035589252,5000,ok
+Rater_C,task2,All methods,frozen_content_ar,addresses_question,exploratory,100,20,0.22171358932543841,0.08038823047784713,0.36789449524999757,5000,ok
+Rater_C,task2,Claude,frozen_faithfulness,supported_fraction,primary_association,20,20,0.3277829336652629,-0.13671091780635342,0.7187957755984012,5000,ok
+Rater_C,task2,Claude,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task2,Claude,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task2,DeepSeek,frozen_faithfulness,supported_fraction,primary_association,20,20,0.5117691237878987,0.09582672989788134,0.794074012115735,5000,ok
+Rater_C,task2,DeepSeek,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task2,DeepSeek,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task2,Gemini,frozen_faithfulness,supported_fraction,primary_association,20,20,0.4909524600396158,0.03968803601727594,0.8207406359148777,5000,ok
+Rater_C,task2,Gemini,frozen_ar,addresses_question,exploratory,20,20,0.29839300500728466,0.1801911039089533,0.6128753593847754,3284,ok
+Rater_C,task2,Gemini,frozen_content_ar,addresses_question,exploratory,20,20,0.29839300500728466,0.21923401906228102,0.6105915725980591,3213,ok
+Rater_C,task2,AutismGPT,frozen_faithfulness,supported_fraction,primary_association,20,20,-0.09679657943662277,-0.5177091062379892,0.3631578003548917,4937,ok
+Rater_C,task2,AutismGPT,frozen_ar,addresses_question,exploratory,20,20,0.09946433500242821,-0.09999200095987201,0.34828726390093956,3184,ok
+Rater_C,task2,AutismGPT,frozen_content_ar,addresses_question,exploratory,20,20,0.05967860100145693,-0.14004201890945497,0.289909881024807,3153,ok
+Rater_C,task2,OpenAI,frozen_faithfulness,supported_fraction,primary_association,20,20,0.14775777026763748,-0.35608020053695644,0.620140114184322,5000,ok
+Rater_C,task2,OpenAI,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task2,OpenAI,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task3,All methods,frozen_faithfulness,supported_fraction,primary_association,100,20,0.5379119420811295,0.37295553984675794,0.6867647754841533,5000,ok
+Rater_C,task3,All methods,frozen_ar,addresses_question,exploratory,100,20,-0.5670840483563513,-0.6486142217020588,-0.46429572018540305,5000,ok
+Rater_C,task3,All methods,frozen_content_ar,addresses_question,exploratory,100,20,-0.07687583049901241,-0.21979855385254377,0.03599294625765604,5000,ok
+Rater_C,task3,Claude,frozen_faithfulness,supported_fraction,primary_association,20,20,-0.22240090186418185,-0.659338273137203,0.31685797603721577,5000,ok
+Rater_C,task3,Claude,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task3,Claude,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task3,DeepSeek,frozen_faithfulness,supported_fraction,primary_association,20,20,0.1222066389083047,-0.3449209517416902,0.5806584587739019,5000,ok
+Rater_C,task3,DeepSeek,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task3,DeepSeek,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task3,Gemini,frozen_faithfulness,supported_fraction,primary_association,20,20,0.22445364101413967,-0.1767748491948459,0.5627330198841531,5000,ok
+Rater_C,task3,Gemini,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task3,Gemini,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task3,AutismGPT,frozen_faithfulness,supported_fraction,primary_association,20,20,0.443453317711762,-0.006632204164521564,0.7788524595205245,5000,ok
+Rater_C,task3,AutismGPT,frozen_ar,addresses_question,exploratory,20,20,-0.1513751265217193,-0.5493826635143906,0.2835119119615067,4998,ok
+Rater_C,task3,AutismGPT,frozen_content_ar,addresses_question,exploratory,20,20,0.1513751265217193,-0.33252996084240466,0.5746309362660307,4996,ok
+Rater_C,task3,OpenAI,frozen_faithfulness,supported_fraction,primary_association,20,20,0.22540598627563066,-0.3376690597294116,0.6981890089979699,5000,ok
+Rater_C,task3,OpenAI,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Rater_C,task3,OpenAI,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Mean_of_3,task2,All methods,frozen_faithfulness,supported_fraction,secondary_mean,100,20,0.47950314291538554,0.3247972011687239,0.6084413705094859,5000,ok
+Mean_of_3,task2,All methods,frozen_ar,addresses_question,exploratory,100,20,0.23801033734882782,0.0008835738010143123,0.437320586573983,5000,ok
+Mean_of_3,task2,All methods,frozen_content_ar,addresses_question,exploratory,100,20,0.08269485760071944,-0.13734170253227912,0.2872643882411575,5000,ok
+Mean_of_3,task2,Claude,frozen_faithfulness,supported_fraction,secondary_mean,20,20,0.4706766917293233,-0.0433493139361878,0.8051359516616314,5000,ok
+Mean_of_3,task2,Claude,frozen_ar,addresses_question,exploratory,20,20,-0.17699808135119718,-0.5703497770498287,0.2892261767838921,5000,ok
+Mean_of_3,task2,Claude,frozen_content_ar,addresses_question,exploratory,20,20,-0.17699808135119718,-0.5765718205355783,0.3028676874445579,5000,ok
+Mean_of_3,task2,DeepSeek,frozen_faithfulness,supported_fraction,secondary_mean,20,20,0.45263157894736844,-0.013660193294866462,0.8020063006342621,5000,ok
+Mean_of_3,task2,DeepSeek,frozen_ar,addresses_question,exploratory,20,20,-0.16386838133611553,-0.567001098640766,0.2842217867272755,5000,ok
+Mean_of_3,task2,DeepSeek,frozen_content_ar,addresses_question,exploratory,20,20,-0.16386838133611553,-0.5601004717825713,0.2991122473198983,5000,ok
+Mean_of_3,task2,Gemini,frozen_faithfulness,supported_fraction,secondary_mean,20,20,0.687218045112782,0.3145635845905447,0.8965129502694442,5000,ok
+Mean_of_3,task2,Gemini,frozen_ar,addresses_question,exploratory,20,20,0.1596291883736518,-0.316661623252902,0.571447832285789,5000,ok
+Mean_of_3,task2,Gemini,frozen_content_ar,addresses_question,exploratory,20,20,0.1596291883736518,-0.34025520563804995,0.5614830673212943,5000,ok
+Mean_of_3,task2,AutismGPT,frozen_faithfulness,supported_fraction,secondary_mean,20,20,0.02410550413980216,-0.4018310481616101,0.4373922202446231,5000,ok
+Mean_of_3,task2,AutismGPT,frozen_ar,addresses_question,exploratory,20,20,0.31453384456168254,-0.19457684421778657,0.7154881237980547,5000,ok
+Mean_of_3,task2,AutismGPT,frozen_content_ar,addresses_question,exploratory,20,20,0.23994438999419784,-0.17530231108013436,0.612567548507776,4999,ok
+Mean_of_3,task2,OpenAI,frozen_faithfulness,supported_fraction,secondary_mean,20,20,0.06466165413533835,-0.41816450875856814,0.5268974256369205,5000,ok
+Mean_of_3,task2,OpenAI,frozen_ar,addresses_question,exploratory,20,20,-0.07568756326085965,-0.5440339803276345,0.39481801499752756,4999,ok
+Mean_of_3,task2,OpenAI,frozen_content_ar,addresses_question,exploratory,20,20,-0.07568756326085965,-0.5168285935460745,0.4022455897990556,4995,ok
+Mean_of_3,task3,All methods,frozen_faithfulness,supported_fraction,secondary_mean,100,20,0.6004914326760966,0.44753992248278796,0.7317717132800605,5000,ok
+Mean_of_3,task3,All methods,frozen_ar,addresses_question,exploratory,100,20,-0.687760753546799,-0.6926844565108067,-0.6835325609200161,5000,ok
+Mean_of_3,task3,All methods,frozen_content_ar,addresses_question,exploratory,100,20,-0.11838878330185575,-0.24433212206145966,-0.016859977236124927,5000,ok
+Mean_of_3,task3,Claude,frozen_faithfulness,supported_fraction,secondary_mean,20,20,-0.02406015037593985,-0.5075627614345078,0.5219579572260871,5000,ok
+Mean_of_3,task3,Claude,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Mean_of_3,task3,Claude,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Mean_of_3,task3,DeepSeek,frozen_faithfulness,supported_fraction,secondary_mean,20,20,0.13162844104982854,-0.2923467760152711,0.5084098221845208,5000,ok
+Mean_of_3,task3,DeepSeek,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Mean_of_3,task3,DeepSeek,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Mean_of_3,task3,Gemini,frozen_faithfulness,supported_fraction,secondary_mean,20,20,0.3805942352640757,-0.028831562974203338,0.687235994129961,5000,ok
+Mean_of_3,task3,Gemini,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Mean_of_3,task3,Gemini,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Mean_of_3,task3,AutismGPT,frozen_faithfulness,supported_fraction,secondary_mean,20,20,0.443453317711762,-0.013067054238621695,0.7860384725104478,5000,ok
+Mean_of_3,task3,AutismGPT,frozen_ar,addresses_question,exploratory,20,20,0.01371614630046198,-0.42765058975503123,0.4556281373743533,5000,ok
+Mean_of_3,task3,AutismGPT,frozen_content_ar,addresses_question,exploratory,20,20,0.3364490004289792,-0.13034415015179562,0.7313328639748837,5000,ok
+Mean_of_3,task3,OpenAI,frozen_faithfulness,supported_fraction,secondary_mean,20,20,0.2,-0.383679671977231,0.6794525031236399,5000,ok
+Mean_of_3,task3,OpenAI,frozen_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values
+Mean_of_3,task3,OpenAI,frozen_content_ar,addresses_question,exploratory,20,20,,,,0,undefined_constant_values

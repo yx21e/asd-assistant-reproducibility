@@ -1,0 +1,35 @@
+{
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}lllrr@{}}
+\caption{Exploratory association of AR variants with expert question-coverage ratings across methods.}\label{tab:human-relevance}\\
+\toprule
+Task & Expert & Metric & Answers & $\rho$ [95\% CI] \\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\textit{Continued from preceding page}}\\
+\toprule
+Task & Expert & Metric & Answers & $\rho$ [95\% CI] \\
+\midrule
+\endhead
+2 & A & AR & 100 & 0.1839 [-0.0494, 0.4040] \\
+2 & A & AR content & 100 & 0.0800 [-0.1169, 0.2713] \\
+2 & B & AR & 100 & -0.3939 [-0.5341, -0.2624] \\
+2 & B & AR content & 100 & -0.1352 [-0.3470, 0.0563] \\
+2 & C & AR & 100 & 0.6799 [0.6314, 0.7118] \\
+2 & C & AR content & 100 & 0.2217 [0.0804, 0.3679] \\
+2 & Mean & AR & 100 & 0.2380 [0.0009, 0.4373] \\
+2 & Mean & AR content & 100 & 0.0827 [-0.1373, 0.2873] \\
+3 & A & AR & 100 & -0.4267 [-0.5374, -0.2965] \\
+3 & A & AR content & 100 & 0.0502 [-0.1156, 0.1839] \\
+3 & B & AR & 100 & -0.6929 [-0.6931, -0.6929] \\
+3 & B & AR content & 100 & -0.1360 [-0.2625, -0.0312] \\
+3 & C & AR & 100 & -0.5671 [-0.6486, -0.4643] \\
+3 & C & AR content & 100 & -0.0769 [-0.2198, 0.0360] \\
+3 & Mean & AR & 100 & -0.6878 [-0.6927, -0.6835] \\
+3 & Mean & AR content & 100 & -0.1184 [-0.2443, -0.0169] \\
+\bottomrule
+\end{longtable}
+\noindent \textit{Note.} Coverage is ordinal (0--2), not factual accuracy. Near-identical interval bounds can arise from fixed method ordering and tied coverage scores; they do not establish equally precise within-method validity. Complete within-method estimates are retained in the numerical companion.
+}

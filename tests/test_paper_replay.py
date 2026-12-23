@@ -9,6 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from replay_paper_inputs import aggregate_task1, evidence_settings, read, verify
 from reproduce_paper import data_numbers, unresolved, validate_inventory
+from verify_bank_release import verify as verify_bank_release
 
 
 class PaperReplayTests(unittest.TestCase):
@@ -21,6 +22,11 @@ class PaperReplayTests(unittest.TestCase):
 
     def test_reference(self):
         self.assertTrue(verify(ROOT)['passed'])
+
+    def test_bank_release_uses_current_inventory(self):
+        result = verify_bank_release(ROOT)
+        self.assertTrue(result['passed'])
+        self.assertEqual(result['paper_items_mapped'], len(self.inventory['items']))
 
     def test_lookup_duplicate_rejected(self):
         with self.assertRaises(ValueError):aggregate_task1(self.lookup+[self.lookup[0]])
